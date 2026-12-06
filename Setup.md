@@ -4,7 +4,7 @@ jon-bullock. How to install this folder and Sionna so the trial window can run.
 
 This folder is a MATLAB simulation. A phone checks a tower with a stored radio fingerprint and a predicted path before it connects. MATLAB builds the 5G waveform and trains the two networks. Sionna RT builds the radio paths when the channel is Sionna. The open-field channel, MATLAB propagate, does not start Sionna.
 
-`Beginner_Guide.md` is the first run after this setup. `User_Guide.md` is the shorter window note. `Command_Line_Guide.md` is the same work from the Command Window.
+`Beginner_Guide.md` is the first run after this setup. `GUI_Guide.md` lists every menu. `Command_Line_Guide.md` is the same work from the Command Window.
 
 ## What you need
 

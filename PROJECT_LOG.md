@@ -1,10 +1,10 @@
 # Project log
 
-jon-bullock. Record of the MATLAB work through 3 December 2026.
+jon-bullock. Record of the MATLAB work through 3 December 2026. The `archive` folder named below is not in this copy.
 
 The approved study is on-modem learning for rogue 6G base-station detection. Three trusted observers enroll one legitimate tower. The phone later compares a new capture with that stored record. It does not train, and the observers do not have to stay online. A row is accepted only when the radio fingerprint passes, the tower chance is at or above one half, and the locked delay is not more than one sample early. When no geometric tower network is loaded, the older four-baseline path score takes the place of the chance and passes at or below 6. That is a check before connection, not a finished attach.
 
-The built-in waveform is a 5G NR downlink carrier, cell 42, FR1, 3.5 GHz, 10 MHz, 15 kHz, 52 resource blocks, SSB Case A, 20 ms. The signal saved for the window on 16 November 2026 is 10 MHz at 30 kHz, 24 resource blocks, Case C, at the same frequency, cell, and period. That frequency sets the antenna spacing and the Sionna scene frequency. **Signal settings** can change the carrier, the cell, the period, and the two radios. The 6G Exploration Library for 5G Toolbox, version 26.2.4, is installed as a support package. This simulation does not call it. The transmitter and the phone search use the 5G Toolbox carrier and the PSS and SSS. NVIDIA Sionna builds the recording from the path types selected in **Path settings**. The current phone check is written up in `Theory_of_Operation.md`, `User_Guide.md`, `GUI_Guide.md`, and `Equipment.md`.
+The built-in waveform is a 5G NR downlink carrier, cell 42, FR1, 3.5 GHz, 10 MHz, 15 kHz, 52 resource blocks, SSB Case A, 20 ms. The signal saved for the window on 16 November 2026 is 10 MHz at 30 kHz, 24 resource blocks, Case C, at the same frequency, cell, and period. That frequency sets the antenna spacing and the Sionna scene frequency. **Signal settings** can change the carrier, the cell, the period, and the two radios. The 6G Exploration Library for 5G Toolbox, version 26.2.4, is installed as a support package. This simulation does not call it. The transmitter and the phone search use the 5G Toolbox carrier and the PSS and SSS. NVIDIA Sionna builds the recording from the path types selected in **Path settings**. The current phone check is written up in `Theory_of_Operation.md`, `Beginner_Guide.md`, `GUI_Guide.md`, and `Equipment.md`.
 
 ## Decisions that stayed
 

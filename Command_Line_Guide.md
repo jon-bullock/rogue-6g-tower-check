@@ -2,7 +2,7 @@
 
 jon-bullock. How to run the tower check from the MATLAB Command Window.
 
-Type every command in this guide in the Command Window, with the current folder set to this `Matlab` folder. MATLAB finds the `+towercheck` package only from that folder. `Software_Flow.md` is the path from enrollment to a scored row. `Beginner_Guide.md` is the same first run from the trial window. `User_Guide.md` is the shorter window note. `Theory_of_Operation.md` is the fingerprint, the tower network, and the accept rule.
+Type every command in this guide in the Command Window, with the current folder set to this `Matlab` folder. MATLAB finds the `+towercheck` package only from that folder. `Software_Flow.md` is the path from enrollment to a scored row. `Beginner_Guide.md` is the same first run from the trial window. `GUI_Guide.md` lists every menu. `Theory_of_Operation.md` is the fingerprint, the tower network, and the accept rule.
 
 ## What has to be in place
 
@@ -14,7 +14,7 @@ cd("C:\path\to\Matlab")
 
 5G Toolbox supplies `nrWaveformGenerator`, `nrPSS`, and `nrSSS`. Deep Learning Toolbox supplies `trainnet`. Noise is added by a local function, so Communications Toolbox is not required.
 
-A Sionna call starts the Python named in `SETUP_README.md` (Sionna RT 2.2.0). A MATLAB-propagate call does not start it.
+A Sionna call starts the Python named in `Setup.md` (Sionna RT 2.2.0). A MATLAB-propagate call does not start it.
 
 The autoencoder files are in `Autoencoder_Data`. The geometric tower networks are in `Geometric_bearing_data`. A trial can load those files. Training again replaces the file that call writes. `Beginner_Guide.md` trains the MATLAB autoencoder, then both San Francisco networks, from the window.
 

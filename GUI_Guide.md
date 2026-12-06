@@ -97,7 +97,7 @@ Signal settings builds the waveform. The popup title is "Signal settings." OK wr
 
 The legitimate radio is the tower in Trial 2, Trial 3, Trial 4, Trial 4b, and the closer copy. The other radio is the transmitter in Trial 5. Sionna sets the scene frequency from the frequency field, and the half-wavelength square follows it. At 3.5 GHz the side of the square is about 4.3 cm.
 
-**Example, the saved carrier.** Leave the popup as saved and run any Sionna trial. The log opens with `Signal: 3.500 GHz, cell 42, offset 150 Hz, 10 MHz at 30 kHz, Case C, period 20 ms.` A named Sionna scene loads its own autoencoder. The unsuffixed file on disk is floor and wall, pass line 0.886. The pass lines read from the files on 3 December 2026 are in `README.md`.
+**Example, the saved carrier.** Leave the popup as saved and run any Sionna trial. The log opens with `Signal: 3.500 GHz, cell 42, offset 150 Hz, 10 MHz at 30 kHz, Case C, period 20 ms.` A named Sionna scene loads its own autoencoder. The unsuffixed file on disk is floor and wall, pass line 0.886. The pass lines read from the files on 3 December 2026 are in `PROJECT_LOG.md`.
 
 **Example, a carrier change.** Open Signal settings. Choose `10 MHz, 15 kHz, 52 RB, Case A`. Leave frequency at 3.5 GHz and cell ID at 42. Set the legitimate offset to 200 Hz. Press OK. The next log line is `Signal: 3.500 GHz, cell 42, offset 200 Hz, 10 MHz at 15 kHz, Case A, period 20 ms.` The autoencoder still holds the residual it was trained on, so press Rebuild autoencoder on the channel you want before you treat the pass line as the new radio.
 

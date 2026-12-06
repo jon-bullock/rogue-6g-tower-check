@@ -2,7 +2,7 @@
 
 jon-bullock. A first run of the trial window: build the autoencoder, build the geometric tower network, then run Trial 2 and Trial 3. Part 1 is the open field on MATLAB propagate. Part 2 is San Francisco on Sionna.
 
-`GUI_Guide.md` lists every menu. `User_Guide.md` is the shorter operating note. `Command_Line_Guide.md` is the same work from the Command Window.
+`Setup.md` installs Sionna. `GUI_Guide.md` lists every menu. `Command_Line_Guide.md` is the same work from the Command Window.
 
 ## Before you start
 
@@ -13,7 +13,7 @@ cd("C:\path\to\Matlab")
 openTrialGui
 ```
 
-`openTrialGui` closes an old trial window and loads the files on disk. After a change to these files, close the old window and run `openTrialGui` again.
+`openTrialGui` closes an old trial window and loads the files on disk. After a change to these files, close the old window and run `openTrialGui` again. `Test_autoencoder.m` and `Test_autoencoder_Live_Script.mlx` call the same functions. The live script needs the Live Editor. Regenerating that live script clears the menus stored in the file.
 
 The window has three columns. The left column chooses the trial and starts a run. The middle column is the location table. The right column is the log, with the results table under it.
 
@@ -87,7 +87,7 @@ Trial 3 transmits the enrolled waveform from a rogue site. Each UE row is scored
 
 ## Part 2. San Francisco on Sionna
 
-This part needs the Sionna environment in `SETUP_README.md` (Sionna RT 2.2.0). MATLAB starts that Python. It does not use `pyenv`.
+This part needs the Sionna environment in `Setup.md` (Sionna RT 2.2.0). MATLAB starts that Python. It does not use `pyenv`.
 
 ### 6. Choose the scene
 

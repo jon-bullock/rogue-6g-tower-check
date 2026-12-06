@@ -1,110 +1,20 @@
 # Rogue 6G tower check
 
-This folder is the current MATLAB simulation for the approved project: a phone checks a tower with a stored radio fingerprint and a predicted path before it connects.
+A phone checks a tower with a stored radio fingerprint and a predicted path before it connects. MATLAB builds the 5G waveform and trains the two networks. Sionna RT builds the radio paths when the channel is Sionna.
 
-`SETUP_README.md` is how to install this folder and Sionna RT 2.2.0. `Beginner_Guide.md` walks through the window: a MATLAB Trial 2 and Trial 3, then the same two trials on San Francisco, starting with the two training buttons. `Software_Flow.md` is how a call moves from enrollment to a scored row. `User_Guide.md` is the shorter operating note. `GUI_Guide.md` is every menu. `Theory_of_Operation.md` is the fingerprint, the tower network, and the accept rule. `Equipment.md` is the tower, the observers, the phones, and the rogues. The record of how the work got here is in `PROJECT_LOG.md`. The open-field rows recorded on 10 November 2026 are in `archive\Review_2026-11-10.md`. That day's path used one east sine. The detailed reference numbers from the last comparison that also scored Mahalanobis are in `archive\Backup_2026-11-09\Test_compare_v1_v2_README.md`.
+Run every script from this folder so MATLAB can see the `+towercheck` package. 5G Toolbox and Deep Learning Toolbox are required. Communications Toolbox is not. `Test_autoencoder.m` and `Test_autoencoder_Live_Script.mlx` call the same functions as the window.
 
-Run the scripts from this folder so MATLAB can see the `+towercheck` package. Autoencoders are in `Autoencoder_Data`. Geometric tower networks are in `Geometric_bearing_data`. The window's signal, path search, saved locations, and ground heights are in `Settings`. The live scripts need the Live Editor. The plain scripts and the live scripts call the same functions. 5G Toolbox (`nrWaveformGenerator`) and Deep Learning Toolbox (`trainnet`) are required. Noise is added by a local function, so Communications Toolbox is not required.
+| Note | What it covers |
+| --- | --- |
+| `Setup.md` | Install this folder and Sionna RT 2.2.0, then open the window. |
+| `Beginner_Guide.md` | First run: the open field, then San Francisco. |
+| `GUI_Guide.md` | Every menu and button. |
+| `Command_Line_Guide.md` | The same work from the Command Window. |
+| `Software_Flow.md` | How a call moves from enrollment to a scored row. |
+| `Theory_of_Operation.md` | The fingerprint, the tower network, and the accept rule. |
+| `Equipment.md` | The tower, the observers, the phones, and the rogues. |
+| `PROJECT_LOG.md` | Dated record of how the work got here. |
 
-## What to run
+Trained networks are in `Autoencoder_Data` and `Geometric_bearing_data`. Saved window settings are in `Settings`. Recorded 1000-phone rows and maps are in `Results_1000_UE`.
 
-`Test_autoencoder.m` and `Test_autoencoder_Live_Script.mlx` are the current scripts. They score every capture with the autoencoder and the path. `openTrialGui` closes an old trial window, clears loaded functions, and opens the window from the files on disk. `trialGui` is the window itself. After a change to these files, close the old window and run `openTrialGui` again. The earlier `Test_v1`, `Test_v2`, and `Test_compare_v1_v2` scripts, with Mahalanobis still in the package, are in `archive\Backup_2026-11-09`.
-
-## The window
-
-The trial list is Trial 2, Trial 3, Trial 4, Trial 4b, Trial 5, and the closer copy. One location table is shared by all of them. Switching the trial does not change the phones.
-
-The menus are:
-
-- **Data.** Enrolled data or Different data, on every trial. Different data is the default.
-- **Wake-up.** Fixed frame or Random wake-up, on every trial. Random wake-up is the default.
-- **Channel.** MATLAB propagate or Sionna, on every trial. MATLAB propagate is the default.
-- **Enrollment.** This menu chooses MATLAB or Sionna. MATLAB enrollment reads `Autoencoder_Data/enrolled.mat`. A named Sionna scene reads `Autoencoder_Data/enrolled_sionna_<scene>.mat`. Empty reads `enrolled_sionna_empty.mat` when that file exists, and otherwise `enrolled_sionna.mat`.
-- **Scene.** Enabled for Sionna. Empty is the default. The other entries are the scenes shipped with Sionna RT, each followed by its minimum and maximum x, y, and z, in meters. The scene builds the recording and, by default, names the tower-network file.
-- **Tower network.** Enabled for Sionna. Selected scene is the default, so the trial loads `Geometric_bearing_data/geom_network_<scene>.mat`. Choosing another saved network scores with that file while the scene menu still builds the recording. The menu lists every `geom_network_<scene>.mat` in that folder. A scene with no saved file has no tower network. `Beginner_Guide.md` trains the San Francisco file and then runs Trial 2 and Trial 3.
-- **Locations and Seed.** Enabled for Trial 2 and Trial 5. Table locations uses the UE rows. Random locations draws four phones at height 0 and still uses the legitimate sites in the table. The seed list is 11, 2, 3, 5, 1401 (Empty scene, 1000 UE test), 1501 (Etoile, 1000 UE test), 1601 (Munich, 1000 UE test), 1701 (Florence, 1000 UE test), and 1801 (San Francisco, 1000 UE test). Choosing a row fills the number box. The number box also accepts another whole number.
-- **Path settings.** Enabled for Sionna. `GUI_Guide.md` explains each switch. Direct path is the line of sight. Specular and diffuse reflections are the wall bounces. Refraction is a ray through a surface. Diffraction and edge diffraction are the corner bend. Max depth, from 0 to 5, is the most interactions one ray may contain. OK saves the choice, and so does closing the window. The next open reads `Settings/path_settings.json`. A script that never opens the window keeps the built-in search: direct path, specular reflection, and diffraction, max depth 2. The saved file in `Settings` currently turns every path type on and leaves max depth at 5. Enroll bearing uses its own search while it is training: every path type on, max depth 5, and then puts the window search back. That training search is not written into `path_settings.json`.
-- **Signal settings.** The carrier frequency (0.4 to 6 GHz), cell ID (0 to 1007), SSB period (5, 10, 20, 40, 80, or 160 ms), a legal carrier size, the legitimate radio, and the Trial 5 radio. Sionna uses that frequency for the scene, and the phone's antenna spacing follows it. The carrier menu keeps bandwidth, subcarrier spacing, resource blocks, and SSB case together. The built-in row is 10 MHz, 15 kHz, 52 resource blocks, Case A. The other rows are 5 MHz and 20 MHz at 15 kHz with Case A, and 10 MHz, 20 MHz, and 40 MHz at 30 kHz with Case C. The file saved in `Settings` is 10 MHz, 30 kHz, 24 resource blocks, Case C. The built-in radios are the legitimate tower at 150 Hz offset, amplitude imbalance 0.04, phase imbalance 3 degrees, nonlinearity 0.02, and the Trial 5 radio at −400 Hz, 0.15, −8 degrees, and 0.08. OK saves the choice, and so does closing the window, in `Settings/signal_settings.json`. A script that never opens the window keeps the built-in signal.
-
-The phone uses four antennas: one at the handset, one half a wavelength east, one half a wavelength north, and one at the far corner. With a geometric tower network loaded, a capture passes when the autoencoder passes, the tower chance is at or above one half, and the locked delay is not more than one sample earlier than the straight line to the known legitimate tower. The path column then holds that chance. The log calls it the tower chance and names the branch `geometric`. The expected tower in that chance is the known legitimate site the phone is checking.
-
-When no geometric network is loaded, the older path score remains. The straight line is used when both east-north pairs sit within 0.213 of that direction. Otherwise the saved bearing network is used. That older path passes at or below 6. A missing network on a phone outside the straight-line window prints Bearing network missing.
-
-**1000 UE Test** draws 1000 phones from the Seed menu and scores each one once from the legitimate tower and once from the Rogue off the line row, at the east, north, and height in the table. A city phone is 1.5 m above the street. A roof is skipped, and a hillside keeps its own ground, so San Francisco follows the terrain. The empty scene uses a 1000 m square centered on the tower, with every phone at 1.5 m. The table shows reached, autoencoder, bearing, and both. The phone rows are written to `Results_1000_UE`. Two maps, one for each transmitter, are written to `Results_1000_UE/maps`. A phone is colored no path, neither, autoencoder only, bearing only, both, or early bound. **Run this trial** scores the selected trial. **Rebuild autoencoder** records 200 copies at each Observer row and trains the autoencoder. MATLAB propagate replaces `enrolled.mat`. On Sionna, **This scene** trains the scene selected in the Scene menu, and **Choose scenes** can train any listed scene. Each one writes `enrolled_sionna_<scene>.mat`, and a trial on that scene loads that file. **Enroll bearing** asks for a UE count and a rogue count of at least 16, then trains the geometric tower network on the selected Sionna scene. The defaults are 300 phones and 16 rogue towers. One more rogue is drawn and left out of the fit. Phones are a uniform draw inside the scene box, seed 22, placed 1.5 m above the street. A column with another surface more than 2.5 m below is a roof and is skipped. A hillside is kept. A phone under an overhang, or boxed in by walls closer than 20 m, is dropped. Rogue sites are a uniform draw on the street, seed 97, more than 50 m from the legitimate tower and from each other. Every rogue antenna, including the neighbor and the left-out tower, is at the legitimate tower's own antenna height. One more street site, 200 to 400 m from the tower, stays in the fit. The location table is left as it is. The button needs Channel set to Sionna, including Empty. A city scene uses the street. Empty uses a 1000 m square centered on the legitimate tower, phones at 1.5 m and rogue towers at the tower height, including one neighbor 200 to 400 m out. A Sionna trial on that scene loads `geom_network_empty.mat` when the file exists. It writes `geom_network_<scene>.mat` and leaves both enrollment files in place. While either enrollment is running, a progress popup and the status line name the current step. The autoencoder line changes when the epoch number changes. The tower-network line names the phone placement, each recorded tower, and the training step. The popup closes when that enrollment finishes or stops.
-
-A MATLAB rebuild replaces `enrolled.mat` from the Legitimate row in the table, including its height. An empty table still uses `[0, 0]` at height 0. A Sionna rebuild uses each saved scene's own Legitimate row. The rebuild stores the signal settings that were in the window. A later trial uses the window's signal for the waveform and for Sionna, and the log warns when those settings differ from the file. **Open scene** draws the checked rows in the browser, with each radio's table name and its own color. A trial still scores every row. **Save scene defaults** stores the one location list for the selected Sionna scene in `Settings/scene_defaults.json`. Choosing that scene again uses the list for every trial. An older save that stored a different list per trial loads its Trial 2 list.
-
-The location table has Label, Role, East, North, Height, and Show. Label matches the 3D view, such as UE1 and Observer 1. East, north, and height are meters. Show chooses the rows Open scene draws, and every row starts checked. **Add UE** adds a phone. **Add transmitter** adds a legitimate tower. **Add observer** adds an observer. **Remove** deletes the selected row. Rogue on the line and the closer rogue stay in the table. On the open field they stay at `[0, 500]` and `[0, −200]`. Height on all three rogue rows can be typed, and the trial transmits from that height. A Sionna scene can move those two inside the mesh and keep that site. With a Sionna scene, a row that has no surface under it is moved inside the mesh, and Height becomes that surface plus 0.5 m. Editing east or north afterward keeps the height already in the row. A row added or removed on a scene stays with that scene. MATLAB propagate restores the open-field east, north, and height 0.
-
-The log is above the results table. A row is Accepted, Path failed, Autoencoder failed, Autoencoder and path failed, Early arrival, or Bearing network missing. When the bearing network is missing and the autoencoder is also over its line, the check adds "and autoencoder failed." A missing arrival is Not scored. A passing autoencoder cell, path cell, or Check cell is green. A failing one is red. The text in those cells is black. Not scored stays uncolored. On a geometric row, Path failed means the tower chance is below one half.
-
-## Enrollment
-
-Enrollment is Trial 1. It needs at least three observers. MATLAB enrollment writes `Autoencoder_Data/enrolled.mat`. A Sionna scene writes `Autoencoder_Data/enrolled_sionna_<scene>.mat`. Any scene other than Empty is also copied to `Autoencoder_Data/enrolled_sionna.mat`. A call with no channel argument stays on the MATLAB tap and writes `enrolled.mat`. In the plain script, `enrollmentChannel` and `enrollmentScene` select the channel. The live-script section that calls `enroll` with no arguments stays on the MATLAB tap. The plain-script trials load `enrolled.mat`. The window's Enrollment menu chooses the autoencoder file. Each trial reloads that file and restarts the noise at the end of enrollment, so the same section and the same data choice print the same scores again.
-
-A Sionna trial then loads the tower network named by the Tower network menu. Selected scene reads `Geometric_bearing_data/geom_network_<scene>.mat`. A manual choice reads that other scene's file while the recording still comes from the Scene menu. MATLAB propagate keeps the network already stored inside `enrolled.mat` and does not switch files by scene.
-
-A trial prints the pass line from the autoencoder file it loads. Read from the files on 3 December 2026, `enrolled.mat` is the MATLAB tap, pass line 0.891, with no geometric bearing. A named Sionna scene loads `Autoencoder_Data/enrolled_sionna_<scene>.mat`: Etoile 0.427, Munich 0.847, Florence 0.212, San Francisco 0.196, street canyon 0.0414, street canyon with cars 0.0401, Empty 0.880, and floor and wall 0.886. `enrolled_sionna.mat` is the last scene other than Empty copied there, which is floor and wall, pass line 0.886. Empty loads `enrolled_sionna_empty.mat`. The geometric files in `Geometric_bearing_data` were retrained on 3 December 2026 with 300 drawn phones and 17 rogue towers in each fit. Empty kept 300 phones, Etoile 275, Munich 289, Florence 79, and San Francisco 230. The window signal is 10 MHz at 30 kHz, Case C. Earlier printed lines stay in `PROJECT_LOG.md`. A later rebuild replaces the autoencoder file it writes. Enroll bearing writes the scene file and leaves the autoencoder in place.
-
-## Two carriers
-
-`"enrolled"` transmits the carrier the models were fit on. `"payload"` builds a second carrier when the trial runs. Enrollment never loads it.
-
-The second carrier keeps the cell ID, the SSB, and that trial's analog radio. With the built-in signal that cell is 42. It changes the data channels: PDSCH RNTI 61, NID 311, bit source PN23, modulation 16QAM, and PDCCH RNTI 61 with bit source PN23. The PSS and SSS match the enrolled ideal wave. The full waveform does not. Its rms difference from the enrolled ideal wave is 1.380.
-
-Trial 2, Trial 3, Trial 4, Trial 4b, Trial 5, and the closer-copy limit each take that choice. Trial 5 still uses the other radio. A copied-waveform trial copies whichever carrier that run selected. In the window, set Data to **Different data**. There is no separate payload-check row. In the plain scripts the choice is `"enrolled"` or `"payload"`.
-
-On the saved open-field phones with different data, before the geometric tower network, Trial 2 accepted all twelve rows. UE1 repeat 1 was autoencoder 0.502, path 0.00558. Trial 5 with different data rejected all twelve. UE1 repeat 1 was autoencoder 4.97, path 0.00704. Those path numbers are the older four-baseline score. The reference table in `archive\Backup_2026-11-09\Test_compare_v1_v2_README.md` is the enrolled carrier from the last run that also scored Mahalanobis.
-
-## The fingerprint
-
-The autoencoder is fit only on the legitimate tower, and only on the PSS and SSS of antenna 1. The phone searches the capture for those two sequences. It is not given a sample index. One complex gain is removed. Nothing from the PDSCH, PDCCH, or PBCH enters the fingerprint. The autoencoder does not estimate bearing.
-
-The input is the real and imaginary parts of the 254 PSS and SSS residual bins, 508 numbers. The mean leftover stays in those numbers, and one scale is used for every bin. The layers are input, 64, 16, 64, input. Training adds a little noise to the input and the target is the clean row. The phone calls `predict` only. Training uses 160 captures at each observer (480 rows). The last 40 at each observer (120 rows) set the pass line at the 99th percentile. The 11 November open-field print of that line was 0.602, with final loss 0.429. A rebuild prints the new line. The Mahalanobis distance is no longer scored. Its last working copy is in `archive\Backup_2026-11-09`.
-
-## The tower network
-
-The geometric network takes 16 numbers and returns one chance, from 0 to 1, that the locked signal came from the expected tower. The expected tower is the known legitimate site, including when the waveform was transmitted from a rogue. The chance passes at or above one half. The early bound still uses the known-tower slant.
-
-The 16 numbers, in saved order, are east, north, and height of the phone minus the expected tower, the slant distance, the locked delay, the excess of that delay over the slant, the four antenna-pair sines, the sine and cosine of azimuth, the sine and cosine of elevation, the RMS delay spread, and the first-path power share. Azimuth and elevation point from the phone toward the expected tower. The RMS delay and the first-path share come from the PSS and SSS bins after one IFFT. The earliest tap at or above 5 percent of the peak is the first path. If that tap sits in the second half of the IFFT, it is rotated to the first bin.
-
-Training records noiseless captures. Each phone that hears the legitimate tower and at least one training rogue contributes one yes row for every rogue it heard, and the matching no rows. Phones that hear neither are dropped. The rows are z-scored. The layers are 16, 128, layer norm, leaky ReLU, dropout 0.1, 64, layer norm, leaky ReLU, dropout 0.1, 32, layer norm, leaky ReLU, then one sigmoid output. Training is Adam for 100 epochs, mini-batches of 128, learning rate 0.001, L2 penalty 0, on the CPU, with the random stream reset to seed 0. The loss is binary cross-entropy on the sigmoid output. The left-out tower is scored after the fit and is not used in the fit.
-
-The file is `Geometric_bearing_data/geom_network_<scene>.mat`. Trials load that file. `geom_network.mat`, with no scene name, is an earlier Etoile copy in that same folder and is not the file a trial loads.
-
-When that file is missing, the older path score remains. Each baseline score is the squared delay error over one SSB delay bin plus the squared sine error over sin(5°). The path score is the worst of the four, and it passes at or below 6. A half-wavelength baseline treats sine +1 and sine −1 as the same voltage. The full rule is in `Theory_of_Operation.md`.
-
-## Names in the results
-
-In the window, UE1, UE2, and later are the UE rows in the shared table, in list order. The open-field phones are `[200, 400]`, `[0, −400]`, `[150, −250]`, and `[−100, −500]`. Loc1 (Original) is the first of those phones when a rogue trial aims the delay or the power at one site. Later Loc names are the other phones, scored against that same rogue site.
-
-A plain script that passes no location table still uses the older lists. Trial 2 and Trial 5 use the four saved phones. Trial 3 uses one list off the line, starting at `[−200, −400]`, and one list on the line, starting at `[0, −400]`. Trial 4 uses `[0, −80]` and `[700, 220]`. Trial 4b starts at `[0, −80]` and then the four saved phones, with the rogue at `[700, 300]`. The closer copy starts at `[0, −400]`, then the extra phones, then `[0, −80]` and `[0, −600]`, with 200 m of delay chosen for the first phone. The command window prints the coordinates for each name before the scores.
-
-## Channel
-
-**MATLAB propagate** is one delay, one amplitude `1/distance`, and one phase step from the horizontal bearing. A negative inserted delay starts the waveform at sample 1. This channel scores the network stored inside the enrollment file. The scene menu does not replace it.
-
-**Sionna** builds the recording from the path types in Path settings. Each copy keeps its own delay, strength, and arrival direction. The phone scores the copy it locks to. An arrival that the inserted delay places before the recording is written at sample 1. On a Sionna trial, the log names the active path search, names each phone, says whether that point is inside the scene box, and lists the direct path, the wall bounces, the corner bend, and refraction when that search found one. A phone can sit outside the box and still have an arrival. A missing arrival is Not scored, the reason is printed, and the rest of the trial still runs.
-
-Sionna RT 2.2.0 runs from the Python environment in `SETUP_README.md`. MATLAB starts that Python itself. It does not use `pyenv` for this library.
-
-On the empty scene at height 0, the older path score on the saved phones matches the open-field enrollment. UE1 repeat 1 is autoencoder 0.469, path 0.00558, and all twelve rows accept. The one path from `[0, 0]` to `[200, 400]` is 447.214 m. Those twelve rows were printed again on 11 November 2026.
-
-An earlier San Francisco check, with the tower at 10 m and the phone at 1.5 m rather than the saved scene list, accepted 6 of the 12 saved-phone rows. UE1 locked to the long way around a building. That placement is not the list now stored for San Francisco.
-
-`scene_defaults.json` holds saved locations for `san_francisco`, `etoile`, and `simple_street_canyon_with_cars`. On 11 November those three lists were run on Sionna with every path type on and max depth 2, using `enrolled.mat`. Trial 2, Trial 3, Trial 4, Trial 5, and the closer copy all finished. Some links were Not scored. The scores are the empty-scene fingerprint against that city's arrivals.
-
-## Wake-up
-
-Each trial takes `"fixed"` or `"random"`. `"fixed"` starts the recording at subframe 0, which is how enrollment is recorded. `"random"` starts the recording at a sample inside the repeating waveform. The search finds the PSS and SSS in that recording. The recording start is then removed, so the path score stays the flight time. The window uses the Wake-up menu.
-
-## Saved snapshots
-
-`archive\Test_v1_No_AI`, `archive\Test_v2_with_AI`, and `archive\Test_compare_v1_v2` keep earlier long scripts. Their readmes describe those snapshots. They are not the current enrollment. `archive\Backup_2026-11-09` is the copy from that date. `archive\Backup_2026-11-14` is the copy taken after the four-antenna phone and Enroll bearing were in the working folder. `archive\ML_v1_Delay_Bearing` is the earlier delay-and-bearing snapshot. Those notes were not rewritten. `archive\Review_2026-11-10.md`, `archive\Rogue_grid_findings_2026-11-13.md`, and `archive\San_Francisco_3000_2026-11-14.md` stay as the records of those days.
-
-## Possible changes
-
-Written down, not built. The full notes are in `PROJECT_LOG.md`.
-
-- **Load a city scene once per trial.** Each new link starts Python again and reloads the mesh. A repeated link reuses the paths already returned in that MATLAB session.
-- **The closer-copy hole is still open.** A copied waveform with the sine and the delay matched from in front of a closer rogue is accepted, and that hole extends along the outward ray.
+The archive named in `PROJECT_LOG.md` is not in this copy.
