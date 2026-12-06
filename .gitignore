@@ -1,6 +1,15 @@
 # Backups and archives. Not part of the upload.
 archive/
 
+# One-off rerun scripts and the logs those scripts write.
+rerun_*.m
+closer_copy_sionna_*.log
+city_geom_trials_*.log
+city_sionna_rerun_*.log
+empty_sionna_rerun_*.log
+trial4b_sionna_rerun_*.log
+san_francisco_sionna_rerun_*.log
+
 # MATLAB leftovers.
 *.asv
 *.slxc
