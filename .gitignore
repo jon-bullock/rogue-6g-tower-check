@@ -9,6 +9,9 @@ city_sionna_rerun_*.log
 empty_sionna_rerun_*.log
 trial4b_sionna_rerun_*.log
 san_francisco_sionna_rerun_*.log
+geom_rebuild_2026-12-03.log
+geom_rebuild_2026-12-05.log
+ue1000_2026-12-04.log
 
 # MATLAB leftovers.
 *.asv
