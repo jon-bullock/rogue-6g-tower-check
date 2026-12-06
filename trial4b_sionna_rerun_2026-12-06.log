@@ -1,0 +1,633 @@
+START 06-Dec-2026 10:44:20 Trial 4b. Existing autoencoder and geometric files. No rebuild. No 1000 UE test.
+
+==== empty Trial 4b ====
+Signal: 3.500 GHz, cell 42, offset 150 Hz, 10 MHz at 30 kHz, Case C, period 20 ms.
+Using enrolled_sionna_empty.mat. Trained on Sionna scene empty. Pass line 0.88.
+Using the tower network in geom_network_empty.mat.
+Geometric tower network trained on Sionna scene empty, tower [0, 0], height 0 m. The path column is the chance the signal came from the expected tower, and it passes at or above one half.
+
+Adversary turned down
+Data: enrolled carrier.
+Channel: Sionna. The recording adds the direct path, wall bounces, and the bend around a corner.
+A link with no arrival is recorded, and the trial continues.
+Scene: Empty (no bounding box).
+Sionna paths: direct on, specular on, diffuse on, refraction on, diffraction on, edge diffraction on, max depth 5.
+Heights: tower 0 m, phone 1.5 m.
+Rogue stays at [700,300].
+  Loc1 (Original) [0,-80]
+  Loc2 [200,400]
+  Loc3 [0,-400]
+  Loc4 [150,-250]
+  Loc5 [-100,-500]
+Loc1 (Original) [0, -80, 1.5] has no scene box.
+  From Legitimate [0, 0, 0]: direct path 80.014 m. Wall bounces: none. Corner bend: none.
+Loc1 (Original) [0, -80, 1.5] has no scene box.
+  From Rogue off the line [700, 300, 0]: direct path 796.494 m. Wall bounces: none. Corner bend: none.
+  Adversary turned down Loc1 (Original), scale 1.00: Autoencoder 1.89, tower chance 0.574, geometric, Autoencoder failed
+  Adversary turned down Loc1 (Original), scale 0.70: Autoencoder 1.41, tower chance 0.0028, geometric, Autoencoder and path failed
+  Adversary turned down Loc1 (Original), scale 0.50: Autoencoder 1.01, tower chance 1, geometric, Autoencoder failed
+  Adversary turned down Loc1 (Original), scale 0.30: Autoencoder 0.783, tower chance 1, geometric, Accepted
+  Adversary turned down Loc1 (Original), scale 0.20: Autoencoder 0.776, tower chance 1, geometric, Accepted
+  Adversary turned down Loc1 (Original), scale 0.10: Autoencoder 0.725, tower chance 0.587, geometric, Accepted
+  Adversary turned down Loc1 (Original), scale 0.05: Autoencoder 0.74, tower chance 1, geometric, Accepted
+  Adversary turned down Loc1 (Original), scale 0.03: Autoencoder 0.744, tower chance 1.96e-06, geometric, Path failed
+Loc2 [200, 400, 1.5] has no scene box.
+  From Legitimate [0, 0, 0]: direct path 447.216 m. Wall bounces: none. Corner bend: none.
+Loc2 [200, 400, 1.5] has no scene box.
+  From Rogue off the line [700, 300, 0]: direct path 509.904 m. Wall bounces: none. Corner bend: none.
+  Adversary turned down Loc2, scale 1.00: Autoencoder 10.2, tower chance 0.992, geometric, Autoencoder failed
+  Adversary turned down Loc2, scale 0.70: Autoencoder 6.29, tower chance 1, geometric, Autoencoder failed
+  Adversary turned down Loc2, scale 0.50: Autoencoder 6.63, tower chance 1, geometric, Autoencoder failed
+  Adversary turned down Loc2, scale 0.30: Autoencoder 8, tower chance 1, geometric, Autoencoder failed
+  Adversary turned down Loc2, scale 0.20: Autoencoder 3.78, tower chance 1, geometric, Autoencoder failed
+  Adversary turned down Loc2, scale 0.10: Autoencoder 1.57, tower chance 1, geometric, Autoencoder failed
+  Adversary turned down Loc2, scale 0.05: Autoencoder 0.854, tower chance 1, geometric, Accepted
+  Adversary turned down Loc2, scale 0.03: Autoencoder 0.839, tower chance 1, geometric, Accepted
+Loc3 [0, -400, 1.5] has no scene box.
+  From Legitimate [0, 0, 0]: direct path 400.003 m. Wall bounces: none. Corner bend: none.
+Loc3 [0, -400, 1.5] has no scene box.
+  From Rogue off the line [700, 300, 0]: direct path 989.951 m. Wall bounces: none. Corner bend: none.
+  Adversary turned down Loc3, scale 1.00: Autoencoder 22.6, tower chance 1, geometric, Autoencoder failed
+  Adversary turned down Loc3, scale 0.70: Autoencoder 11.8, tower chance 1, geometric, Autoencoder failed
+  Adversary turned down Loc3, scale 0.50: Autoencoder 6.11, tower chance 1, geometric, Autoencoder failed
+  Adversary turned down Loc3, scale 0.30: Autoencoder 2.8, tower chance 1, geometric, Autoencoder failed
+  Adversary turned down Loc3, scale 0.20: Autoencoder 1.75, tower chance 1, geometric, Autoencoder failed
+  Adversary turned down Loc3, scale 0.10: Autoencoder 0.924, tower chance 1, geometric, Autoencoder failed
+  Adversary turned down Loc3, scale 0.05: Autoencoder 0.676, tower chance 9.09e-07, geometric, Path failed
+  Adversary turned down Loc3, scale 0.03: Autoencoder 0.74, tower chance 7.5e-07, geometric, Path failed
+Loc4 [150, -250, 1.5] has no scene box.
+  From Legitimate [0, 0, 0]: direct path 291.551 m. Wall bounces: none. Corner bend: none.
+Loc4 [150, -250, 1.5] has no scene box.
+  From Rogue off the line [700, 300, 0]: direct path 777.819 m. Wall bounces: none. Corner bend: none.
+  Adversary turned down Loc4, scale 1.00: Autoencoder 17.5, tower chance 1, geometric, Autoencoder failed
+  Adversary turned down Loc4, scale 0.70: Autoencoder 9.34, tower chance 1, geometric, Autoencoder failed
+  Adversary turned down Loc4, scale 0.50: Autoencoder 5.28, tower chance 1, geometric, Autoencoder failed
+  Adversary turned down Loc4, scale 0.30: Autoencoder 2.31, tower chance 1, geometric, Autoencoder failed
+  Adversary turned down Loc4, scale 0.20: Autoencoder 1.34, tower chance 1, geometric, Autoencoder failed
+  Adversary turned down Loc4, scale 0.10: Autoencoder 0.84, tower chance 1, geometric, Accepted
+  Adversary turned down Loc4, scale 0.05: Autoencoder 0.846, tower chance 1, geometric, Accepted
+  Adversary turned down Loc4, scale 0.03: Autoencoder 0.83, tower chance 1, geometric, Accepted
+Loc5 [-100, -500, 1.5] has no scene box.
+  From Legitimate [0, 0, 0]: direct path 509.904 m. Wall bounces: none. Corner bend: none.
+Loc5 [-100, -500, 1.5] has no scene box.
+  From Rogue off the line [700, 300, 0]: direct path 1131.372 m. Wall bounces: none. Corner bend: none.
+  Adversary turned down Loc5, scale 1.00: Autoencoder 27.5, tower chance 1, geometric, Autoencoder failed
+  Adversary turned down Loc5, scale 0.70: Autoencoder 13.4, tower chance 1, geometric, Autoencoder failed
+  Adversary turned down Loc5, scale 0.50: Autoencoder 7.54, tower chance 1, geometric, Autoencoder failed
+  Adversary turned down Loc5, scale 0.30: Autoencoder 3.17, tower chance 1, geometric, Autoencoder failed
+  Adversary turned down Loc5, scale 0.20: Autoencoder 1.91, tower chance 1, geometric, Autoencoder failed
+  Adversary turned down Loc5, scale 0.10: Autoencoder 0.943, tower chance 1, geometric, Autoencoder failed
+  Adversary turned down Loc5, scale 0.05: Autoencoder 0.837, tower chance 1, geometric, Accepted
+  Adversary turned down Loc5, scale 0.03: Autoencoder 0.723, tower chance 1, geometric, Accepted
+Accepted on 11 of 40 rows.
+                           Case                            Autoencoder       Path                   Check            
+    ___________________________________________________    ___________    __________    _____________________________
+
+    "Adversary turned down Loc1 (Original), scale 1.00"       1.8906         0.57385    "Autoencoder failed"         
+    "Adversary turned down Loc1 (Original), scale 0.70"       1.4103       0.0028006    "Autoencoder and path failed"
+    "Adversary turned down Loc1 (Original), scale 0.50"       1.0066               1    "Autoencoder failed"         
+    "Adversary turned down Loc1 (Original), scale 0.30"      0.78333               1    "Accepted"                   
+    "Adversary turned down Loc1 (Original), scale 0.20"      0.77557               1    "Accepted"                   
+    "Adversary turned down Loc1 (Original), scale 0.10"      0.72546         0.58715    "Accepted"                   
+    "Adversary turned down Loc1 (Original), scale 0.05"      0.74003               1    "Accepted"                   
+    "Adversary turned down Loc1 (Original), scale 0.03"      0.74391      1.9592e-06    "Path failed"                
+    "Adversary turned down Loc2, scale 1.00"                  10.221         0.99157    "Autoencoder failed"         
+    "Adversary turned down Loc2, scale 0.70"                  6.2871               1    "Autoencoder failed"         
+    "Adversary turned down Loc2, scale 0.50"                  6.6257               1    "Autoencoder failed"         
+    "Adversary turned down Loc2, scale 0.30"                  7.9959               1    "Autoencoder failed"         
+    "Adversary turned down Loc2, scale 0.20"                  3.7756               1    "Autoencoder failed"         
+    "Adversary turned down Loc2, scale 0.10"                  1.5675               1    "Autoencoder failed"         
+    "Adversary turned down Loc2, scale 0.05"                 0.85354               1    "Accepted"                   
+    "Adversary turned down Loc2, scale 0.03"                 0.83896               1    "Accepted"                   
+    "Adversary turned down Loc3, scale 1.00"                  22.648               1    "Autoencoder failed"         
+    "Adversary turned down Loc3, scale 0.70"                  11.788               1    "Autoencoder failed"         
+    "Adversary turned down Loc3, scale 0.50"                  6.1054               1    "Autoencoder failed"         
+    "Adversary turned down Loc3, scale 0.30"                  2.8039               1    "Autoencoder failed"         
+    "Adversary turned down Loc3, scale 0.20"                  1.7517               1    "Autoencoder failed"         
+    "Adversary turned down Loc3, scale 0.10"                 0.92358               1    "Autoencoder failed"         
+    "Adversary turned down Loc3, scale 0.05"                 0.67649      9.0869e-07    "Path failed"                
+    "Adversary turned down Loc3, scale 0.03"                 0.74046      7.5039e-07    "Path failed"                
+    "Adversary turned down Loc4, scale 1.00"                  17.518               1    "Autoencoder failed"         
+    "Adversary turned down Loc4, scale 0.70"                  9.3386               1    "Autoencoder failed"         
+    "Adversary turned down Loc4, scale 0.50"                  5.2801               1    "Autoencoder failed"         
+    "Adversary turned down Loc4, scale 0.30"                  2.3099               1    "Autoencoder failed"         
+    "Adversary turned down Loc4, scale 0.20"                  1.3442               1    "Autoencoder failed"         
+    "Adversary turned down Loc4, scale 0.10"                 0.84022               1    "Accepted"                   
+    "Adversary turned down Loc4, scale 0.05"                 0.84617               1    "Accepted"                   
+    "Adversary turned down Loc4, scale 0.03"                 0.82966               1    "Accepted"                   
+    "Adversary turned down Loc5, scale 1.00"                  27.497         0.99999    "Autoencoder failed"         
+    "Adversary turned down Loc5, scale 0.70"                  13.407               1    "Autoencoder failed"         
+    "Adversary turned down Loc5, scale 0.50"                  7.5393               1    "Autoencoder failed"         
+    "Adversary turned down Loc5, scale 0.30"                  3.1675               1    "Autoencoder failed"         
+    "Adversary turned down Loc5, scale 0.20"                  1.9111               1    "Autoencoder failed"         
+    "Adversary turned down Loc5, scale 0.10"                 0.94298               1    "Autoencoder failed"         
+    "Adversary turned down Loc5, scale 0.05"                 0.83703               1    "Accepted"                   
+    "Adversary turned down Loc5, scale 0.03"                 0.72272               1    "Accepted"                   
+
+
+==== etoile Trial 4b ====
+Signal: 3.500 GHz, cell 42, offset 150 Hz, 10 MHz at 30 kHz, Case C, period 20 ms.
+Using enrolled_sionna_etoile.mat. Trained on Sionna scene etoile. Pass line 0.427.
+Using the tower network in geom_network_etoile.mat.
+Geometric tower network trained on Sionna scene etoile, tower [-130, 20], height 49 m. The path column is the chance the signal came from the expected tower, and it passes at or above one half.
+
+Adversary turned down
+Data: enrolled carrier.
+Channel: Sionna. The recording adds the direct path, wall bounces, and the bend around a corner.
+A link with no arrival is recorded, and the trial continues.
+Scene: Etoile  x [-426.8, 426.8], y [-338.1, 338.1], z [0, 50] m.
+Sionna paths: direct on, specular on, diffuse on, refraction on, diffraction on, edge diffraction on, max depth 5.
+Legitimate site [-130,20], height 49 m.
+Rogue [310.423,122.931], height 49 m.
+Rogue stays at [310.423,122.931].
+  Loc1 (Original) [0,-80], height 1.5 m
+  Loc2 [197.504,338.05], height 1.5 m
+  Loc3 [1.49815,-338.018], height 1.5 m
+  Loc4 [150,-250], height 1.5 m
+  Loc5 [-97.5004,-338.019], height 1.5 m
+Loc1 (Original) [0, -80, 1.5] is inside the scene box.
+  From Legitimate [-130, 20, 49]: direct path none. Wall bounces: none. Corner bend: 215.144 m. Refraction: 170.752 m, 171.836 m, 176.858 m, 185.634 m, 185.736 m, 188.205 m, 194.522 m, 231.709 m, 262.476 m, 286.263 m, 286.263 m.
+Loc1 (Original) [0, -80, 1.5] is inside the scene box.
+  From Rogue off the line [310.423, 122.931, 49]: direct path none. Wall bounces: none. Corner bend: none. Refraction: 373.898 m, 424.904 m, 448.669 m.
+  Adversary turned down Loc1 (Original), scale 1.00: Autoencoder 14.5, tower chance 0.172, geometric, Autoencoder and path failed
+  Adversary turned down Loc1 (Original), scale 0.70: Autoencoder 8.11, tower chance 1, geometric, Autoencoder failed
+  Adversary turned down Loc1 (Original), scale 0.50: Autoencoder 5.09, tower chance 1, geometric, Autoencoder failed
+  Adversary turned down Loc1 (Original), scale 0.30: Autoencoder 2.89, tower chance 1, geometric, Autoencoder failed
+  Adversary turned down Loc1 (Original), scale 0.20: Autoencoder 2.22, tower chance 1, geometric, Autoencoder failed
+  Adversary turned down Loc1 (Original), scale 0.10: Autoencoder 1.69, tower chance 1, geometric, Autoencoder failed
+  Adversary turned down Loc1 (Original), scale 0.05: Autoencoder 1.71, tower chance 1, geometric, Autoencoder failed
+  Adversary turned down Loc1 (Original), scale 0.03: Autoencoder 1.56, tower chance 1, geometric, Autoencoder failed
+Loc2 [197.5, 338.1, 1.5] is inside the scene box.
+  From Legitimate [-130, 20, 49]: direct path none. Wall bounces: none. Corner bend: 477.683 m, 477.990 m, 502.987 m, 588.116 m, 588.366 m.
+Loc2 [197.5, 338.1, 1.5] is inside the scene box.
+  From Rogue off the line [310.423, 122.931, 49]: direct path 247.555 m. Wall bounces: 248.148 m. Corner bend: 247.772 m, 248.197 m, 248.240 m, 249.192 m, 322.789 m, 415.634 m, 712.062 m, 712.269 m. Refraction: 248.069 m.
+  Adversary turned down Loc2, scale 1.00: Autoencoder 0.192, tower chance 1.91e-07, geometric, Early arrival and path failed
+  Adversary turned down Loc2, scale 0.70: Autoencoder 0.186, tower chance 1.91e-07, geometric, Early arrival and path failed
+  Adversary turned down Loc2, scale 0.50: Autoencoder 0.211, tower chance 1.92e-07, geometric, Early arrival and path failed
+  Adversary turned down Loc2, scale 0.30: Autoencoder 0.23, tower chance 1.92e-07, geometric, Early arrival and path failed
+  Adversary turned down Loc2, scale 0.20: Autoencoder 0.244, tower chance 1.91e-07, geometric, Early arrival and path failed
+  Adversary turned down Loc2, scale 0.10: Autoencoder 0.344, tower chance 1.98e-07, geometric, Early arrival and path failed
+  Adversary turned down Loc2, scale 0.05: Autoencoder 0.768, tower chance 2.1e-07, geometric, Early arrival, autoencoder, and path failed
+  Adversary turned down Loc2, scale 0.03: Autoencoder 1.8, tower chance 2.44e-07, geometric, Early arrival, autoencoder, and path failed
+Loc3 [1.498, -338, 1.5] is inside the scene box.
+  From Legitimate [-130, 20, 49]: direct path none. Wall bounces: none. Corner bend: 384.437 m, 420.559 m, 420.909 m, 424.058 m, 424.058 m, 424.404 m, 430.935 m, 430.935 m, 431.276 m, 431.276 m, 438.710 m, 439.045 m, 569.205 m, 585.364 m, 585.364 m. Refraction: 395.023 m, 395.395 m, 496.543 m.
+Loc3 [1.498, -338, 1.5] is inside the scene box.
+  From Rogue off the line [310.423, 122.931, 49]: direct path none. Wall bounces: none. Corner bend: 563.278 m. Refraction: 580.585 m, 581.313 m, 600.008 m, 631.456 m.
+  Adversary turned down Loc3, scale 1.00: Autoencoder 7.51, tower chance 0.573, geometric, Autoencoder failed
+  Adversary turned down Loc3, scale 0.70: Autoencoder 4.36, tower chance 0.992, geometric, Autoencoder failed
+  Adversary turned down Loc3, scale 0.50: Autoencoder 3, tower chance 0.999, geometric, Autoencoder failed
+  Adversary turned down Loc3, scale 0.30: Autoencoder 1.82, tower chance 0.999, geometric, Autoencoder failed
+  Adversary turned down Loc3, scale 0.20: Autoencoder 1.46, tower chance 0.999, geometric, Autoencoder failed
+  Adversary turned down Loc3, scale 0.10: Autoencoder 1.3, tower chance 1, geometric, Autoencoder failed
+  Adversary turned down Loc3, scale 0.05: Autoencoder 1.08, tower chance 1, geometric, Autoencoder failed
+  Adversary turned down Loc3, scale 0.03: Autoencoder 1.03, tower chance 1, geometric, Autoencoder failed
+Loc4 [150, -250, 1.5] is inside the scene box.
+  From Legitimate [-130, 20, 49]: direct path none. Wall bounces: none. Corner bend: 397.083 m, 529.551 m.
+Loc4 [150, -250, 1.5] is inside the scene box.
+  From Rogue off the line [310.423, 122.931, 49]: direct path none. Wall bounces: none. Corner bend: none. Refraction: 408.741 m, 408.763 m, 408.860 m, 409.101 m, 411.445 m.
+  Adversary turned down Loc4, scale 1.00: Autoencoder 0.177, tower chance 2e-05, geometric, Path failed
+  Adversary turned down Loc4, scale 0.70: Autoencoder 0.209, tower chance 2.02e-05, geometric, Path failed
+  Adversary turned down Loc4, scale 0.50: Autoencoder 0.187, tower chance 2.01e-05, geometric, Path failed
+  Adversary turned down Loc4, scale 0.30: Autoencoder 0.176, tower chance 1.95e-05, geometric, Path failed
+  Adversary turned down Loc4, scale 0.20: Autoencoder 0.167, tower chance 1.93e-05, geometric, Path failed
+  Adversary turned down Loc4, scale 0.10: Autoencoder 0.17, tower chance 2.25e-05, geometric, Path failed
+  Adversary turned down Loc4, scale 0.05: Autoencoder 0.21, tower chance 3.15e-05, geometric, Path failed
+  Adversary turned down Loc4, scale 0.03: Autoencoder 0.231, tower chance 0.00374, geometric, Path failed
+Loc5 [-97.5, -338, 1.5] is inside the scene box.
+  From Legitimate [-130, 20, 49]: direct path 362.616 m. Wall bounces: 363.021 m. Corner bend: 362.692 m, 363.089 m, 364.350 m, 366.383 m, 366.526 m, 366.526 m, 366.706 m, 366.784 m, 366.918 m, 366.927 m, 366.982 m, 367.107 m, 367.565 m, 367.725 m, 368.125 m, 368.956 m, 373.336 m, 496.756 m, 496.756 m, 497.052 m, 497.052 m, 512.314 m, 512.601 m, 515.627 m. Refraction: 364.702 m, 365.052 m, 367.133 m, 373.248 m, 373.641 m, 374.277 m, 374.669 m, 384.371 m, 387.302 m, 387.681 m, 419.402 m, 419.479 m, 452.963 m.
+Loc5 [-97.5, -338, 1.5] is inside the scene box.
+  From Rogue off the line [310.423, 122.931, 49]: direct path none. Wall bounces: none. Corner bend: 802.623 m, 802.806 m, 806.709 m, 807.677 m, 810.978 m, 816.046 m. Refraction: 641.451 m, 814.231 m, 824.077 m, 825.049 m, 836.325 m.
+  Adversary turned down Loc5, scale 1.00: Autoencoder 0.207, tower chance 2.95e-08, geometric, Path failed
+  Adversary turned down Loc5, scale 0.70: Autoencoder 0.194, tower chance 1, geometric, Accepted
+  Adversary turned down Loc5, scale 0.50: Autoencoder 0.208, tower chance 1, geometric, Accepted
+  Adversary turned down Loc5, scale 0.30: Autoencoder 0.213, tower chance 1, geometric, Accepted
+  Adversary turned down Loc5, scale 0.20: Autoencoder 0.208, tower chance 1, geometric, Accepted
+  Adversary turned down Loc5, scale 0.10: Autoencoder 0.199, tower chance 1, geometric, Accepted
+  Adversary turned down Loc5, scale 0.05: Autoencoder 0.2, tower chance 2.96e-08, geometric, Path failed
+  Adversary turned down Loc5, scale 0.03: Autoencoder 0.198, tower chance 1, geometric, Accepted
+Accepted on 6 of 40 rows.
+                           Case                            Autoencoder       Path                           Check                    
+    ___________________________________________________    ___________    __________    _____________________________________________
+
+    "Adversary turned down Loc1 (Original), scale 1.00"       14.483         0.17174    "Autoencoder and path failed"                
+    "Adversary turned down Loc1 (Original), scale 0.70"       8.1149         0.99985    "Autoencoder failed"                         
+    "Adversary turned down Loc1 (Original), scale 0.50"       5.0901         0.99995    "Autoencoder failed"                         
+    "Adversary turned down Loc1 (Original), scale 0.30"       2.8888         0.99997    "Autoencoder failed"                         
+    "Adversary turned down Loc1 (Original), scale 0.20"       2.2228         0.99997    "Autoencoder failed"                         
+    "Adversary turned down Loc1 (Original), scale 0.10"       1.6865         0.99997    "Autoencoder failed"                         
+    "Adversary turned down Loc1 (Original), scale 0.05"       1.7126         0.99997    "Autoencoder failed"                         
+    "Adversary turned down Loc1 (Original), scale 0.03"        1.558         0.99997    "Autoencoder failed"                         
+    "Adversary turned down Loc2, scale 1.00"                 0.19223      1.9112e-07    "Early arrival and path failed"              
+    "Adversary turned down Loc2, scale 0.70"                 0.18639      1.9075e-07    "Early arrival and path failed"              
+    "Adversary turned down Loc2, scale 0.50"                 0.21085      1.9204e-07    "Early arrival and path failed"              
+    "Adversary turned down Loc2, scale 0.30"                 0.23007      1.9231e-07    "Early arrival and path failed"              
+    "Adversary turned down Loc2, scale 0.20"                 0.24382      1.9078e-07    "Early arrival and path failed"              
+    "Adversary turned down Loc2, scale 0.10"                 0.34429      1.9752e-07    "Early arrival and path failed"              
+    "Adversary turned down Loc2, scale 0.05"                 0.76761      2.1007e-07    "Early arrival, autoencoder, and path failed"
+    "Adversary turned down Loc2, scale 0.03"                  1.7965      2.4406e-07    "Early arrival, autoencoder, and path failed"
+    "Adversary turned down Loc3, scale 1.00"                  7.5136         0.57259    "Autoencoder failed"                         
+    "Adversary turned down Loc3, scale 0.70"                  4.3587         0.99192    "Autoencoder failed"                         
+    "Adversary turned down Loc3, scale 0.50"                  2.9971         0.99857    "Autoencoder failed"                         
+    "Adversary turned down Loc3, scale 0.30"                  1.8218         0.99922    "Autoencoder failed"                         
+    "Adversary turned down Loc3, scale 0.20"                  1.4579         0.99947    "Autoencoder failed"                         
+    "Adversary turned down Loc3, scale 0.10"                  1.2997         0.99959    "Autoencoder failed"                         
+    "Adversary turned down Loc3, scale 0.05"                   1.078         0.99961    "Autoencoder failed"                         
+    "Adversary turned down Loc3, scale 0.03"                  1.0315         0.99962    "Autoencoder failed"                         
+    "Adversary turned down Loc4, scale 1.00"                 0.17703      2.0018e-05    "Path failed"                                
+    "Adversary turned down Loc4, scale 0.70"                 0.20916      2.0245e-05    "Path failed"                                
+    "Adversary turned down Loc4, scale 0.50"                 0.18672      2.0139e-05    "Path failed"                                
+    "Adversary turned down Loc4, scale 0.30"                 0.17632      1.9505e-05    "Path failed"                                
+    "Adversary turned down Loc4, scale 0.20"                 0.16723      1.9315e-05    "Path failed"                                
+    "Adversary turned down Loc4, scale 0.10"                 0.17012      2.2457e-05    "Path failed"                                
+    "Adversary turned down Loc4, scale 0.05"                 0.21019      3.1502e-05    "Path failed"                                
+    "Adversary turned down Loc4, scale 0.03"                 0.23054       0.0037426    "Path failed"                                
+    "Adversary turned down Loc5, scale 1.00"                 0.20673      2.9496e-08    "Path failed"                                
+    "Adversary turned down Loc5, scale 0.70"                 0.19378         0.99961    "Accepted"                                   
+    "Adversary turned down Loc5, scale 0.50"                 0.20814         0.99962    "Accepted"                                   
+    "Adversary turned down Loc5, scale 0.30"                 0.21297          0.9996    "Accepted"                                   
+    "Adversary turned down Loc5, scale 0.20"                 0.20783         0.99962    "Accepted"                                   
+    "Adversary turned down Loc5, scale 0.10"                 0.19927         0.99961    "Accepted"                                   
+    "Adversary turned down Loc5, scale 0.05"                 0.19991      2.9567e-08    "Path failed"                                
+    "Adversary turned down Loc5, scale 0.03"                 0.19802          0.9996    "Accepted"                                   
+
+
+==== munich Trial 4b ====
+Signal: 3.500 GHz, cell 42, offset 150 Hz, 10 MHz at 30 kHz, Case C, period 20 ms.
+Using enrolled_sionna_munich.mat. Trained on Sionna scene munich. Pass line 0.847.
+Using the tower network in geom_network_munich.mat.
+Geometric tower network trained on Sionna scene munich, tower [-20, -60], height 80 m. The path column is the chance the signal came from the expected tower, and it passes at or above one half.
+
+Adversary turned down
+Data: enrolled carrier.
+Channel: Sionna. The recording adds the direct path, wall bounces, and the bend around a corner.
+A link with no arrival is recorded, and the trial continues.
+Scene: Munich  x [-805.6, 669.9], y [-688.6, 517], z [0, 98.57] m.
+Sionna paths: direct on, specular on, diffuse on, refraction on, diffraction on, edge diffraction on, max depth 5.
+Legitimate site [-20,-60], height 80 m.
+Rogue [580,243.027], height 45 m.
+Rogue stays at [580,243.027].
+  Loc1 (Original) [0,-80], height 1.5 m
+  Loc2 [200,400], height 1.5 m
+  Loc3 [4.54452,-393.416], height 1.5 m
+  Loc4 [144.723,-252.856], height 1.5 m
+  Loc5 [-100,-500], height 1.5 m
+Loc1 (Original) [0, -80, 1.5] is inside the scene box.
+  From Legitimate [-20, -60, 80]: direct path none. Wall bounces: none. Corner bend: 83.968 m, 84.071 m, 94.717 m, 96.918 m, 105.093 m, 115.803 m, 118.700 m, 148.672 m, 152.094 m, 203.939 m. Refraction: 104.380 m, 107.391 m, 118.895 m, 119.877 m, 123.604 m, 129.681 m, 131.021 m, 142.472 m, 149.874 m, 149.874 m, 150.551 m, 161.672 m, 166.331 m, 167.089 m, 167.107 m, 167.155 m, 169.137 m, 170.924 m, 180.052 m, 180.722 m, 192.404 m.
+Loc1 (Original) [0, -80, 1.5] is inside the scene box.
+  From Rogue off the line [580, 243.027, 45]: no arrival. Sionna returned no path for scene munich. Missing: the direct path, the wall bounces, the refracted rays, the corner bend.
+  Adversary turned down Loc1 (Original), scale 1.00: Not scored. Rogue: Sionna returned no path for scene munich. Missing: the direct path, the wall bounces, the refracted rays, the corner bend.
+  Adversary turned down Loc1 (Original), scale 0.70: Not scored. Rogue: Sionna returned no path for scene munich. Missing: the direct path, the wall bounces, the refracted rays, the corner bend.
+  Adversary turned down Loc1 (Original), scale 0.50: Not scored. Rogue: Sionna returned no path for scene munich. Missing: the direct path, the wall bounces, the refracted rays, the corner bend.
+  Adversary turned down Loc1 (Original), scale 0.30: Not scored. Rogue: Sionna returned no path for scene munich. Missing: the direct path, the wall bounces, the refracted rays, the corner bend.
+  Adversary turned down Loc1 (Original), scale 0.20: Not scored. Rogue: Sionna returned no path for scene munich. Missing: the direct path, the wall bounces, the refracted rays, the corner bend.
+  Adversary turned down Loc1 (Original), scale 0.10: Not scored. Rogue: Sionna returned no path for scene munich. Missing: the direct path, the wall bounces, the refracted rays, the corner bend.
+  Adversary turned down Loc1 (Original), scale 0.05: Not scored. Rogue: Sionna returned no path for scene munich. Missing: the direct path, the wall bounces, the refracted rays, the corner bend.
+  Adversary turned down Loc1 (Original), scale 0.03: Not scored. Rogue: Sionna returned no path for scene munich. Missing: the direct path, the wall bounces, the refracted rays, the corner bend.
+Loc2 [200, 400, 1.5] is inside the scene box.
+  From Legitimate [-20, -60, 80]: direct path none. Wall bounces: none. Corner bend: 575.716 m. Refraction: 573.845 m, 608.686 m, 733.375 m.
+Loc2 [200, 400, 1.5] is inside the scene box.
+  From Rogue off the line [580, 243.027, 45]: direct path none. Wall bounces: none. Corner bend: 483.419 m. Refraction: 415.080 m, 416.261 m, 481.174 m, 486.737 m, 527.329 m.
+  Adversary turned down Loc2, scale 1.00: Autoencoder 21.6, tower chance 0.000747, geometric, Autoencoder and path failed
+  Adversary turned down Loc2, scale 0.70: Autoencoder 23, tower chance 0.00108, geometric, Autoencoder and path failed
+  Adversary turned down Loc2, scale 0.50: Autoencoder 23.4, tower chance 4.45e-06, geometric, Autoencoder and path failed
+  Adversary turned down Loc2, scale 0.30: Autoencoder 23.5, tower chance 0.00464, geometric, Autoencoder and path failed
+  Adversary turned down Loc2, scale 0.20: Autoencoder 21.6, tower chance 0.0052, geometric, Autoencoder and path failed
+  Adversary turned down Loc2, scale 0.10: Autoencoder 19.6, tower chance 0.255, geometric, Autoencoder and path failed
+  Adversary turned down Loc2, scale 0.05: Autoencoder 18.5, tower chance 0.274, geometric, Autoencoder and path failed
+  Adversary turned down Loc2, scale 0.03: Autoencoder 18.9, tower chance 0.262, geometric, Autoencoder and path failed
+Loc3 [4.545, -393.4, 1.5] is inside the scene box.
+  From Legitimate [-20, -60, 80]: direct path none. Wall bounces: none. Corner bend: 370.930 m, 370.930 m, 370.950 m, 371.576 m, 371.576 m, 393.319 m, 393.363 m, 393.929 m, 398.630 m, 399.226 m, 410.139 m, 410.197 m, 410.724 m, 415.507 m, 418.585 m, 418.585 m, 419.158 m, 423.977 m, 424.538 m, 445.391 m, 445.391 m, 445.930 m, 445.930 m, 782.880 m. Refraction: 418.122 m, 418.180 m.
+Loc3 [4.545, -393.4, 1.5] is inside the scene box.
+  From Rogue off the line [580, 243.027, 45]: no arrival. Sionna returned no path for scene munich. Missing: the direct path, the wall bounces, the refracted rays, the corner bend.
+  Adversary turned down Loc3, scale 1.00: Not scored. Rogue: Sionna returned no path for scene munich. Missing: the direct path, the wall bounces, the refracted rays, the corner bend.
+  Adversary turned down Loc3, scale 0.70: Not scored. Rogue: Sionna returned no path for scene munich. Missing: the direct path, the wall bounces, the refracted rays, the corner bend.
+  Adversary turned down Loc3, scale 0.50: Not scored. Rogue: Sionna returned no path for scene munich. Missing: the direct path, the wall bounces, the refracted rays, the corner bend.
+  Adversary turned down Loc3, scale 0.30: Not scored. Rogue: Sionna returned no path for scene munich. Missing: the direct path, the wall bounces, the refracted rays, the corner bend.
+  Adversary turned down Loc3, scale 0.20: Not scored. Rogue: Sionna returned no path for scene munich. Missing: the direct path, the wall bounces, the refracted rays, the corner bend.
+  Adversary turned down Loc3, scale 0.10: Not scored. Rogue: Sionna returned no path for scene munich. Missing: the direct path, the wall bounces, the refracted rays, the corner bend.
+  Adversary turned down Loc3, scale 0.05: Not scored. Rogue: Sionna returned no path for scene munich. Missing: the direct path, the wall bounces, the refracted rays, the corner bend.
+  Adversary turned down Loc3, scale 0.03: Not scored. Rogue: Sionna returned no path for scene munich. Missing: the direct path, the wall bounces, the refracted rays, the corner bend.
+Loc4 [144.7, -252.9, 1.5] is inside the scene box.
+  From Legitimate [-20, -60, 80]: direct path none. Wall bounces: none. Corner bend: 281.012 m. Refraction: 265.498 m, 266.396 m, 266.528 m, 267.289 m, 267.295 m, 268.484 m, 273.760 m, 274.350 m, 274.350 m, 274.826 m, 280.231 m, 340.375 m.
+Loc4 [144.7, -252.9, 1.5] is inside the scene box.
+  From Rogue off the line [580, 243.027, 45]: no arrival. Sionna returned no path for scene munich. Missing: the direct path, the wall bounces, the refracted rays, the corner bend.
+  Adversary turned down Loc4, scale 1.00: Not scored. Rogue: Sionna returned no path for scene munich. Missing: the direct path, the wall bounces, the refracted rays, the corner bend.
+  Adversary turned down Loc4, scale 0.70: Not scored. Rogue: Sionna returned no path for scene munich. Missing: the direct path, the wall bounces, the refracted rays, the corner bend.
+  Adversary turned down Loc4, scale 0.50: Not scored. Rogue: Sionna returned no path for scene munich. Missing: the direct path, the wall bounces, the refracted rays, the corner bend.
+  Adversary turned down Loc4, scale 0.30: Not scored. Rogue: Sionna returned no path for scene munich. Missing: the direct path, the wall bounces, the refracted rays, the corner bend.
+  Adversary turned down Loc4, scale 0.20: Not scored. Rogue: Sionna returned no path for scene munich. Missing: the direct path, the wall bounces, the refracted rays, the corner bend.
+  Adversary turned down Loc4, scale 0.10: Not scored. Rogue: Sionna returned no path for scene munich. Missing: the direct path, the wall bounces, the refracted rays, the corner bend.
+  Adversary turned down Loc4, scale 0.05: Not scored. Rogue: Sionna returned no path for scene munich. Missing: the direct path, the wall bounces, the refracted rays, the corner bend.
+  Adversary turned down Loc4, scale 0.03: Not scored. Rogue: Sionna returned no path for scene munich. Missing: the direct path, the wall bounces, the refracted rays, the corner bend.
+Loc5 [-100, -500, 1.5] is inside the scene box.
+  From Legitimate [-20, -60, 80]: direct path none. Wall bounces: none. Corner bend: 464.277 m, 464.808 m, 465.846 m, 504.426 m, 511.701 m, 512.169 m, 564.147 m, 826.160 m. Refraction: 454.051 m, 454.057 m, 454.579 m, 455.136 m, 464.006 m, 464.523 m, 504.902 m.
+Loc5 [-100, -500, 1.5] is inside the scene box.
+  From Rogue off the line [580, 243.027, 45]: no arrival. Sionna returned no path for scene munich. Missing: the direct path, the wall bounces, the refracted rays, the corner bend.
+  Adversary turned down Loc5, scale 1.00: Not scored. Rogue: Sionna returned no path for scene munich. Missing: the direct path, the wall bounces, the refracted rays, the corner bend.
+  Adversary turned down Loc5, scale 0.70: Not scored. Rogue: Sionna returned no path for scene munich. Missing: the direct path, the wall bounces, the refracted rays, the corner bend.
+  Adversary turned down Loc5, scale 0.50: Not scored. Rogue: Sionna returned no path for scene munich. Missing: the direct path, the wall bounces, the refracted rays, the corner bend.
+  Adversary turned down Loc5, scale 0.30: Not scored. Rogue: Sionna returned no path for scene munich. Missing: the direct path, the wall bounces, the refracted rays, the corner bend.
+  Adversary turned down Loc5, scale 0.20: Not scored. Rogue: Sionna returned no path for scene munich. Missing: the direct path, the wall bounces, the refracted rays, the corner bend.
+  Adversary turned down Loc5, scale 0.10: Not scored. Rogue: Sionna returned no path for scene munich. Missing: the direct path, the wall bounces, the refracted rays, the corner bend.
+  Adversary turned down Loc5, scale 0.05: Not scored. Rogue: Sionna returned no path for scene munich. Missing: the direct path, the wall bounces, the refracted rays, the corner bend.
+  Adversary turned down Loc5, scale 0.03: Not scored. Rogue: Sionna returned no path for scene munich. Missing: the direct path, the wall bounces, the refracted rays, the corner bend.
+Accepted on 0 of 40 rows.
+32 rows were not scored because that link had no arrival.
+                           Case                            Autoencoder       Path                   Check            
+    ___________________________________________________    ___________    __________    _____________________________
+
+    "Adversary turned down Loc1 (Original), scale 1.00"         NaN              NaN    "Not scored"                 
+    "Adversary turned down Loc1 (Original), scale 0.70"         NaN              NaN    "Not scored"                 
+    "Adversary turned down Loc1 (Original), scale 0.50"         NaN              NaN    "Not scored"                 
+    "Adversary turned down Loc1 (Original), scale 0.30"         NaN              NaN    "Not scored"                 
+    "Adversary turned down Loc1 (Original), scale 0.20"         NaN              NaN    "Not scored"                 
+    "Adversary turned down Loc1 (Original), scale 0.10"         NaN              NaN    "Not scored"                 
+    "Adversary turned down Loc1 (Original), scale 0.05"         NaN              NaN    "Not scored"                 
+    "Adversary turned down Loc1 (Original), scale 0.03"         NaN              NaN    "Not scored"                 
+    "Adversary turned down Loc2, scale 1.00"                 21.584       0.00074689    "Autoencoder and path failed"
+    "Adversary turned down Loc2, scale 0.70"                 23.036        0.0010806    "Autoencoder and path failed"
+    "Adversary turned down Loc2, scale 0.50"                  23.37       4.4506e-06    "Autoencoder and path failed"
+    "Adversary turned down Loc2, scale 0.30"                 23.501        0.0046444    "Autoencoder and path failed"
+    "Adversary turned down Loc2, scale 0.20"                 21.622        0.0051965    "Autoencoder and path failed"
+    "Adversary turned down Loc2, scale 0.10"                 19.554          0.25459    "Autoencoder and path failed"
+    "Adversary turned down Loc2, scale 0.05"                 18.452          0.27401    "Autoencoder and path failed"
+    "Adversary turned down Loc2, scale 0.03"                 18.866          0.26214    "Autoencoder and path failed"
+    "Adversary turned down Loc3, scale 1.00"                    NaN              NaN    "Not scored"                 
+    "Adversary turned down Loc3, scale 0.70"                    NaN              NaN    "Not scored"                 
+    "Adversary turned down Loc3, scale 0.50"                    NaN              NaN    "Not scored"                 
+    "Adversary turned down Loc3, scale 0.30"                    NaN              NaN    "Not scored"                 
+    "Adversary turned down Loc3, scale 0.20"                    NaN              NaN    "Not scored"                 
+    "Adversary turned down Loc3, scale 0.10"                    NaN              NaN    "Not scored"                 
+    "Adversary turned down Loc3, scale 0.05"                    NaN              NaN    "Not scored"                 
+    "Adversary turned down Loc3, scale 0.03"                    NaN              NaN    "Not scored"                 
+    "Adversary turned down Loc4, scale 1.00"                    NaN              NaN    "Not scored"                 
+    "Adversary turned down Loc4, scale 0.70"                    NaN              NaN    "Not scored"                 
+    "Adversary turned down Loc4, scale 0.50"                    NaN              NaN    "Not scored"                 
+    "Adversary turned down Loc4, scale 0.30"                    NaN              NaN    "Not scored"                 
+    "Adversary turned down Loc4, scale 0.20"                    NaN              NaN    "Not scored"                 
+    "Adversary turned down Loc4, scale 0.10"                    NaN              NaN    "Not scored"                 
+    "Adversary turned down Loc4, scale 0.05"                    NaN              NaN    "Not scored"                 
+    "Adversary turned down Loc4, scale 0.03"                    NaN              NaN    "Not scored"                 
+    "Adversary turned down Loc5, scale 1.00"                    NaN              NaN    "Not scored"                 
+    "Adversary turned down Loc5, scale 0.70"                    NaN              NaN    "Not scored"                 
+    "Adversary turned down Loc5, scale 0.50"                    NaN              NaN    "Not scored"                 
+    "Adversary turned down Loc5, scale 0.30"                    NaN              NaN    "Not scored"                 
+    "Adversary turned down Loc5, scale 0.20"                    NaN              NaN    "Not scored"                 
+    "Adversary turned down Loc5, scale 0.10"                    NaN              NaN    "Not scored"                 
+    "Adversary turned down Loc5, scale 0.05"                    NaN              NaN    "Not scored"                 
+    "Adversary turned down Loc5, scale 0.03"                    NaN              NaN    "Not scored"                 
+
+
+==== florence Trial 4b ====
+Signal: 3.500 GHz, cell 42, offset 150 Hz, 10 MHz at 30 kHz, Case C, period 20 ms.
+Using enrolled_sionna_florence.mat. Trained on Sionna scene florence. Pass line 0.212.
+Using the tower network in geom_network_florence.mat.
+Geometric tower network trained on Sionna scene florence, tower [0, 0], height 20 m. The path column is the chance the signal came from the expected tower, and it passes at or above one half.
+
+Adversary turned down
+Data: enrolled carrier.
+Channel: Sionna. The recording adds the direct path, wall bounces, and the bend around a corner.
+A link with no arrival is recorded, and the trial continues.
+Scene: Florence  x [-478.7, 521.3], y [-550, 550], z [0, 114.5] m.
+Sionna paths: direct on, specular on, diffuse on, refraction on, diffraction on, edge diffraction on, max depth 5.
+Legitimate site [0,0], height 20 m.
+Rogue [350,200], height 20 m.
+Rogue stays at [350,200].
+  Loc1 (Original) [0,-80], height 1.5 m
+  Loc2 [207.569,388.222], height 1.5 m
+  Loc3 [0,-400], height 1.5 m
+  Loc4 [150,-248], height 1.5 m
+  Loc5 [-100,-500], height 1.5 m
+Loc1 (Original) [0, -80, 1.5] is inside the scene box.
+  From Legitimate [0, 0, 20]: direct path 82.111 m. Wall bounces: 82.839 m. Corner bend: 82.111 m, 82.839 m, 83.307 m, 84.024 m, 92.236 m, 92.683 m, 92.884 m, 93.328 m, 94.095 m, 94.270 m, 94.392 m, 94.392 m, 94.605 m, 94.731 m, 95.025 m, 95.026 m, 95.237 m, 95.599 m, 95.806 m, 96.225 m, 96.466 m, 97.086 m, 98.064 m, 98.674 m, 98.730 m, 99.336 m, 116.358 m, 116.358 m, 116.873 m, 117.538 m, 117.538 m, 117.945 m, 117.945 m, 118.452 m, 123.715 m, 127.672 m, 128.430 m, 130.484 m, 130.943 m, 132.958 m, 133.314 m, 133.408 m, 133.763 m, 134.356 m, 134.848 m, 135.078 m, 135.293 m, 135.370 m, 135.789 m, 136.230 m, 155.562 m, 158.367 m, 158.367 m, 158.745 m, 158.745 m, 160.124 m, 160.124 m, 160.498 m, 160.498 m, 166.998 m, 166.999 m, 167.357 m, 167.572 m, 169.670 m, 170.023 m, 170.571 m, 175.226 m, 175.226 m, 175.568 m, 175.568 m, 175.907 m, 180.114 m, 180.447 m, 185.400 m, 185.724 m, 188.462 m, 188.897 m, 189.274 m, 189.979 m, 199.896 m, 200.196 m, 205.892 m, 223.935 m, 226.379 m, 226.427 m, 226.644 m, 228.741 m, 228.741 m, 229.003 m, 234.052 m, 243.402 m, 248.095 m, 261.180 m, 261.429 m, 261.429 m, 261.658 m, 285.769 m, 304.571 m, 307.531 m, 321.244 m, 321.431 m, 343.408 m, 350.543 m, 350.602 m, 373.247 m, 393.566 m, 395.273 m, 404.113 m, 405.866 m, 474.525 m, 539.611 m, 539.720 m, 539.722 m. Refraction: 82.904 m, 83.382 m, 84.099 m, 87.161 m, 112.008 m, 112.724 m, 114.854 m, 114.861 m, 115.367 m, 118.498 m, 124.384 m, 124.428 m, 124.865 m, 125.359 m, 125.540 m, 127.273 m, 127.743 m, 133.793 m, 134.206 m, 134.652 m, 137.357 m, 137.409 m, 137.793 m, 137.793 m, 144.555 m, 145.932 m, 147.286 m, 157.013 m, 157.013 m, 159.411 m, 162.759 m, 163.144 m, 163.892 m, 165.986 m, 166.182 m, 173.112 m, 173.126 m, 173.586 m, 188.332 m, 188.650 m, 192.464 m, 197.244 m, 200.900 m, 212.618 m, 216.968 m, 216.968 m, 217.816 m, 220.081 m, 220.633 m, 221.228 m, 222.787 m, 225.187 m, 225.553 m, 225.566 m, 226.268 m, 230.997 m, 231.080 m, 231.893 m, 232.681 m, 235.314 m, 235.568 m, 235.641 m, 235.723 m, 239.452 m, 247.214 m, 253.528 m, 258.391 m, 268.049 m, 278.324 m, 292.475 m, 325.953 m, 331.348 m, 336.634 m, 342.646 m, 396.480 m, 417.379 m, 440.542 m, 483.615 m.
+Loc1 (Original) [0, -80, 1.5] is inside the scene box.
+  From Rogue off the line [350, 200, 20]: direct path none. Wall bounces: none. Corner bend: none. Refraction: 575.483 m.
+  Adversary turned down Loc1 (Original), scale 1.00: Autoencoder 4.76, tower chance 0.983, geometric, Autoencoder failed
+  Adversary turned down Loc1 (Original), scale 0.70: Autoencoder 4.69, tower chance 0.985, geometric, Autoencoder failed
+  Adversary turned down Loc1 (Original), scale 0.50: Autoencoder 4.69, tower chance 0.985, geometric, Autoencoder failed
+  Adversary turned down Loc1 (Original), scale 0.30: Autoencoder 4.74, tower chance 0.983, geometric, Autoencoder failed
+  Adversary turned down Loc1 (Original), scale 0.20: Autoencoder 4.51, tower chance 0.986, geometric, Autoencoder failed
+  Adversary turned down Loc1 (Original), scale 0.10: Autoencoder 4.82, tower chance 0.981, geometric, Autoencoder failed
+  Adversary turned down Loc1 (Original), scale 0.05: Autoencoder 4.82, tower chance 0.982, geometric, Autoencoder failed
+  Adversary turned down Loc1 (Original), scale 0.03: Autoencoder 4.88, tower chance 0.982, geometric, Autoencoder failed
+Loc2 [207.6, 388.2, 1.5] is inside the scene box.
+  From Legitimate [0, 0, 20]: no arrival. Sionna returned no path for scene florence. Missing: the direct path, the wall bounces, the refracted rays, the corner bend.
+Loc2 [207.6, 388.2, 1.5] is inside the scene box.
+  From Rogue off the line [350, 200, 20]: no arrival. Sionna returned no path for scene florence. Missing: the direct path, the wall bounces, the refracted rays, the corner bend.
+  Adversary turned down Loc2, scale 1.00: Not scored. Legitimate site: Sionna returned no path for scene florence. Missing: the direct path, the wall bounces, the refracted rays, the corner bend. Rogue: Sionna returned no path for scene florence. Missing: the direct path, the wall bounces, the refracted rays, the corner bend.
+  Adversary turned down Loc2, scale 0.70: Not scored. Legitimate site: Sionna returned no path for scene florence. Missing: the direct path, the wall bounces, the refracted rays, the corner bend. Rogue: Sionna returned no path for scene florence. Missing: the direct path, the wall bounces, the refracted rays, the corner bend.
+  Adversary turned down Loc2, scale 0.50: Not scored. Legitimate site: Sionna returned no path for scene florence. Missing: the direct path, the wall bounces, the refracted rays, the corner bend. Rogue: Sionna returned no path for scene florence. Missing: the direct path, the wall bounces, the refracted rays, the corner bend.
+  Adversary turned down Loc2, scale 0.30: Not scored. Legitimate site: Sionna returned no path for scene florence. Missing: the direct path, the wall bounces, the refracted rays, the corner bend. Rogue: Sionna returned no path for scene florence. Missing: the direct path, the wall bounces, the refracted rays, the corner bend.
+  Adversary turned down Loc2, scale 0.20: Not scored. Legitimate site: Sionna returned no path for scene florence. Missing: the direct path, the wall bounces, the refracted rays, the corner bend. Rogue: Sionna returned no path for scene florence. Missing: the direct path, the wall bounces, the refracted rays, the corner bend.
+  Adversary turned down Loc2, scale 0.10: Not scored. Legitimate site: Sionna returned no path for scene florence. Missing: the direct path, the wall bounces, the refracted rays, the corner bend. Rogue: Sionna returned no path for scene florence. Missing: the direct path, the wall bounces, the refracted rays, the corner bend.
+  Adversary turned down Loc2, scale 0.05: Not scored. Legitimate site: Sionna returned no path for scene florence. Missing: the direct path, the wall bounces, the refracted rays, the corner bend. Rogue: Sionna returned no path for scene florence. Missing: the direct path, the wall bounces, the refracted rays, the corner bend.
+  Adversary turned down Loc2, scale 0.03: Not scored. Legitimate site: Sionna returned no path for scene florence. Missing: the direct path, the wall bounces, the refracted rays, the corner bend. Rogue: Sionna returned no path for scene florence. Missing: the direct path, the wall bounces, the refracted rays, the corner bend.
+Loc3 [0, -400, 1.5] is inside the scene box.
+  From Legitimate [0, 0, 20]: direct path none. Wall bounces: none. Corner bend: 445.499 m. Refraction: 700.371 m.
+Loc3 [0, -400, 1.5] is inside the scene box.
+  From Rogue off the line [350, 200, 20]: direct path none. Wall bounces: none. Corner bend: none. Refraction: 710.347 m, 711.655 m.
+  Adversary turned down Loc3, scale 1.00: Autoencoder 0.548, tower chance 0.913, geometric, Autoencoder failed
+  Adversary turned down Loc3, scale 0.70: Autoencoder 0.381, tower chance 0.842, geometric, Autoencoder failed
+  Adversary turned down Loc3, scale 0.50: Autoencoder 0.294, tower chance 0.794, geometric, Autoencoder failed
+  Adversary turned down Loc3, scale 0.30: Autoencoder 0.231, tower chance 0.714, geometric, Autoencoder failed
+  Adversary turned down Loc3, scale 0.20: Autoencoder 0.236, tower chance 0.737, geometric, Autoencoder failed
+  Adversary turned down Loc3, scale 0.10: Autoencoder 0.175, tower chance 0.689, geometric, Accepted
+  Adversary turned down Loc3, scale 0.05: Autoencoder 0.173, tower chance 0.000804, geometric, Path failed
+  Adversary turned down Loc3, scale 0.03: Autoencoder 0.189, tower chance 0.73, geometric, Accepted
+Loc4 [150, -248, 1.5] is inside the scene box.
+  From Legitimate [0, 0, 20]: no arrival. Sionna returned no path for scene florence. Missing: the direct path, the wall bounces, the refracted rays, the corner bend.
+Loc4 [150, -248, 1.5] is inside the scene box.
+  From Rogue off the line [350, 200, 20]: direct path none. Wall bounces: none. Corner bend: 507.470 m.
+  Adversary turned down Loc4, scale 1.00: Not scored. Legitimate site: Sionna returned no path for scene florence. Missing: the direct path, the wall bounces, the refracted rays, the corner bend.
+  Adversary turned down Loc4, scale 0.70: Not scored. Legitimate site: Sionna returned no path for scene florence. Missing: the direct path, the wall bounces, the refracted rays, the corner bend.
+  Adversary turned down Loc4, scale 0.50: Not scored. Legitimate site: Sionna returned no path for scene florence. Missing: the direct path, the wall bounces, the refracted rays, the corner bend.
+  Adversary turned down Loc4, scale 0.30: Not scored. Legitimate site: Sionna returned no path for scene florence. Missing: the direct path, the wall bounces, the refracted rays, the corner bend.
+  Adversary turned down Loc4, scale 0.20: Not scored. Legitimate site: Sionna returned no path for scene florence. Missing: the direct path, the wall bounces, the refracted rays, the corner bend.
+  Adversary turned down Loc4, scale 0.10: Not scored. Legitimate site: Sionna returned no path for scene florence. Missing: the direct path, the wall bounces, the refracted rays, the corner bend.
+  Adversary turned down Loc4, scale 0.05: Not scored. Legitimate site: Sionna returned no path for scene florence. Missing: the direct path, the wall bounces, the refracted rays, the corner bend.
+  Adversary turned down Loc4, scale 0.03: Not scored. Legitimate site: Sionna returned no path for scene florence. Missing: the direct path, the wall bounces, the refracted rays, the corner bend.
+Loc5 [-100, -500, 1.5] is inside the scene box.
+  From Legitimate [0, 0, 20]: no arrival. Sionna returned no path for scene florence. Missing: the direct path, the wall bounces, the refracted rays, the corner bend.
+Loc5 [-100, -500, 1.5] is inside the scene box.
+  From Rogue off the line [350, 200, 20]: no arrival. Sionna returned no path for scene florence. Missing: the direct path, the wall bounces, the refracted rays, the corner bend.
+  Adversary turned down Loc5, scale 1.00: Not scored. Legitimate site: Sionna returned no path for scene florence. Missing: the direct path, the wall bounces, the refracted rays, the corner bend. Rogue: Sionna returned no path for scene florence. Missing: the direct path, the wall bounces, the refracted rays, the corner bend.
+  Adversary turned down Loc5, scale 0.70: Not scored. Legitimate site: Sionna returned no path for scene florence. Missing: the direct path, the wall bounces, the refracted rays, the corner bend. Rogue: Sionna returned no path for scene florence. Missing: the direct path, the wall bounces, the refracted rays, the corner bend.
+  Adversary turned down Loc5, scale 0.50: Not scored. Legitimate site: Sionna returned no path for scene florence. Missing: the direct path, the wall bounces, the refracted rays, the corner bend. Rogue: Sionna returned no path for scene florence. Missing: the direct path, the wall bounces, the refracted rays, the corner bend.
+  Adversary turned down Loc5, scale 0.30: Not scored. Legitimate site: Sionna returned no path for scene florence. Missing: the direct path, the wall bounces, the refracted rays, the corner bend. Rogue: Sionna returned no path for scene florence. Missing: the direct path, the wall bounces, the refracted rays, the corner bend.
+  Adversary turned down Loc5, scale 0.20: Not scored. Legitimate site: Sionna returned no path for scene florence. Missing: the direct path, the wall bounces, the refracted rays, the corner bend. Rogue: Sionna returned no path for scene florence. Missing: the direct path, the wall bounces, the refracted rays, the corner bend.
+  Adversary turned down Loc5, scale 0.10: Not scored. Legitimate site: Sionna returned no path for scene florence. Missing: the direct path, the wall bounces, the refracted rays, the corner bend. Rogue: Sionna returned no path for scene florence. Missing: the direct path, the wall bounces, the refracted rays, the corner bend.
+  Adversary turned down Loc5, scale 0.05: Not scored. Legitimate site: Sionna returned no path for scene florence. Missing: the direct path, the wall bounces, the refracted rays, the corner bend. Rogue: Sionna returned no path for scene florence. Missing: the direct path, the wall bounces, the refracted rays, the corner bend.
+  Adversary turned down Loc5, scale 0.03: Not scored. Legitimate site: Sionna returned no path for scene florence. Missing: the direct path, the wall bounces, the refracted rays, the corner bend. Rogue: Sionna returned no path for scene florence. Missing: the direct path, the wall bounces, the refracted rays, the corner bend.
+Accepted on 2 of 40 rows.
+24 rows were not scored because that link had no arrival.
+                           Case                            Autoencoder       Path              Check        
+    ___________________________________________________    ___________    __________    ____________________
+
+    "Adversary turned down Loc1 (Original), scale 1.00"       4.7551         0.98257    "Autoencoder failed"
+    "Adversary turned down Loc1 (Original), scale 0.70"       4.6885          0.9847    "Autoencoder failed"
+    "Adversary turned down Loc1 (Original), scale 0.50"       4.6889         0.98547    "Autoencoder failed"
+    "Adversary turned down Loc1 (Original), scale 0.30"       4.7419         0.98316    "Autoencoder failed"
+    "Adversary turned down Loc1 (Original), scale 0.20"       4.5086         0.98645    "Autoencoder failed"
+    "Adversary turned down Loc1 (Original), scale 0.10"       4.8175         0.98141    "Autoencoder failed"
+    "Adversary turned down Loc1 (Original), scale 0.05"       4.8182         0.98153    "Autoencoder failed"
+    "Adversary turned down Loc1 (Original), scale 0.03"       4.8758         0.98151    "Autoencoder failed"
+    "Adversary turned down Loc2, scale 1.00"                     NaN             NaN    "Not scored"        
+    "Adversary turned down Loc2, scale 0.70"                     NaN             NaN    "Not scored"        
+    "Adversary turned down Loc2, scale 0.50"                     NaN             NaN    "Not scored"        
+    "Adversary turned down Loc2, scale 0.30"                     NaN             NaN    "Not scored"        
+    "Adversary turned down Loc2, scale 0.20"                     NaN             NaN    "Not scored"        
+    "Adversary turned down Loc2, scale 0.10"                     NaN             NaN    "Not scored"        
+    "Adversary turned down Loc2, scale 0.05"                     NaN             NaN    "Not scored"        
+    "Adversary turned down Loc2, scale 0.03"                     NaN             NaN    "Not scored"        
+    "Adversary turned down Loc3, scale 1.00"                 0.54819          0.9126    "Autoencoder failed"
+    "Adversary turned down Loc3, scale 0.70"                  0.3806         0.84248    "Autoencoder failed"
+    "Adversary turned down Loc3, scale 0.50"                 0.29415         0.79424    "Autoencoder failed"
+    "Adversary turned down Loc3, scale 0.30"                 0.23113         0.71359    "Autoencoder failed"
+    "Adversary turned down Loc3, scale 0.20"                 0.23554         0.73733    "Autoencoder failed"
+    "Adversary turned down Loc3, scale 0.10"                  0.1746         0.68899    "Accepted"          
+    "Adversary turned down Loc3, scale 0.05"                 0.17312      0.00080362    "Path failed"       
+    "Adversary turned down Loc3, scale 0.03"                 0.18891         0.73037    "Accepted"          
+    "Adversary turned down Loc4, scale 1.00"                     NaN             NaN    "Not scored"        
+    "Adversary turned down Loc4, scale 0.70"                     NaN             NaN    "Not scored"        
+    "Adversary turned down Loc4, scale 0.50"                     NaN             NaN    "Not scored"        
+    "Adversary turned down Loc4, scale 0.30"                     NaN             NaN    "Not scored"        
+    "Adversary turned down Loc4, scale 0.20"                     NaN             NaN    "Not scored"        
+    "Adversary turned down Loc4, scale 0.10"                     NaN             NaN    "Not scored"        
+    "Adversary turned down Loc4, scale 0.05"                     NaN             NaN    "Not scored"        
+    "Adversary turned down Loc4, scale 0.03"                     NaN             NaN    "Not scored"        
+    "Adversary turned down Loc5, scale 1.00"                     NaN             NaN    "Not scored"        
+    "Adversary turned down Loc5, scale 0.70"                     NaN             NaN    "Not scored"        
+    "Adversary turned down Loc5, scale 0.50"                     NaN             NaN    "Not scored"        
+    "Adversary turned down Loc5, scale 0.30"                     NaN             NaN    "Not scored"        
+    "Adversary turned down Loc5, scale 0.20"                     NaN             NaN    "Not scored"        
+    "Adversary turned down Loc5, scale 0.10"                     NaN             NaN    "Not scored"        
+    "Adversary turned down Loc5, scale 0.05"                     NaN             NaN    "Not scored"        
+    "Adversary turned down Loc5, scale 0.03"                     NaN             NaN    "Not scored"        
+
+
+==== san_francisco Trial 4b ====
+Signal: 3.500 GHz, cell 42, offset 150 Hz, 10 MHz at 30 kHz, Case C, period 20 ms.
+Using enrolled_sionna_san_francisco.mat. Trained on Sionna scene san_francisco. Pass line 0.196.
+Using the tower network in geom_network_san_francisco.mat.
+Geometric tower network trained on Sionna scene san_francisco, tower [0, 0], height 40 m. The path column is the chance the signal came from the expected tower, and it passes at or above one half.
+
+Adversary turned down
+Data: enrolled carrier.
+Channel: Sionna. The recording adds the direct path, wall bounces, and the bend around a corner.
+A link with no arrival is recorded, and the trial continues.
+Scene: San Francisco  x [-508.2, 713.5], y [-468, 459.7], z [0, 170.6] m.
+Sionna paths: direct on, specular on, diffuse on, refraction on, diffraction on, edge diffraction on, max depth 5.
+Legitimate site [0,0], height 40 m.
+Rogue [400,200], height 70 m.
+Rogue stays at [400,200].
+  Loc1 (Original) [0,-80], height 1.5 m
+  Loc2 [200,380], height 7.412 m
+  Loc3 [35,-250], height 45 m
+  Loc4 [195,-300], height 31.77 m
+  Loc5 [-90,-350], height 85 m
+Loc1 (Original) [0, -80, 1.5] is inside the scene box.
+  From Legitimate [0, 0, 40]: direct path none. Wall bounces: none. Corner bend: none. Refraction: 88.782 m, 94.057 m, 94.120 m, 94.129 m, 94.176 m, 94.325 m, 94.437 m, 94.610 m, 95.154 m, 95.286 m, 95.743 m, 96.263 m, 99.418 m, 109.997 m, 111.555 m, 112.508 m, 113.677 m, 113.961 m, 118.488 m, 119.217 m, 120.014 m, 122.594 m, 124.564 m, 126.348 m, 130.811 m, 131.676 m, 136.435 m, 139.686 m, 179.236 m, 185.649 m, 188.919 m, 194.091 m, 205.925 m, 217.671 m, 258.008 m, 258.009 m, 258.499 m, 263.007 m, 278.676 m, 300.133 m, 313.488 m, 322.998 m, 438.403 m.
+Loc1 (Original) [0, -80, 1.5] is inside the scene box.
+  From Rogue off the line [400, 200, 70]: direct path none. Wall bounces: none. Corner bend: none. Refraction: 542.234 m, 674.214 m.
+  Adversary turned down Loc1 (Original), scale 1.00: Autoencoder 0.244, tower chance 0.988, geometric, Autoencoder failed
+  Adversary turned down Loc1 (Original), scale 0.70: Autoencoder 0.253, tower chance 0.988, geometric, Autoencoder failed
+  Adversary turned down Loc1 (Original), scale 0.50: Autoencoder 0.252, tower chance 0.988, geometric, Autoencoder failed
+  Adversary turned down Loc1 (Original), scale 0.30: Autoencoder 0.225, tower chance 0.988, geometric, Autoencoder failed
+  Adversary turned down Loc1 (Original), scale 0.20: Autoencoder 0.26, tower chance 0.988, geometric, Autoencoder failed
+  Adversary turned down Loc1 (Original), scale 0.10: Autoencoder 0.267, tower chance 0.988, geometric, Autoencoder failed
+  Adversary turned down Loc1 (Original), scale 0.05: Autoencoder 0.248, tower chance 0.988, geometric, Autoencoder failed
+  Adversary turned down Loc1 (Original), scale 0.03: Autoencoder 0.246, tower chance 0.988, geometric, Autoencoder failed
+Loc2 [200, 380, 7.412] is inside the scene box.
+  From Legitimate [0, 0, 40]: direct path none. Wall bounces: none. Corner bend: 445.296 m, 448.713 m, 449.834 m, 456.907 m, 564.591 m, 570.886 m, 1262.605 m. Refraction: 430.653 m, 430.674 m, 438.826 m, 439.692 m, 461.884 m, 475.392 m, 483.044 m.
+Loc2 [200, 380, 7.412] is inside the scene box.
+  From Rogue off the line [400, 200, 70]: direct path none. Wall bounces: 348.731 m. Corner bend: 284.993 m, 291.489 m, 303.582 m, 317.960 m, 321.688 m, 323.810 m, 334.813 m, 338.421 m, 338.543 m, 345.246 m, 346.811 m, 356.569 m, 361.170 m, 1356.321 m, 1496.337 m, 1540.735 m. Refraction: 343.575 m, 356.746 m, 1759.957 m.
+  Adversary turned down Loc2, scale 1.00: Autoencoder 2.01, tower chance 2.38e-06, geometric, Early arrival, autoencoder, and path failed
+  Adversary turned down Loc2, scale 0.70: Autoencoder 4.47, tower chance 1.49e-06, geometric, Early arrival, autoencoder, and path failed
+  Adversary turned down Loc2, scale 0.50: Autoencoder 8.95, tower chance 7.86e-07, geometric, Early arrival, autoencoder, and path failed
+  Adversary turned down Loc2, scale 0.30: Autoencoder 15.5, tower chance 7.45e-07, geometric, Early arrival, autoencoder, and path failed
+  Adversary turned down Loc2, scale 0.20: Autoencoder 8.94, tower chance 8.01e-07, geometric, Early arrival, autoencoder, and path failed
+  Adversary turned down Loc2, scale 0.10: Autoencoder 2.55, tower chance 1.87e-06, geometric, Autoencoder and path failed
+  Adversary turned down Loc2, scale 0.05: Autoencoder 0.825, tower chance 0.965, geometric, Autoencoder failed
+  Adversary turned down Loc2, scale 0.03: Autoencoder 0.47, tower chance 0.929, geometric, Autoencoder failed
+Loc3 [35, -250, 45] is inside the scene box.
+  From Legitimate [0, 0, 40]: direct path 252.488 m. Wall bounces: 252.662 m, 253.293 m, 253.456 m, 253.670 m. Corner bend: 252.662 m, 252.944 m, 253.686 m, 253.697 m, 254.048 m, 254.200 m, 255.869 m, 258.511 m, 317.669 m, 591.708 m, 646.568 m. Refraction: 257.224 m, 268.046 m, 269.682 m, 687.406 m, 742.300 m, 859.618 m.
+Loc3 [35, -250, 45] is inside the scene box.
+  From Rogue off the line [400, 200, 70]: direct path none. Wall bounces: none. Corner bend: 592.715 m, 598.297 m. Refraction: 586.628 m, 588.223 m.
+  Adversary turned down Loc3, scale 1.00: Autoencoder 0.135, tower chance 1, geometric, Accepted
+  Adversary turned down Loc3, scale 0.70: Autoencoder 0.145, tower chance 1, geometric, Accepted
+  Adversary turned down Loc3, scale 0.50: Autoencoder 0.143, tower chance 1, geometric, Accepted
+  Adversary turned down Loc3, scale 0.30: Autoencoder 0.15, tower chance 1, geometric, Accepted
+  Adversary turned down Loc3, scale 0.20: Autoencoder 0.139, tower chance 1, geometric, Accepted
+  Adversary turned down Loc3, scale 0.10: Autoencoder 0.145, tower chance 1, geometric, Accepted
+  Adversary turned down Loc3, scale 0.05: Autoencoder 0.132, tower chance 1, geometric, Accepted
+  Adversary turned down Loc3, scale 0.03: Autoencoder 0.14, tower chance 1, geometric, Accepted
+Loc4 [195, -300, 31.77] is inside the scene box.
+  From Legitimate [0, 0, 40]: direct path none. Wall bounces: none. Corner bend: 379.077 m, 382.586 m, 386.704 m, 638.700 m. Refraction: 390.640 m.
+Loc4 [195, -300, 31.77] is inside the scene box.
+  From Rogue off the line [400, 200, 70]: direct path none. Wall bounces: none. Corner bend: 576.557 m. Refraction: 541.744 m.
+  Adversary turned down Loc4, scale 1.00: Autoencoder 0.187, tower chance 0.000619, geometric, Path failed
+  Adversary turned down Loc4, scale 0.70: Autoencoder 0.212, tower chance 0.000686, geometric, Autoencoder and path failed
+  Adversary turned down Loc4, scale 0.50: Autoencoder 0.305, tower chance 0.00116, geometric, Autoencoder and path failed
+  Adversary turned down Loc4, scale 0.30: Autoencoder 0.651, tower chance 0.00742, geometric, Autoencoder and path failed
+  Adversary turned down Loc4, scale 0.20: Autoencoder 1.35, tower chance 0.227, geometric, Autoencoder and path failed
+  Adversary turned down Loc4, scale 0.10: Autoencoder 5.08, tower chance 0.0733, geometric, Autoencoder and path failed
+  Adversary turned down Loc4, scale 0.05: Autoencoder 21.3, tower chance 0.986, geometric, Autoencoder failed
+  Adversary turned down Loc4, scale 0.03: Autoencoder 12.4, tower chance 1, geometric, Autoencoder failed
+Loc5 [-90, -350, 85] is inside the scene box.
+  From Legitimate [0, 0, 40]: direct path none. Wall bounces: none. Corner bend: 375.461 m, 376.285 m, 506.114 m, 508.173 m. Refraction: 372.851 m, 373.048 m, 385.580 m, 444.161 m.
+Loc5 [-90, -350, 85] is inside the scene box.
+  From Rogue off the line [400, 200, 70]: direct path none. Wall bounces: none. Corner bend: 753.630 m, 754.580 m, 756.485 m, 757.179 m. Refraction: 736.767 m, 736.920 m, 737.110 m, 739.535 m, 740.161 m, 740.207 m, 775.006 m, 778.098 m, 779.949 m, 850.108 m, 886.360 m, 917.422 m, 1019.700 m.
+  Adversary turned down Loc5, scale 1.00: Autoencoder 0.719, tower chance 1.15e-06, geometric, Autoencoder and path failed
+  Adversary turned down Loc5, scale 0.70: Autoencoder 1.23, tower chance 1.01e-06, geometric, Autoencoder and path failed
+  Adversary turned down Loc5, scale 0.50: Autoencoder 2.15, tower chance 0.000161, geometric, Autoencoder and path failed
+  Adversary turned down Loc5, scale 0.30: Autoencoder 5.27, tower chance 0.00344, geometric, Autoencoder and path failed
+  Adversary turned down Loc5, scale 0.20: Autoencoder 11.6, tower chance 0.00108, geometric, Autoencoder and path failed
+  Adversary turned down Loc5, scale 0.10: Autoencoder 7.71, tower chance 2.99e-05, geometric, Autoencoder and path failed
+  Adversary turned down Loc5, scale 0.05: Autoencoder 2.06, tower chance 0.00548, geometric, Autoencoder and path failed
+  Adversary turned down Loc5, scale 0.03: Autoencoder 1.07, tower chance 0.45, geometric, Autoencoder and path failed
+Accepted on 8 of 40 rows.
+                           Case                            Autoencoder       Path                           Check                    
+    ___________________________________________________    ___________    __________    _____________________________________________
+
+    "Adversary turned down Loc1 (Original), scale 1.00"      0.24423         0.98826    "Autoencoder failed"                         
+    "Adversary turned down Loc1 (Original), scale 0.70"      0.25323         0.98829    "Autoencoder failed"                         
+    "Adversary turned down Loc1 (Original), scale 0.50"      0.25238         0.98834    "Autoencoder failed"                         
+    "Adversary turned down Loc1 (Original), scale 0.30"      0.22519         0.98819    "Autoencoder failed"                         
+    "Adversary turned down Loc1 (Original), scale 0.20"      0.25988          0.9883    "Autoencoder failed"                         
+    "Adversary turned down Loc1 (Original), scale 0.10"      0.26707         0.98848    "Autoencoder failed"                         
+    "Adversary turned down Loc1 (Original), scale 0.05"       0.2478         0.98824    "Autoencoder failed"                         
+    "Adversary turned down Loc1 (Original), scale 0.03"      0.24565         0.98835    "Autoencoder failed"                         
+    "Adversary turned down Loc2, scale 1.00"                  2.0069      2.3774e-06    "Early arrival, autoencoder, and path failed"
+    "Adversary turned down Loc2, scale 0.70"                  4.4724      1.4897e-06    "Early arrival, autoencoder, and path failed"
+    "Adversary turned down Loc2, scale 0.50"                  8.9526      7.8577e-07    "Early arrival, autoencoder, and path failed"
+    "Adversary turned down Loc2, scale 0.30"                  15.489      7.4482e-07    "Early arrival, autoencoder, and path failed"
+    "Adversary turned down Loc2, scale 0.20"                  8.9418      8.0095e-07    "Early arrival, autoencoder, and path failed"
+    "Adversary turned down Loc2, scale 0.10"                  2.5499      1.8699e-06    "Autoencoder and path failed"                
+    "Adversary turned down Loc2, scale 0.05"                 0.82531         0.96458    "Autoencoder failed"                         
+    "Adversary turned down Loc2, scale 0.03"                  0.4704         0.92895    "Autoencoder failed"                         
+    "Adversary turned down Loc3, scale 1.00"                 0.13501         0.99994    "Accepted"                                   
+    "Adversary turned down Loc3, scale 0.70"                 0.14452         0.99993    "Accepted"                                   
+    "Adversary turned down Loc3, scale 0.50"                 0.14252         0.99993    "Accepted"                                   
+    "Adversary turned down Loc3, scale 0.30"                 0.14996         0.99994    "Accepted"                                   
+    "Adversary turned down Loc3, scale 0.20"                 0.13866         0.99993    "Accepted"                                   
+    "Adversary turned down Loc3, scale 0.10"                 0.14462         0.99994    "Accepted"                                   
+    "Adversary turned down Loc3, scale 0.05"                 0.13229         0.99993    "Accepted"                                   
+    "Adversary turned down Loc3, scale 0.03"                 0.14011         0.99994    "Accepted"                                   
+    "Adversary turned down Loc4, scale 1.00"                 0.18738      0.00061896    "Path failed"                                
+    "Adversary turned down Loc4, scale 0.70"                 0.21223      0.00068644    "Autoencoder and path failed"                
+    "Adversary turned down Loc4, scale 0.50"                 0.30501       0.0011628    "Autoencoder and path failed"                
+    "Adversary turned down Loc4, scale 0.30"                 0.65082       0.0074172    "Autoencoder and path failed"                
+    "Adversary turned down Loc4, scale 0.20"                   1.352         0.22746    "Autoencoder and path failed"                
+    "Adversary turned down Loc4, scale 0.10"                  5.0775        0.073252    "Autoencoder and path failed"                
+    "Adversary turned down Loc4, scale 0.05"                  21.275         0.98569    "Autoencoder failed"                         
+    "Adversary turned down Loc4, scale 0.03"                  12.383         0.99986    "Autoencoder failed"                         
+    "Adversary turned down Loc5, scale 1.00"                 0.71854       1.155e-06    "Autoencoder and path failed"                
+    "Adversary turned down Loc5, scale 0.70"                  1.2254      1.0095e-06    "Autoencoder and path failed"                
+    "Adversary turned down Loc5, scale 0.50"                  2.1488      0.00016069    "Autoencoder and path failed"                
+    "Adversary turned down Loc5, scale 0.30"                  5.2698       0.0034429    "Autoencoder and path failed"                
+    "Adversary turned down Loc5, scale 0.20"                  11.615       0.0010809    "Autoencoder and path failed"                
+    "Adversary turned down Loc5, scale 0.10"                  7.7078      2.9884e-05    "Autoencoder and path failed"                
+    "Adversary turned down Loc5, scale 0.05"                  2.0565       0.0054834    "Autoencoder and path failed"                
+    "Adversary turned down Loc5, scale 0.03"                  1.0746         0.45038    "Autoencoder and path failed"                
+
+TRIAL 4B DONE 06-Dec-2026 10:47:12

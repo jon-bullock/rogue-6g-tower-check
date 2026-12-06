@@ -1,0 +1,739 @@
+{
+  "san_francisco": {
+    "observers": [
+      {
+        "role": "Observer",
+        "east": -119.43141035600144,
+        "north": -88.52147743918681,
+        "height": 45,
+        "show": false
+      },
+      {
+        "role": "Observer",
+        "east": 700,
+        "north": -300,
+        "height": 55.245399475097656,
+        "show": false
+      },
+      {
+        "role": "Observer",
+        "east": -119.43141035600144,
+        "north": 417.49309886585581,
+        "height": 20,
+        "show": false
+      }
+    ],
+    "rogues": [
+      {
+        "role": "Rogue off the line",
+        "east": 400,
+        "north": 200,
+        "height": 70,
+        "show": false
+      },
+      {
+        "role": "Rogue on the line",
+        "east": 0,
+        "north": 350,
+        "height": 55,
+        "show": false
+      },
+      {
+        "role": "Closer rogue",
+        "east": 0,
+        "north": -200,
+        "height": 55,
+        "show": false
+      }
+    ],
+    "places": [
+      {
+        "role": "Legitimate",
+        "east": 0,
+        "north": 0,
+        "height": 40,
+        "show": true
+      },
+      {
+        "role": "UE",
+        "east": 200,
+        "north": 380,
+        "height": 7.4116363525390625,
+        "show": true
+      },
+      {
+        "role": "UE",
+        "east": 35,
+        "north": -250,
+        "height": 45,
+        "show": true
+      },
+      {
+        "role": "UE",
+        "east": 195,
+        "north": -300,
+        "height": 31.766860961914062,
+        "show": true
+      },
+      {
+        "role": "UE",
+        "east": -90,
+        "north": -350,
+        "height": 85,
+        "show": true
+      }
+    ]
+  },
+  "simple_street_canyon_with_cars": {
+    "observers": [
+      {
+        "role": "Observer",
+        "east": -85.493692571466624,
+        "north": -54.824273889715023,
+        "height": 0.469207763671875,
+        "show": false
+      },
+      {
+        "role": "Observer",
+        "east": 50.064745816317469,
+        "north": -21.78658745505593,
+        "height": 29.597551345825195,
+        "show": false
+      },
+      {
+        "role": "Observer",
+        "east": -17.714473377574578,
+        "north": 55.30134755914861,
+        "height": 0.469207763671875,
+        "show": false
+      }
+    ],
+    "rogues": [
+      {
+        "role": "Rogue off the line",
+        "east": 50.064745816317469,
+        "north": 22.263661124489531,
+        "height": 22.315460205078125,
+        "show": false
+      },
+      {
+        "role": "Rogue on the line",
+        "east": -0.7696685791015625,
+        "north": 55.30134755914861,
+        "height": 0.469207763671875,
+        "show": false
+      },
+      {
+        "role": "Closer rogue",
+        "east": -0.7696685791015625,
+        "north": -54.824273889715023,
+        "height": 0.469207763671875,
+        "show": false
+      }
+    ],
+    "t2": [
+      {
+        "role": "Legitimate",
+        "east": 0,
+        "north": 0,
+        "height": 0.469207763671875,
+        "show": true
+      },
+      {
+        "role": "UE",
+        "east": 16.175136219371453,
+        "north": 33.27622326937589,
+        "height": 1,
+        "show": true
+      },
+      {
+        "role": "UE",
+        "east": -0.7696685791015625,
+        "north": -32.7991495999423,
+        "height": 52,
+        "show": true
+      },
+      {
+        "role": "UE",
+        "east": 33.119941017844454,
+        "north": -54.824273889715023,
+        "height": 1,
+        "show": true
+      },
+      {
+        "role": "UE",
+        "east": -35,
+        "north": 0,
+        "height": 1,
+        "show": true
+      }
+    ],
+    "t3": [
+      {
+        "role": "Legitimate",
+        "east": 0,
+        "north": 0,
+        "height": 0.469207763671875,
+        "show": true
+      },
+      {
+        "role": "UE off the line",
+        "east": -17.714473377574578,
+        "north": -32.7991495999423,
+        "height": 0.469207763671875,
+        "show": true
+      },
+      {
+        "role": "UE off the line",
+        "east": 16.175136219371453,
+        "north": 33.27622326937589,
+        "height": 0.469207763671875,
+        "show": true
+      },
+      {
+        "role": "UE off the line",
+        "east": -0.7696685791015625,
+        "north": -32.7991495999423,
+        "height": 51.443809509277344,
+        "show": true
+      },
+      {
+        "role": "UE off the line",
+        "east": 33.119941017844454,
+        "north": -54.824273889715023,
+        "height": 0.469207763671875,
+        "show": true
+      },
+      {
+        "role": "UE off the line",
+        "east": -17.714473377574578,
+        "north": -54.824273889715023,
+        "height": 0.469207763671875,
+        "show": true
+      },
+      {
+        "role": "UE on the line",
+        "east": -0.7696685791015625,
+        "north": -32.7991495999423,
+        "height": 51.443809509277344,
+        "show": true
+      },
+      {
+        "role": "UE on the line",
+        "east": 16.175136219371453,
+        "north": 33.27622326937589,
+        "height": 0.469207763671875,
+        "show": true
+      },
+      {
+        "role": "UE on the line",
+        "east": 33.119941017844454,
+        "north": -54.824273889715023,
+        "height": 0.469207763671875,
+        "show": true
+      },
+      {
+        "role": "UE on the line",
+        "east": -17.714473377574578,
+        "north": -54.824273889715023,
+        "height": 0.469207763671875,
+        "show": true
+      }
+    ],
+    "t4": [
+      {
+        "role": "Legitimate",
+        "east": 0,
+        "north": 0,
+        "height": 0.469207763671875,
+        "show": true
+      },
+      {
+        "role": "UE",
+        "east": 16.175136219371453,
+        "north": -54.824273889715023,
+        "height": 0.469207763671875,
+        "show": true
+      },
+      {
+        "role": "UE",
+        "east": 67.00955061479047,
+        "north": 22.263661124489531,
+        "height": 0.469207763671875,
+        "show": true
+      }
+    ],
+    "t4b": [
+      {
+        "role": "Legitimate",
+        "east": 0,
+        "north": 0,
+        "height": 0.469207763671875,
+        "show": true
+      },
+      {
+        "role": "UE",
+        "east": 16.175136219371453,
+        "north": -54.824273889715023,
+        "height": 0.469207763671875,
+        "show": true
+      },
+      {
+        "role": "UE",
+        "east": 16.175136219371453,
+        "north": 33.27622326937589,
+        "height": 0.469207763671875,
+        "show": true
+      },
+      {
+        "role": "UE",
+        "east": -0.7696685791015625,
+        "north": -32.7991495999423,
+        "height": 51.443809509277344,
+        "show": true
+      },
+      {
+        "role": "UE",
+        "east": 33.119941017844454,
+        "north": -54.824273889715023,
+        "height": 0.469207763671875,
+        "show": true
+      },
+      {
+        "role": "UE",
+        "east": -17.714473377574578,
+        "north": -54.824273889715023,
+        "height": 0.469207763671875,
+        "show": true
+      }
+    ],
+    "t5": [
+      {
+        "role": "Legitimate",
+        "east": 0,
+        "north": 0,
+        "height": 0.469207763671875,
+        "show": true
+      },
+      {
+        "role": "UE",
+        "east": 16.175136219371453,
+        "north": 33.27622326937589,
+        "height": 0.469207763671875,
+        "show": true
+      },
+      {
+        "role": "UE",
+        "east": -0.7696685791015625,
+        "north": -32.7991495999423,
+        "height": 51.443809509277344,
+        "show": true
+      },
+      {
+        "role": "UE",
+        "east": 33.119941017844454,
+        "north": -54.824273889715023,
+        "height": 0.469207763671875,
+        "show": true
+      },
+      {
+        "role": "UE",
+        "east": -17.714473377574578,
+        "north": -54.824273889715023,
+        "height": 0.469207763671875,
+        "show": true
+      }
+    ],
+    "lim": [
+      {
+        "role": "Legitimate",
+        "east": 0,
+        "north": 0,
+        "height": 0.469207763671875,
+        "show": true
+      },
+      {
+        "role": "UE",
+        "east": -0.7696685791015625,
+        "north": -32.7991495999423,
+        "height": 51.443809509277344,
+        "show": true
+      },
+      {
+        "role": "UE",
+        "east": 16.175136219371453,
+        "north": 33.27622326937589,
+        "height": 0.469207763671875,
+        "show": true
+      },
+      {
+        "role": "UE",
+        "east": 33.119941017844454,
+        "north": -54.824273889715023,
+        "height": 0.469207763671875,
+        "show": true
+      },
+      {
+        "role": "UE",
+        "east": -17.714473377574578,
+        "north": -54.824273889715023,
+        "height": 0.469207763671875,
+        "show": true
+      },
+      {
+        "role": "UE",
+        "east": 16.175136219371453,
+        "north": -54.824273889715023,
+        "height": 0.469207763671875,
+        "show": true
+      },
+      {
+        "role": "UE",
+        "east": 16.175136219371453,
+        "north": -32.7991495999423,
+        "height": 0.469207763671875,
+        "show": true
+      }
+    ]
+  },
+  "etoile": {
+    "observers": [
+      {
+        "role": "Observer",
+        "east": -350,
+        "north": -225,
+        "height": 25,
+        "show": false
+      },
+      {
+        "role": "Observer",
+        "east": 310.4228515625,
+        "north": -122.93100807883522,
+        "height": 33,
+        "show": false
+      },
+      {
+        "role": "Observer",
+        "east": -77.605712890625,
+        "north": 280,
+        "height": 33,
+        "show": false
+      }
+    ],
+    "rogues": [
+      {
+        "role": "Rogue off the line",
+        "east": 310.4228515625,
+        "north": 122.93100807883525,
+        "height": 49,
+        "show": false
+      },
+      {
+        "role": "Rogue on the line",
+        "east": 0,
+        "north": 184.39651211825287,
+        "height": 49,
+        "show": false
+      },
+      {
+        "role": "Closer rogue",
+        "east": 0,
+        "north": -200,
+        "height": 49,
+        "show": false
+      }
+    ],
+    "places": [
+      {
+        "role": "Legitimate",
+        "east": -130,
+        "north": 20,
+        "height": 49,
+        "show": true
+      },
+      {
+        "role": "UE",
+        "east": 190,
+        "north": 300,
+        "height": 1.5,
+        "show": true
+      },
+      {
+        "role": "UE",
+        "east": 10,
+        "north": -278,
+        "height": 1.5,
+        "show": true
+      },
+      {
+        "role": "UE",
+        "east": 170,
+        "north": -170,
+        "height": 1.5,
+        "show": true
+      },
+      {
+        "role": "UE",
+        "east": -170,
+        "north": -170,
+        "height": 1.5,
+        "show": true
+      }
+    ]
+  },
+  "munich": {
+    "observers": [
+      {
+        "role": "Observer",
+        "east": -600,
+        "north": -400,
+        "height": 20,
+        "show": false
+      },
+      {
+        "role": "Observer",
+        "east": 200.41615988991475,
+        "north": -85.78277587890625,
+        "height": 15,
+        "show": false
+      },
+      {
+        "role": "Observer",
+        "east": -67.8504638671875,
+        "north": 243.02697199041188,
+        "height": 18,
+        "show": false
+      }
+    ],
+    "rogues": [
+      {
+        "role": "Rogue off the line",
+        "east": 580,
+        "north": 243.02697199041188,
+        "height": 45,
+        "show": false
+      },
+      {
+        "role": "Rogue on the line",
+        "east": 0,
+        "north": 500,
+        "height": 20,
+        "show": false
+      },
+      {
+        "role": "Closer rogue",
+        "east": 0,
+        "north": -200,
+        "height": 20,
+        "show": false
+      }
+    ],
+    "places": [
+      {
+        "role": "Legitimate",
+        "east": -20,
+        "north": -60,
+        "height": 80,
+        "show": true
+      },
+      {
+        "role": "UE",
+        "east": 200,
+        "north": 400,
+        "height": 1.5,
+        "show": true
+      },
+      {
+        "role": "UE",
+        "east": 15,
+        "north": -393.41612907285077,
+        "height": 1.5,
+        "show": true
+      },
+      {
+        "role": "UE",
+        "east": 128,
+        "north": -245,
+        "height": 1.5,
+        "show": true
+      },
+      {
+        "role": "UE",
+        "east": -225,
+        "north": -500,
+        "height": 1.5,
+        "show": true
+      }
+    ]
+  },
+  "simple_street_canyon": {
+    "observers": [
+      {
+        "role": "Observer",
+        "east": -85.493692571466624,
+        "north": -54.824273889715023,
+        "height": 0.469207763671875,
+        "show": false
+      },
+      {
+        "role": "Observer",
+        "east": 50.064745816317469,
+        "north": -21.78658745505593,
+        "height": 29.597551345825195,
+        "show": false
+      },
+      {
+        "role": "Observer",
+        "east": -17.714473377574578,
+        "north": 55.30134755914861,
+        "height": 0.469207763671875,
+        "show": false
+      }
+    ],
+    "rogues": [
+      {
+        "role": "Rogue off the line",
+        "east": 50.064745816317469,
+        "north": 22.263661124489531,
+        "height": 22.315460205078125,
+        "show": false
+      },
+      {
+        "role": "Rogue on the line",
+        "east": -0.7696685791015625,
+        "north": 55.30134755914861,
+        "height": 0.469207763671875,
+        "show": false
+      },
+      {
+        "role": "Closer rogue",
+        "east": -0.7696685791015625,
+        "north": -54.824273889715023,
+        "height": 0.469207763671875,
+        "show": false
+      }
+    ],
+    "places": [
+      {
+        "role": "Legitimate",
+        "east": 0,
+        "north": 0,
+        "height": 0.469207763671875,
+        "show": true
+      },
+      {
+        "role": "UE",
+        "east": 16.175136219371453,
+        "north": 33.27622326937589,
+        "height": 0.469207763671875,
+        "show": true
+      },
+      {
+        "role": "UE",
+        "east": -0.7696685791015625,
+        "north": -32.7991495999423,
+        "height": 51.443809509277344,
+        "show": true
+      },
+      {
+        "role": "UE",
+        "east": 40,
+        "north": -30,
+        "height": 31,
+        "show": true
+      },
+      {
+        "role": "UE",
+        "east": -40,
+        "north": -30,
+        "height": 22,
+        "show": true
+      }
+    ]
+  },
+  "florence": {
+    "observers": [
+      {
+        "role": "Observer",
+        "east": -433.25419477982956,
+        "north": -300,
+        "height": 20,
+        "show": false
+      },
+      {
+        "role": "Observer",
+        "east": 475.8367143110795,
+        "north": -200,
+        "height": 20,
+        "show": false
+      },
+      {
+        "role": "Observer",
+        "east": -69.617831143465935,
+        "north": 300,
+        "height": 20,
+        "show": false
+      }
+    ],
+    "rogues": [
+      {
+        "role": "Rogue off the line",
+        "east": 350,
+        "north": 200,
+        "height": 20,
+        "show": false
+      },
+      {
+        "role": "Rogue on the line",
+        "east": 0,
+        "north": 450,
+        "height": 20,
+        "show": false
+      },
+      {
+        "role": "Closer rogue",
+        "east": 0,
+        "north": -200,
+        "height": 20,
+        "show": false
+      }
+    ],
+    "places": [
+      {
+        "role": "Legitimate",
+        "east": 0,
+        "north": 0,
+        "height": 40,
+        "show": true
+      },
+      {
+        "role": "UE",
+        "east": 160,
+        "north": 388.22245054036347,
+        "height": 1.5,
+        "show": true
+      },
+      {
+        "role": "UE",
+        "east": 0,
+        "north": -400,
+        "height": 1.5,
+        "show": true
+      },
+      {
+        "role": "UE",
+        "east": 250,
+        "north": -350,
+        "height": 1.5,
+        "show": true
+      },
+      {
+        "role": "UE",
+        "east": -100,
+        "north": -225,
+        "height": 1.5,
+        "show": true
+      }
+    ]
+  }
+}

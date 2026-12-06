@@ -1,0 +1,9 @@
+# Backups and archives. Not part of the upload.
+archive/
+
+# MATLAB leftovers.
+*.asv
+*.slxc
+slprj/
+__pycache__/
+*.pyc

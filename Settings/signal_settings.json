@@ -1,0 +1,1 @@
+{"carrierId":"10-30-c","fcHz":3.5E+9,"nCellID":42,"ssbPeriodMs":20,"cfoHz":150,"ampImbalance":0.04,"phaseImbalanceDeg":3,"nonlinearity":0.02,"otherCfoHz":-400,"otherAmpImbalance":0.15,"otherPhaseImbalanceDeg":-8,"otherNonlinearity":0.08,"bandwidthMHz":10,"subcarrierSpacingKHz":30,"nSizeGrid":24,"ssbCase":"Case C","frequencyRange":"FR1","waveformMs":20}

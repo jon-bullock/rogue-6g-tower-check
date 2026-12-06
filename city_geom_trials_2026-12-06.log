@@ -1,0 +1,1832 @@
+START 06-Dec-2026 12:58:43. Rebuild geometric networks, then Trials 2, 3, 4, 4b, 5 and the 1000 UE test. Autoencoders are not rebuilt.
+
+######## etoile ########
+
+==== etoile geometric enrollment ====
+Tower network training on Sionna scene etoile.
+Sionna paths: direct on, specular on, diffuse on, refraction on, diffraction on, edge diffraction on, max depth 5.
+Tower [-130, 20], height 49 m. UE count 300, phone 1.5 m above the street, phone seed 22.
+Rogue towers 16 on the street, plus one neighbor in the fit, plus one left out, rogue seed 97. Every rogue antenna is at the legitimate tower height.
+Street under the legitimate tower 47 m. Every rogue antenna is at 49 m. Tried 2000, dropped 450 on a roof.
+Same-height neighbor [200.6, -167.6], antenna 49 m, 380.1 m from the tower. It stays in the fit.
+Rogue 1 [-109.2, -268.2], height 49 m.
+Rogue 2 [292, -132.3], height 49 m.
+Rogue 3 [63.47, 148.9], height 49 m.
+Rogue 4 [-391.3, -198.4], height 49 m.
+Rogue 5 [331.4, 168.8], height 49 m.
+Rogue 6 [269, 239.2], height 49 m.
+Rogue 7 [-112.6, 265.8], height 49 m.
+Rogue 8 [-366.4, 28.93], height 49 m.
+Rogue 9 [-53.03, -123.3], height 49 m.
+Rogue 10 [274.9, -264.7], height 49 m.
+Rogue 11 [-220, 199.6], height 49 m.
+Rogue 12 [-166, 309.1], height 49 m.
+Rogue 13 [-211.4, 5.209], height 49 m.
+Rogue 14 [-75.03, -36.93], height 49 m.
+Rogue 15 [309.7, 10.31], height 49 m.
+Rogue 16 [38.25, 236.1], height 49 m.
+Rogue 17 [200.6, -167.6], height 49 m.
+Left-out tower [-371, 182], height 49 m.
+Open-air phones 300 in etoile, 1.5 m above the street. Tried 2000, dropped 438 on a roof, 0 with no street, 0 overhead, 39 boxed in by walls.
+Legitimate heard 275 of 300 phones.
+Rogue 1 heard 284 of 300 phones.
+Rogue 2 heard 290 of 300 phones.
+Rogue 3 heard 294 of 300 phones.
+Rogue 4 heard 270 of 300 phones.
+Rogue 5 heard 290 of 300 phones.
+Rogue 6 heard 290 of 300 phones.
+Rogue 7 heard 282 of 300 phones.
+Rogue 8 heard 280 of 300 phones.
+Rogue 9 heard 294 of 300 phones.
+Rogue 10 heard 294 of 300 phones.
+Rogue 11 heard 290 of 300 phones.
+Rogue 12 heard 283 of 300 phones.
+Rogue 13 heard 281 of 300 phones.
+Rogue 14 heard 298 of 300 phones.
+Rogue 15 heard 289 of 300 phones.
+Rogue 16 heard 293 of 300 phones.
+Rogue 17 heard 297 of 300 phones.
+Left-out heard 270 of 300 phones.
+Training rows 9062. Yes 4531. No 4531. Phones 275. Rogue towers 17.
+    Iteration    Epoch    TimeElapsed    LearnRate    TrainingLoss
+    _________    _____    ___________    _________    ____________
+            1        1       00:00:01        0.001         0.73568
+          200        3       00:00:04        0.001         0.11423
+          400        6       00:00:05        0.001        0.064422
+          600        9       00:00:07        0.001        0.053635
+          800       12       00:00:08        0.001        0.037922
+         1000       15       00:00:10        0.001        0.041937
+         1200       18       00:00:11        0.001        0.024546
+         1400       20       00:00:13        0.001        0.011017
+         1600       23       00:00:15        0.001        0.060972
+         1800       26       00:00:16        0.001         0.04042
+         2000       29       00:00:18        0.001       0.0081601
+         2200       32       00:00:19        0.001         0.04264
+         2400       35       00:00:20        0.001        0.036211
+         2600       38       00:00:21        0.001       0.0032482
+         2800       40       00:00:23        0.001       0.0076985
+         3000       43       00:00:24        0.001        0.041881
+         3200       46       00:00:25        0.001        0.066721
+         3400       49       00:00:27        0.001        0.040178
+         3600       52       00:00:28        0.001        0.058815
+         3800       55       00:00:29        0.001       0.0017092
+         4000       58       00:00:31        0.001        0.027768
+         4200       60       00:00:32        0.001        0.012426
+         4400       63       00:00:33        0.001         0.00617
+         4600       66       00:00:34        0.001        0.025842
+         4800       69       00:00:36        0.001       0.0063599
+         5000       72       00:00:37        0.001        0.006267
+         5200       75       00:00:38        0.001         0.03518
+         5400       78       00:00:40        0.001       0.0017201
+         5600       80       00:00:41        0.001        0.014266
+         5800       83       00:00:42        0.001       0.0050787
+         6000       86       00:00:44        0.001       0.0034768
+         6200       89       00:00:45        0.001        0.048249
+         6400       92       00:00:46        0.001        0.004904
+         6600       95       00:00:47        0.001      0.00068334
+         6800       98       00:00:49        0.001        0.037541
+         7000      100       00:00:50        0.001        0.012513
+Training stopped: Max epochs completed
+Training legitimate rows: 4531 of 4531 at or above one half, median 1.000.
+Training rogue rows: 38 of 4531 at or above one half, median 0.000.
+Left-out check, legitimate phones 275, 275 at or above one half, median 1.000.
+Left-out tower reached 270 phones, 7 at or above one half, median 0.000.
+Saved the geometric tower network in Matlab\Geometric_bearing_data\geom_network_etoile.mat.
+The enrollment file was not written. The autoencoder was left in place.
+Geometric tower network trained on Sionna scene etoile, tower [-130, 20], height 49 m. The path column is the chance the signal came from the expected tower, and it passes at or above one half.
+GEOM DONE etoile 06-Dec-2026 13:48:09
+
+==== etoile Trial 2 ====
+Signal: 3.500 GHz, cell 42, offset 150 Hz, 10 MHz at 30 kHz, Case C, period 20 ms.
+Using enrolled_sionna_etoile.mat. Trained on Sionna scene etoile. Pass line 0.427.
+Using the tower network in geom_network_etoile.mat.
+Geometric tower network trained on Sionna scene etoile, tower [-130, 20], height 49 m. The path column is the chance the signal came from the expected tower, and it passes at or above one half.
+
+Legitimate tower, phone moves (current)
+Data: enrolled carrier.
+Channel: Sionna. The recording adds the direct path, wall bounces, and the bend around a corner.
+A link with no arrival is recorded, and the trial continues.
+Scene: Etoile  x [-426.8, 426.8], y [-338.1, 338.1], z [0, 50] m.
+Sionna paths: direct on, specular on, diffuse on, refraction on, diffraction on, edge diffraction on, max depth 5.
+Legitimate site [-130,20], height 49 m.
+  UE1 [190,300], height 1.5 m
+  UE2 [10,-278], height 1.5 m
+  UE3 [170,-170], height 1.5 m
+  UE4 [-170,-170], height 1.5 m
+UE1 [190, 300, 1.5] is inside the scene box.
+  From Legitimate [-130, 20, 49]: direct path none. Wall bounces: none. Corner bend: 439.123 m, 439.457 m, 465.508 m, 485.172 m, 577.522 m. Refraction: 515.920 m.
+  Legitimate tower UE1 rep 1: Autoencoder 12.7, tower chance 0.999, geometric, Autoencoder failed
+  Legitimate tower UE1 rep 2: Autoencoder 12.5, tower chance 2.64e-07, geometric, Autoencoder and path failed
+  Legitimate tower UE1 rep 3: Autoencoder 12.5, tower chance 1, geometric, Autoencoder failed
+UE2 [10, -278, 1.5] is inside the scene box.
+  From Legitimate [-130, 20, 49]: direct path none. Wall bounces: none. Corner bend: 361.197 m, 361.604 m, 365.841 m, 365.841 m, 366.243 m, 376.349 m, 376.349 m, 376.740 m, 376.740 m, 389.916 m, 390.293 m. Refraction: 472.831 m.
+  Legitimate tower UE2 rep 1: Autoencoder 0.305, tower chance 0.997, geometric, Accepted
+  Legitimate tower UE2 rep 2: Autoencoder 0.288, tower chance 0.998, geometric, Accepted
+  Legitimate tower UE2 rep 3: Autoencoder 0.274, tower chance 0.997, geometric, Accepted
+UE3 [170, -170, 1.5] is inside the scene box.
+  From Legitimate [-130, 20, 49]: direct path none. Wall bounces: 538.967 m, 539.239 m. Corner bend: 393.496 m, 403.577 m, 403.577 m, 403.941 m, 421.326 m, 421.326 m, 421.675 m, 433.718 m, 433.718 m, 434.057 m, 454.584 m, 466.507 m, 474.956 m, 484.401 m, 491.310 m, 491.609 m, 514.155 m, 514.155 m, 514.441 m, 514.441 m, 539.234 m, 540.296 m, 540.297 m, 540.569 m, 541.056 m, 545.753 m, 557.642 m, 566.615 m, 566.875 m, 584.604 m, 584.856 m. Refraction: 411.298 m, 462.641 m, 526.636 m, 553.822 m, 554.087 m, 599.051 m, 599.296 m.
+  Legitimate tower UE3 rep 1: Autoencoder 17.3, tower chance 0.649, geometric, Autoencoder failed
+  Legitimate tower UE3 rep 2: Autoencoder 16.6, tower chance 0.708, geometric, Autoencoder failed
+  Legitimate tower UE3 rep 3: Autoencoder 16.6, tower chance 0.721, geometric, Autoencoder failed
+UE4 [-170, -170, 1.5] is inside the scene box.
+  From Legitimate [-130, 20, 49]: direct path none. Wall bounces: 252.237 m, 252.819 m, 283.440 m, 283.958 m, 286.858 m, 287.370 m, 340.028 m, 340.461 m. Corner bend: 254.878 m, 256.568 m, 256.894 m, 257.768 m, 258.701 m, 260.354 m. Refraction: 199.891 m, 204.367 m, 214.405 m, 237.798 m, 239.652 m, 256.142 m, 256.716 m, 266.723 m, 276.832 m, 276.832 m, 277.362 m, 286.876 m, 287.388 m, 311.457 m, 311.541 m, 318.260 m, 343.175 m.
+  Legitimate tower UE4 rep 1: Autoencoder 32.7, tower chance 0.171, geometric, Autoencoder and path failed
+  Legitimate tower UE4 rep 2: Autoencoder 31.6, tower chance 0.179, geometric, Autoencoder and path failed
+  Legitimate tower UE4 rep 3: Autoencoder 32, tower chance 0.172, geometric, Autoencoder and path failed
+Accepted on 3 of 12 rows.
+                Case                Autoencoder       Path                   Check            
+    ____________________________    ___________    __________    _____________________________
+
+    "Legitimate tower UE1 rep 1"       12.722         0.99941    "Autoencoder failed"         
+    "Legitimate tower UE1 rep 2"       12.454      2.6384e-07    "Autoencoder and path failed"
+    "Legitimate tower UE1 rep 3"       12.484         0.99966    "Autoencoder failed"         
+    "Legitimate tower UE2 rep 1"      0.30507         0.99729    "Accepted"                   
+    "Legitimate tower UE2 rep 2"      0.28811         0.99777    "Accepted"                   
+    "Legitimate tower UE2 rep 3"      0.27437         0.99728    "Accepted"                   
+    "Legitimate tower UE3 rep 1"       17.284         0.64946    "Autoencoder failed"         
+    "Legitimate tower UE3 rep 2"       16.637         0.70758    "Autoencoder failed"         
+    "Legitimate tower UE3 rep 3"       16.645          0.7206    "Autoencoder failed"         
+    "Legitimate tower UE4 rep 1"       32.656         0.17051    "Autoencoder and path failed"
+    "Legitimate tower UE4 rep 2"       31.619         0.17866    "Autoencoder and path failed"
+    "Legitimate tower UE4 rep 3"       32.029         0.17241    "Autoencoder and path failed"
+
+
+==== etoile Trial 3 ====
+Signal: 3.500 GHz, cell 42, offset 150 Hz, 10 MHz at 30 kHz, Case C, period 20 ms.
+Using enrolled_sionna_etoile.mat. Trained on Sionna scene etoile. Pass line 0.427.
+Using the tower network in geom_network_etoile.mat.
+Geometric tower network trained on Sionna scene etoile, tower [-130, 20], height 49 m. The path column is the chance the signal came from the expected tower, and it passes at or above one half.
+
+Copied waveform at another site
+Data: enrolled carrier.
+Channel: Sionna. The recording adds the direct path, wall bounces, and the bend around a corner.
+A link with no arrival is recorded, and the trial continues.
+Scene: Etoile  x [-426.8, 426.8], y [-338.1, 338.1], z [0, 50] m.
+Sionna paths: direct on, specular on, diffuse on, refraction on, diffraction on, edge diffraction on, max depth 5.
+Legitimate site [-130,20], height 49 m.
+Off-line rogue [310.423,122.931], height 49 m.
+On-line rogue [0,184.397], height 49 m.
+Off-line rogue stays at [310.423,122.931].
+  Loc1 (Original) [-200,-400], height 1.5 m
+  Loc2 [190,300], height 1.5 m
+  Loc3 [10,-278], height 1.5 m
+  Loc4 [170,-170], height 1.5 m
+  Loc5 [-170,-170], height 1.5 m
+On-line rogue stays at [0,184.397].
+  Loc1 (Original) [10,-278], height 1.5 m
+  Loc2 [190,300], height 1.5 m
+  Loc3 [170,-170], height 1.5 m
+  Loc4 [-170,-170], height 1.5 m
+Loc1 (Original) [-200, -400, 1.5] is outside the scene box x [-426.8, 426.8], y [-338.1, 338.1], z [0, 50] m.
+  From Rogue off the line [310.423, 122.931, 49]: direct path none. Wall bounces: none. Corner bend: none. Refraction: 734.804 m, 772.749 m.
+  Copied waveform off the line Loc1 (Original): Autoencoder 0.293, tower chance 1.91e-05, geometric, Path failed
+Loc1 (Original) [10, -278, 1.5] is inside the scene box.
+  From Rogue on the line [0, 184.397, 49]: direct path none. Wall bounces: none. Corner bend: 575.488 m, 826.552 m, 826.730 m. Refraction: 464.937 m, 584.914 m.
+  Copied waveform on the line of sight Loc1 (Original): Autoencoder 0.219, tower chance 5.25e-08, geometric, Path failed
+Loc2 [190, 300, 1.5] is inside the scene box.
+  From Rogue off the line [310.423, 122.931, 49]: direct path none. Wall bounces: none. Corner bend: 220.206 m, 221.268 m, 285.381 m, 308.535 m. Refraction: 220.012 m, 222.725 m, 230.137 m, 231.948 m, 241.071 m, 254.040 m, 265.905 m, 269.493 m, 340.646 m, 372.943 m, 404.008 m.
+  Copied waveform off the line Loc2: Autoencoder 0.967, tower chance 1.5e-07, geometric, Early arrival, autoencoder, and path failed
+Loc3 [10, -278, 1.5] is inside the scene box.
+  From Rogue off the line [310.423, 122.931, 49]: direct path none. Wall bounces: none. Corner bend: 505.125 m, 506.106 m, 647.286 m. Refraction: 541.952 m.
+  Copied waveform off the line Loc3: Autoencoder 0.347, tower chance 1.44e-07, geometric, Path failed
+Loc4 [170, -170, 1.5] is inside the scene box.
+  From Rogue off the line [310.423, 122.931, 49]: direct path none. Wall bounces: none. Corner bend: 329.087 m, 329.659 m, 329.879 m, 330.108 m, 336.390 m, 361.755 m, 362.161 m, 385.296 m, 389.661 m, 391.186 m, 391.494 m, 391.494 m, 391.870 m, 391.870 m, 398.049 m, 398.418 m, 418.644 m, 495.978 m, 495.978 m, 508.028 m, 541.941 m, 579.981 m. Refraction: 328.335 m, 406.651 m, 430.527 m, 447.165 m.
+  Copied waveform off the line Loc4: Autoencoder 0.407, tower chance 6.47e-08, geometric, Early arrival and path failed
+Loc5 [-170, -170, 1.5] is inside the scene box.
+  From Rogue off the line [310.423, 122.931, 49]: no arrival. Sionna returned no path for scene etoile. Missing: the direct path, the wall bounces, the refracted rays, the corner bend.
+  Copied waveform off the line Loc5: Not scored. Sionna returned no path for scene etoile. Missing: the direct path, the wall bounces, the refracted rays, the corner bend.
+Loc2 [190, 300, 1.5] is inside the scene box.
+  From Rogue on the line [0, 184.397, 49]: direct path none. Wall bounces: none. Corner bend: 275.411 m, 283.153 m, 283.153 m, 283.671 m, 283.671 m, 294.174 m, 294.174 m, 294.673 m, 294.673 m, 315.605 m, 315.605 m, 316.071 m, 316.071 m, 390.001 m, 390.378 m, 412.556 m. Refraction: 227.421 m, 229.139 m, 229.780 m, 243.435 m, 255.009 m, 255.584 m, 275.925 m, 276.070 m, 301.682 m, 308.708 m, 309.184 m.
+  Copied waveform on the line of sight Loc2: Autoencoder 2.28, tower chance 1.95e-08, geometric, Early arrival, autoencoder, and path failed
+Loc3 [170, -170, 1.5] is inside the scene box.
+  From Rogue on the line [0, 184.397, 49]: direct path 395.921 m. Wall bounces: none. Corner bend: 396.155 m, 437.782 m, 445.722 m, 446.052 m, 447.538 m, 447.866 m, 485.746 m, 486.048 m, 490.029 m, 490.328 m, 507.467 m, 525.302 m, 530.845 m, 542.345 m, 542.616 m, 544.550 m, 544.819 m, 575.136 m. Refraction: 400.413 m, 404.726 m, 427.655 m, 440.430 m, 443.847 m, 443.847 m, 460.388 m, 460.388 m, 460.707 m, 460.707 m, 471.667 m, 525.811 m.
+  Copied waveform on the line of sight Loc3: Autoencoder 0.195, tower chance 0.000105, geometric, Path failed
+Loc4 [-170, -170, 1.5] is inside the scene box.
+  From Rogue on the line [0, 184.397, 49]: direct path none. Wall bounces: none. Corner bend: 454.365 m, 483.516 m. Refraction: 397.990 m.
+  Copied waveform on the line of sight Loc4: Autoencoder 23.1, tower chance 1.63e-05, geometric, Autoencoder and path failed
+Accepted on 0 of 9 rows.
+1 rows were not scored because that link had no arrival.
+                             Case                             Autoencoder       Path                           Check                    
+    ______________________________________________________    ___________    __________    _____________________________________________
+
+    "Copied waveform off the line Loc1 (Original)"              0.29269      1.9055e-05    "Path failed"                                
+    "Copied waveform on the line of sight Loc1 (Original)"       0.2191       5.251e-08    "Path failed"                                
+    "Copied waveform off the line Loc2"                         0.96674      1.5033e-07    "Early arrival, autoencoder, and path failed"
+    "Copied waveform off the line Loc3"                          0.3466      1.4445e-07    "Path failed"                                
+    "Copied waveform off the line Loc4"                         0.40721      6.4685e-08    "Early arrival and path failed"              
+    "Copied waveform off the line Loc5"                             NaN             NaN    "Not scored"                                 
+    "Copied waveform on the line of sight Loc2"                  2.2807      1.9459e-08    "Early arrival, autoencoder, and path failed"
+    "Copied waveform on the line of sight Loc3"                 0.19548      0.00010456    "Path failed"                                
+    "Copied waveform on the line of sight Loc4"                  23.128      1.6293e-05    "Autoencoder and path failed"                
+
+
+==== etoile Trial 4 ====
+Signal: 3.500 GHz, cell 42, offset 150 Hz, 10 MHz at 30 kHz, Case C, period 20 ms.
+Using enrolled_sionna_etoile.mat. Trained on Sionna scene etoile. Pass line 0.427.
+Using the tower network in geom_network_etoile.mat.
+Geometric tower network trained on Sionna scene etoile, tower [-130, 20], height 49 m. The path column is the chance the signal came from the expected tower, and it passes at or above one half.
+
+Both transmitters
+Data: enrolled carrier.
+Channel: Sionna. The recording adds the direct path, wall bounces, and the bend around a corner.
+A link with no arrival is recorded, and the trial continues.
+Scene: Etoile  x [-426.8, 426.8], y [-338.1, 338.1], z [0, 50] m.
+Sionna paths: direct on, specular on, diffuse on, refraction on, diffraction on, edge diffraction on, max depth 5.
+UE1 is near the legitimate tower. UE2 is near the rogue.
+Legitimate site [-130,20], height 49 m.
+Rogue [310.423,122.931], height 49 m.
+  UE1 [0,-80], height 1.5 m
+  UE2 [700,220], height 1.5 m
+UE1 [0, -80, 1.5] is inside the scene box.
+  From Legitimate [-130, 20, 49]: direct path none. Wall bounces: none. Corner bend: 215.144 m. Refraction: 170.752 m, 171.836 m, 176.858 m, 185.634 m, 185.736 m, 188.205 m, 194.522 m, 231.709 m, 262.476 m, 286.263 m, 286.263 m.
+UE1 [0, -80, 1.5] is inside the scene box.
+  From Rogue off the line [310.423, 122.931, 49]: direct path none. Wall bounces: none. Corner bend: none. Refraction: 373.898 m, 424.904 m, 448.669 m.
+  Both transmitters UE1: Autoencoder 14.5, tower chance 0.172, geometric, Autoencoder and path failed
+UE2 [700, 220, 1.5] is outside the scene box x [-426.8, 426.8], y [-338.1, 338.1], z [0, 50] m.
+  From Legitimate [-130, 20, 49]: direct path 855.077 m. Wall bounces: none. Corner bend: 855.197 m, 857.102 m, 1054.776 m. Refraction: 855.852 m, 857.100 m, 862.842 m, 865.698 m, 865.973 m, 866.462 m, 869.347 m, 869.841 m, 870.454 m, 870.454 m, 870.472 m, 870.508 m, 870.610 m, 870.791 m, 871.020 m, 871.093 m, 873.818 m, 873.818 m, 873.841 m, 874.115 m, 874.358 m, 882.345 m, 886.216 m, 889.842 m, 893.599 m, 1238.671 m.
+UE2 [700, 220, 1.5] is outside the scene box x [-426.8, 426.8], y [-338.1, 338.1], z [0, 50] m.
+  From Rogue off the line [310.423, 122.931, 49]: direct path 404.288 m. Wall bounces: none. Corner bend: 411.098 m, 421.109 m, 433.655 m, 579.735 m, 643.770 m, 714.399 m, 715.630 m, 754.674 m, 754.911 m, 758.260 m, 771.992 m, 919.577 m, 923.097 m, 932.327 m, 1303.525 m. Refraction: 595.334 m.
+  Both transmitters UE2: Autoencoder 5.88, tower chance 1.78e-08, geometric, Early arrival, autoencoder, and path failed
+Accepted on 0 of 2 rows.
+             Case              Autoencoder      Path                           Check                    
+    _______________________    ___________    _________    _____________________________________________
+
+    "Both transmitters UE1"      14.483         0.17174    "Autoencoder and path failed"                
+    "Both transmitters UE2"      5.8791       1.781e-08    "Early arrival, autoencoder, and path failed"
+
+
+==== etoile Trial 4b ====
+Signal: 3.500 GHz, cell 42, offset 150 Hz, 10 MHz at 30 kHz, Case C, period 20 ms.
+Using enrolled_sionna_etoile.mat. Trained on Sionna scene etoile. Pass line 0.427.
+Using the tower network in geom_network_etoile.mat.
+Geometric tower network trained on Sionna scene etoile, tower [-130, 20], height 49 m. The path column is the chance the signal came from the expected tower, and it passes at or above one half.
+
+Adversary turned down
+Data: enrolled carrier.
+Channel: Sionna. The recording adds the direct path, wall bounces, and the bend around a corner.
+A link with no arrival is recorded, and the trial continues.
+Scene: Etoile  x [-426.8, 426.8], y [-338.1, 338.1], z [0, 50] m.
+Sionna paths: direct on, specular on, diffuse on, refraction on, diffraction on, edge diffraction on, max depth 5.
+Legitimate site [-130,20], height 49 m.
+Rogue [310.423,122.931], height 49 m.
+Rogue stays at [310.423,122.931].
+  Loc1 (Original) [0,-80], height 1.5 m
+  Loc2 [190,300], height 1.5 m
+  Loc3 [10,-278], height 1.5 m
+  Loc4 [170,-170], height 1.5 m
+  Loc5 [-170,-170], height 1.5 m
+Loc1 (Original) [0, -80, 1.5] is inside the scene box.
+  From Legitimate [-130, 20, 49]: direct path none. Wall bounces: none. Corner bend: 215.144 m. Refraction: 170.752 m, 171.836 m, 176.858 m, 185.634 m, 185.736 m, 188.205 m, 194.522 m, 231.709 m, 262.476 m, 286.263 m, 286.263 m.
+Loc1 (Original) [0, -80, 1.5] is inside the scene box.
+  From Rogue off the line [310.423, 122.931, 49]: direct path none. Wall bounces: none. Corner bend: none. Refraction: 373.898 m, 424.904 m, 448.669 m.
+  Adversary turned down Loc1 (Original), scale 1.00: Autoencoder 14.5, tower chance 0.172, geometric, Autoencoder and path failed
+  Adversary turned down Loc1 (Original), scale 0.70: Autoencoder 8.11, tower chance 1, geometric, Autoencoder failed
+  Adversary turned down Loc1 (Original), scale 0.50: Autoencoder 5.09, tower chance 1, geometric, Autoencoder failed
+  Adversary turned down Loc1 (Original), scale 0.30: Autoencoder 2.89, tower chance 1, geometric, Autoencoder failed
+  Adversary turned down Loc1 (Original), scale 0.20: Autoencoder 2.22, tower chance 1, geometric, Autoencoder failed
+  Adversary turned down Loc1 (Original), scale 0.10: Autoencoder 1.69, tower chance 1, geometric, Autoencoder failed
+  Adversary turned down Loc1 (Original), scale 0.05: Autoencoder 1.71, tower chance 1, geometric, Autoencoder failed
+  Adversary turned down Loc1 (Original), scale 0.03: Autoencoder 1.56, tower chance 1, geometric, Autoencoder failed
+Loc2 [190, 300, 1.5] is inside the scene box.
+  From Legitimate [-130, 20, 49]: direct path none. Wall bounces: none. Corner bend: 439.123 m, 439.457 m, 465.508 m, 485.172 m, 577.522 m. Refraction: 515.920 m.
+Loc2 [190, 300, 1.5] is inside the scene box.
+  From Rogue off the line [310.423, 122.931, 49]: direct path none. Wall bounces: none. Corner bend: 220.206 m, 221.268 m, 285.381 m, 308.535 m. Refraction: 220.012 m, 222.725 m, 230.137 m, 231.948 m, 241.071 m, 254.040 m, 265.905 m, 269.493 m, 340.646 m, 372.943 m, 404.008 m.
+  Adversary turned down Loc2, scale 1.00: Autoencoder 0.928, tower chance 1.49e-07, geometric, Early arrival, autoencoder, and path failed
+  Adversary turned down Loc2, scale 0.70: Autoencoder 0.911, tower chance 1.48e-07, geometric, Early arrival, autoencoder, and path failed
+  Adversary turned down Loc2, scale 0.50: Autoencoder 0.903, tower chance 1.49e-07, geometric, Early arrival, autoencoder, and path failed
+  Adversary turned down Loc2, scale 0.30: Autoencoder 0.981, tower chance 1.51e-07, geometric, Early arrival, autoencoder, and path failed
+  Adversary turned down Loc2, scale 0.20: Autoencoder 0.942, tower chance 1.49e-07, geometric, Early arrival, autoencoder, and path failed
+  Adversary turned down Loc2, scale 0.10: Autoencoder 1.08, tower chance 1.52e-07, geometric, Early arrival, autoencoder, and path failed
+  Adversary turned down Loc2, scale 0.05: Autoencoder 2.23, tower chance 1.67e-07, geometric, Early arrival, autoencoder, and path failed
+  Adversary turned down Loc2, scale 0.03: Autoencoder 4.95, tower chance 1.93e-07, geometric, Early arrival, autoencoder, and path failed
+Loc3 [10, -278, 1.5] is inside the scene box.
+  From Legitimate [-130, 20, 49]: direct path none. Wall bounces: none. Corner bend: 361.197 m, 361.604 m, 365.841 m, 365.841 m, 366.243 m, 376.349 m, 376.349 m, 376.740 m, 376.740 m, 389.916 m, 390.293 m. Refraction: 472.831 m.
+Loc3 [10, -278, 1.5] is inside the scene box.
+  From Rogue off the line [310.423, 122.931, 49]: direct path none. Wall bounces: none. Corner bend: 505.125 m, 506.106 m, 647.286 m. Refraction: 541.952 m.
+  Adversary turned down Loc3, scale 1.00: Autoencoder 3.15, tower chance 1, geometric, Autoencoder failed
+  Adversary turned down Loc3, scale 0.70: Autoencoder 1.61, tower chance 1, geometric, Autoencoder failed
+  Adversary turned down Loc3, scale 0.50: Autoencoder 0.919, tower chance 1, geometric, Autoencoder failed
+  Adversary turned down Loc3, scale 0.30: Autoencoder 0.552, tower chance 0.999, geometric, Autoencoder failed
+  Adversary turned down Loc3, scale 0.20: Autoencoder 0.407, tower chance 0.999, geometric, Accepted
+  Adversary turned down Loc3, scale 0.10: Autoencoder 0.293, tower chance 0.998, geometric, Accepted
+  Adversary turned down Loc3, scale 0.05: Autoencoder 0.283, tower chance 0.998, geometric, Accepted
+  Adversary turned down Loc3, scale 0.03: Autoencoder 0.299, tower chance 0.998, geometric, Accepted
+Loc4 [170, -170, 1.5] is inside the scene box.
+  From Legitimate [-130, 20, 49]: direct path none. Wall bounces: 538.967 m, 539.239 m. Corner bend: 393.496 m, 403.577 m, 403.577 m, 403.941 m, 421.326 m, 421.326 m, 421.675 m, 433.718 m, 433.718 m, 434.057 m, 454.584 m, 466.507 m, 474.956 m, 484.401 m, 491.310 m, 491.609 m, 514.155 m, 514.155 m, 514.441 m, 514.441 m, 539.234 m, 540.296 m, 540.297 m, 540.569 m, 541.056 m, 545.753 m, 557.642 m, 566.615 m, 566.875 m, 584.604 m, 584.856 m. Refraction: 411.298 m, 462.641 m, 526.636 m, 553.822 m, 554.087 m, 599.051 m, 599.296 m.
+Loc4 [170, -170, 1.5] is inside the scene box.
+  From Rogue off the line [310.423, 122.931, 49]: direct path none. Wall bounces: none. Corner bend: 329.087 m, 329.659 m, 329.879 m, 330.108 m, 336.390 m, 361.755 m, 362.161 m, 385.296 m, 389.661 m, 391.186 m, 391.494 m, 391.494 m, 391.870 m, 391.870 m, 398.049 m, 398.418 m, 418.644 m, 495.978 m, 495.978 m, 508.028 m, 541.941 m, 579.981 m. Refraction: 328.335 m, 406.651 m, 430.527 m, 447.165 m.
+  Adversary turned down Loc4, scale 1.00: Autoencoder 20, tower chance 0.129, geometric, Autoencoder and path failed
+  Adversary turned down Loc4, scale 0.70: Autoencoder 18.3, tower chance 0.556, geometric, Autoencoder failed
+  Adversary turned down Loc4, scale 0.50: Autoencoder 17.7, tower chance 0.631, geometric, Autoencoder failed
+  Adversary turned down Loc4, scale 0.30: Autoencoder 16.9, tower chance 0.686, geometric, Autoencoder failed
+  Adversary turned down Loc4, scale 0.20: Autoencoder 17, tower chance 0.7, geometric, Autoencoder failed
+  Adversary turned down Loc4, scale 0.10: Autoencoder 16.5, tower chance 0.745, geometric, Autoencoder failed
+  Adversary turned down Loc4, scale 0.05: Autoencoder 16.5, tower chance 0.738, geometric, Autoencoder failed
+  Adversary turned down Loc4, scale 0.03: Autoencoder 16.9, tower chance 0.697, geometric, Autoencoder failed
+Loc5 [-170, -170, 1.5] is inside the scene box.
+  From Legitimate [-130, 20, 49]: direct path none. Wall bounces: 252.237 m, 252.819 m, 283.440 m, 283.958 m, 286.858 m, 287.370 m, 340.028 m, 340.461 m. Corner bend: 254.878 m, 256.568 m, 256.894 m, 257.768 m, 258.701 m, 260.354 m. Refraction: 199.891 m, 204.367 m, 214.405 m, 237.798 m, 239.652 m, 256.142 m, 256.716 m, 266.723 m, 276.832 m, 276.832 m, 277.362 m, 286.876 m, 287.388 m, 311.457 m, 311.541 m, 318.260 m, 343.175 m.
+Loc5 [-170, -170, 1.5] is inside the scene box.
+  From Rogue off the line [310.423, 122.931, 49]: no arrival. Sionna returned no path for scene etoile. Missing: the direct path, the wall bounces, the refracted rays, the corner bend.
+  Adversary turned down Loc5, scale 1.00: Not scored. Rogue: Sionna returned no path for scene etoile. Missing: the direct path, the wall bounces, the refracted rays, the corner bend.
+  Adversary turned down Loc5, scale 0.70: Not scored. Rogue: Sionna returned no path for scene etoile. Missing: the direct path, the wall bounces, the refracted rays, the corner bend.
+  Adversary turned down Loc5, scale 0.50: Not scored. Rogue: Sionna returned no path for scene etoile. Missing: the direct path, the wall bounces, the refracted rays, the corner bend.
+  Adversary turned down Loc5, scale 0.30: Not scored. Rogue: Sionna returned no path for scene etoile. Missing: the direct path, the wall bounces, the refracted rays, the corner bend.
+  Adversary turned down Loc5, scale 0.20: Not scored. Rogue: Sionna returned no path for scene etoile. Missing: the direct path, the wall bounces, the refracted rays, the corner bend.
+  Adversary turned down Loc5, scale 0.10: Not scored. Rogue: Sionna returned no path for scene etoile. Missing: the direct path, the wall bounces, the refracted rays, the corner bend.
+  Adversary turned down Loc5, scale 0.05: Not scored. Rogue: Sionna returned no path for scene etoile. Missing: the direct path, the wall bounces, the refracted rays, the corner bend.
+  Adversary turned down Loc5, scale 0.03: Not scored. Rogue: Sionna returned no path for scene etoile. Missing: the direct path, the wall bounces, the refracted rays, the corner bend.
+Accepted on 4 of 40 rows.
+8 rows were not scored because that link had no arrival.
+                           Case                            Autoencoder       Path                           Check                    
+    ___________________________________________________    ___________    __________    _____________________________________________
+
+    "Adversary turned down Loc1 (Original), scale 1.00"       14.483         0.17174    "Autoencoder and path failed"                
+    "Adversary turned down Loc1 (Original), scale 0.70"       8.1149         0.99985    "Autoencoder failed"                         
+    "Adversary turned down Loc1 (Original), scale 0.50"       5.0901         0.99995    "Autoencoder failed"                         
+    "Adversary turned down Loc1 (Original), scale 0.30"       2.8888         0.99997    "Autoencoder failed"                         
+    "Adversary turned down Loc1 (Original), scale 0.20"       2.2228         0.99997    "Autoencoder failed"                         
+    "Adversary turned down Loc1 (Original), scale 0.10"       1.6865         0.99997    "Autoencoder failed"                         
+    "Adversary turned down Loc1 (Original), scale 0.05"       1.7126         0.99997    "Autoencoder failed"                         
+    "Adversary turned down Loc1 (Original), scale 0.03"        1.558         0.99997    "Autoencoder failed"                         
+    "Adversary turned down Loc2, scale 1.00"                 0.92778      1.4876e-07    "Early arrival, autoencoder, and path failed"
+    "Adversary turned down Loc2, scale 0.70"                 0.91091      1.4829e-07    "Early arrival, autoencoder, and path failed"
+    "Adversary turned down Loc2, scale 0.50"                 0.90279       1.493e-07    "Early arrival, autoencoder, and path failed"
+    "Adversary turned down Loc2, scale 0.30"                 0.98057      1.5054e-07    "Early arrival, autoencoder, and path failed"
+    "Adversary turned down Loc2, scale 0.20"                 0.94231       1.487e-07    "Early arrival, autoencoder, and path failed"
+    "Adversary turned down Loc2, scale 0.10"                  1.0806      1.5175e-07    "Early arrival, autoencoder, and path failed"
+    "Adversary turned down Loc2, scale 0.05"                  2.2345      1.6747e-07    "Early arrival, autoencoder, and path failed"
+    "Adversary turned down Loc2, scale 0.03"                  4.9514      1.9308e-07    "Early arrival, autoencoder, and path failed"
+    "Adversary turned down Loc3, scale 1.00"                  3.1471         0.99993    "Autoencoder failed"                         
+    "Adversary turned down Loc3, scale 0.70"                  1.6142          0.9999    "Autoencoder failed"                         
+    "Adversary turned down Loc3, scale 0.50"                 0.91938         0.99978    "Autoencoder failed"                         
+    "Adversary turned down Loc3, scale 0.30"                 0.55193         0.99942    "Autoencoder failed"                         
+    "Adversary turned down Loc3, scale 0.20"                  0.4071         0.99879    "Accepted"                                   
+    "Adversary turned down Loc3, scale 0.10"                 0.29333         0.99799    "Accepted"                                   
+    "Adversary turned down Loc3, scale 0.05"                  0.2827         0.99795    "Accepted"                                   
+    "Adversary turned down Loc3, scale 0.03"                 0.29881         0.99805    "Accepted"                                   
+    "Adversary turned down Loc4, scale 1.00"                  19.993         0.12913    "Autoencoder and path failed"                
+    "Adversary turned down Loc4, scale 0.70"                  18.252         0.55618    "Autoencoder failed"                         
+    "Adversary turned down Loc4, scale 0.50"                  17.728         0.63089    "Autoencoder failed"                         
+    "Adversary turned down Loc4, scale 0.30"                  16.924         0.68613    "Autoencoder failed"                         
+    "Adversary turned down Loc4, scale 0.20"                  16.954         0.70002    "Autoencoder failed"                         
+    "Adversary turned down Loc4, scale 0.10"                   16.52         0.74529    "Autoencoder failed"                         
+    "Adversary turned down Loc4, scale 0.05"                  16.511         0.73765    "Autoencoder failed"                         
+    "Adversary turned down Loc4, scale 0.03"                  16.926         0.69668    "Autoencoder failed"                         
+    "Adversary turned down Loc5, scale 1.00"                     NaN             NaN    "Not scored"                                 
+    "Adversary turned down Loc5, scale 0.70"                     NaN             NaN    "Not scored"                                 
+    "Adversary turned down Loc5, scale 0.50"                     NaN             NaN    "Not scored"                                 
+    "Adversary turned down Loc5, scale 0.30"                     NaN             NaN    "Not scored"                                 
+    "Adversary turned down Loc5, scale 0.20"                     NaN             NaN    "Not scored"                                 
+    "Adversary turned down Loc5, scale 0.10"                     NaN             NaN    "Not scored"                                 
+    "Adversary turned down Loc5, scale 0.05"                     NaN             NaN    "Not scored"                                 
+    "Adversary turned down Loc5, scale 0.03"                     NaN             NaN    "Not scored"                                 
+
+
+==== etoile Trial 5 ====
+Signal: 3.500 GHz, cell 42, offset 150 Hz, 10 MHz at 30 kHz, Case C, period 20 ms.
+Using enrolled_sionna_etoile.mat. Trained on Sionna scene etoile. Pass line 0.427.
+Using the tower network in geom_network_etoile.mat.
+Geometric tower network trained on Sionna scene etoile, tower [-130, 20], height 49 m. The path column is the chance the signal came from the expected tower, and it passes at or above one half.
+
+Other radio at the legitimate site (current)
+Data: enrolled carrier.
+Channel: Sionna. The recording adds the direct path, wall bounces, and the bend around a corner.
+A link with no arrival is recorded, and the trial continues.
+Scene: Etoile  x [-426.8, 426.8], y [-338.1, 338.1], z [0, 50] m.
+Sionna paths: direct on, specular on, diffuse on, refraction on, diffraction on, edge diffraction on, max depth 5.
+Legitimate site [-130,20], height 49 m.
+Other radio stays at [-130,20].
+  UE1 [190,300], height 1.5 m
+  UE2 [10,-278], height 1.5 m
+  UE3 [170,-170], height 1.5 m
+  UE4 [-170,-170], height 1.5 m
+UE1 [190, 300, 1.5] is inside the scene box.
+  From Other radio [-130, 20, 49]: direct path none. Wall bounces: none. Corner bend: 439.123 m, 439.457 m, 465.508 m, 485.172 m, 577.522 m. Refraction: 515.920 m.
+  Other radio UE1 rep 1: Autoencoder 14.1, tower chance 0.999, geometric, Autoencoder failed
+  Other radio UE1 rep 2: Autoencoder 14.3, tower chance 0.999, geometric, Autoencoder failed
+  Other radio UE1 rep 3: Autoencoder 13.7, tower chance 0.999, geometric, Autoencoder failed
+UE2 [10, -278, 1.5] is inside the scene box.
+  From Other radio [-130, 20, 49]: direct path none. Wall bounces: none. Corner bend: 361.197 m, 361.604 m, 365.841 m, 365.841 m, 366.243 m, 376.349 m, 376.349 m, 376.740 m, 376.740 m, 389.916 m, 390.293 m. Refraction: 472.831 m.
+  Other radio UE2 rep 1: Autoencoder 1.09, tower chance 0.998, geometric, Autoencoder failed
+  Other radio UE2 rep 2: Autoencoder 1.15, tower chance 0.999, geometric, Autoencoder failed
+  Other radio UE2 rep 3: Autoencoder 1.13, tower chance 0.998, geometric, Autoencoder failed
+UE3 [170, -170, 1.5] is inside the scene box.
+  From Other radio [-130, 20, 49]: direct path none. Wall bounces: 538.967 m, 539.239 m. Corner bend: 393.496 m, 403.577 m, 403.577 m, 403.941 m, 421.326 m, 421.326 m, 421.675 m, 433.718 m, 433.718 m, 434.057 m, 454.584 m, 466.507 m, 474.956 m, 484.401 m, 491.310 m, 491.609 m, 514.155 m, 514.155 m, 514.441 m, 514.441 m, 539.234 m, 540.296 m, 540.297 m, 540.569 m, 541.056 m, 545.753 m, 557.642 m, 566.615 m, 566.875 m, 584.604 m, 584.856 m. Refraction: 411.298 m, 462.641 m, 526.636 m, 553.822 m, 554.087 m, 599.051 m, 599.296 m.
+  Other radio UE3 rep 1: Autoencoder 18.6, tower chance 0.628, geometric, Autoencoder failed
+  Other radio UE3 rep 2: Autoencoder 18, tower chance 0.686, geometric, Autoencoder failed
+  Other radio UE3 rep 3: Autoencoder 18, tower chance 0.711, geometric, Autoencoder failed
+UE4 [-170, -170, 1.5] is inside the scene box.
+  From Other radio [-130, 20, 49]: direct path none. Wall bounces: 252.237 m, 252.819 m, 283.440 m, 283.958 m, 286.858 m, 287.370 m, 340.028 m, 340.461 m. Corner bend: 254.878 m, 256.568 m, 256.894 m, 257.768 m, 258.701 m, 260.354 m. Refraction: 199.891 m, 204.367 m, 214.405 m, 237.798 m, 239.652 m, 256.142 m, 256.716 m, 266.723 m, 276.832 m, 276.832 m, 277.362 m, 286.876 m, 287.388 m, 311.457 m, 311.541 m, 318.260 m, 343.175 m.
+  Other radio UE4 rep 1: Autoencoder 34.3, tower chance 0.169, geometric, Autoencoder and path failed
+  Other radio UE4 rep 2: Autoencoder 33, tower chance 0.182, geometric, Autoencoder and path failed
+  Other radio UE4 rep 3: Autoencoder 32.8, tower chance 0.174, geometric, Autoencoder and path failed
+Accepted on 0 of 12 rows.
+             Case              Autoencoder     Path                  Check            
+    _______________________    ___________    _______    _____________________________
+
+    "Other radio UE1 rep 1"      14.131        0.9985    "Autoencoder failed"         
+    "Other radio UE1 rep 2"      14.259        0.9987    "Autoencoder failed"         
+    "Other radio UE1 rep 3"      13.677        0.9992    "Autoencoder failed"         
+    "Other radio UE2 rep 1"      1.0894       0.99843    "Autoencoder failed"         
+    "Other radio UE2 rep 2"      1.1538       0.99883    "Autoencoder failed"         
+    "Other radio UE2 rep 3"      1.1313        0.9985    "Autoencoder failed"         
+    "Other radio UE3 rep 1"      18.641       0.62767    "Autoencoder failed"         
+    "Other radio UE3 rep 2"      18.048        0.6859    "Autoencoder failed"         
+    "Other radio UE3 rep 3"       17.99       0.71118    "Autoencoder failed"         
+    "Other radio UE4 rep 1"      34.337       0.16937    "Autoencoder and path failed"
+    "Other radio UE4 rep 2"      33.043       0.18223    "Autoencoder and path failed"
+    "Other radio UE4 rep 3"      32.777       0.17353    "Autoencoder and path failed"
+
+
+==== etoile 1000 UE seed 1501 ====
+Open-air phones 1000 in etoile, 1.5 m above the street. Tried 2000, dropped 416 on a roof, 0 with no street, 0 overhead, 41 boxed in by walls.
+1000 UE test. 1000 open-air phones in etoile, seed 1501. Height is the ground plus 1.5 m.
+Legitimate tower [-130, 20], height 49 m.
+Rogue off the line [310.4, 122.9], height 49 m. Both scores use the legitimate tower.
+Signal: 3.500 GHz, cell 42, offset 150 Hz, 10 MHz at 30 kHz, Case C, period 20 ms.
+Using enrolled_sionna_etoile.mat. Trained on Sionna scene etoile. Pass line 0.427.
+Using the tower network in geom_network_etoile.mat.
+Geometric tower network trained on Sionna scene etoile, tower [-130, 20], height 49 m. The path column is the chance the signal came from the expected tower, and it passes at or above one half.
+Data: enrolled carrier.
+Channel: Sionna. The recording adds the direct path, wall bounces, and the bend around a corner.
+A link with no arrival is recorded, and the trial continues.
+Scene: Etoile  x [-426.8, 426.8], y [-338.1, 338.1], z [0, 50] m.
+Sionna paths: direct on, specular on, diffuse on, refraction on, diffraction on, edge diffraction on, max depth 5.
+Scoring 1000 phones from Legitimate [-130, 20].
+Reached 944. Autoencoder 492. Bearing 732. Both 424.
+Scoring 1000 phones from Rogue [310.4, 122.9].
+Reached 954. Autoencoder 465. Bearing 14. Both 6.
+    Transmitter     Reached    Autoencoder    Bearing    Both
+    ____________    _______    ___________    _______    ____
+
+    "Legitimate"      944          492          732      424 
+    "Rogue"           954          465           14        6 
+
+Phone rows written to Matlab\Results_1000_UE\etoile_seed1501.csv
+Maps written to Matlab\Results_1000_UE\maps\etoile_seed1501_legitimate.png and Matlab\Results_1000_UE\maps\etoile_seed1501_rogue.png
+TRIALS DONE etoile 06-Dec-2026 14:05:48
+
+######## florence ########
+
+==== florence geometric enrollment ====
+Tower network training on Sionna scene florence.
+Sionna paths: direct on, specular on, diffuse on, refraction on, diffraction on, edge diffraction on, max depth 5.
+Tower [0, 0], height 40 m. UE count 300, phone 1.5 m above the street, phone seed 22.
+Rogue towers 16 on the street, plus one neighbor in the fit, plus one left out, rogue seed 97. Every rogue antenna is at the legitimate tower height.
+Street under the legitimate tower 0 m. Every rogue antenna is at 40 m. Tried 2000, dropped 859 on a roof.
+Same-height neighbor [-210, -76.35], antenna 40 m, 223.5 m from the tower. It stays in the fit.
+Rogue 1 [363.3, -215.3], height 40 m.
+Rogue 2 [79.19, 286.2], height 40 m.
+Rogue 3 [-437.1, -322.8], height 40 m.
+Rogue 4 [409.5, 274.6], height 40 m.
+Rogue 5 [-407.9, 47.07], height 40 m.
+Rogue 6 [-40.83, -200.6], height 40 m.
+Rogue 7 [-173.2, 502.8], height 40 m.
+Rogue 8 [-226.4, 8.475], height 40 m.
+Rogue 9 [-66.6, -60.09], height 40 m.
+Rogue 10 [-290.9, -232.2], height 40 m.
+Rogue 11 [-244.3, 213.6], height 40 m.
+Rogue 12 [-413.4, 296.1], height 40 m.
+Rogue 13 [-414.4, -34.85], height 40 m.
+Rogue 14 [428.3, -239.7], height 40 m.
+Rogue 15 [142.3, 232.5], height 40 m.
+Rogue 16 [499.1, 213.7], height 40 m.
+Rogue 17 [-210, -76.35], height 40 m.
+Left-out tower [-457.9, -132.5], height 40 m.
+Open-air phones 300 in florence, 1.5 m above the street. Tried 2000, dropped 851 on a roof, 0 with no street, 0 overhead, 88 boxed in by walls.
+Legitimate heard 219 of 300 phones.
+Rogue 1 heard 177 of 300 phones.
+Rogue 2 heard 204 of 300 phones.
+Rogue 3 heard 168 of 300 phones.
+Rogue 4 heard 157 of 300 phones.
+Rogue 5 heard 175 of 300 phones.
+Rogue 6 heard 211 of 300 phones.
+Rogue 7 heard 178 of 300 phones.
+Rogue 8 heard 205 of 300 phones.
+Rogue 9 heard 224 of 300 phones.
+Rogue 10 heard 184 of 300 phones.
+Rogue 11 heard 204 of 300 phones.
+Rogue 12 heard 177 of 300 phones.
+Rogue 13 heard 176 of 300 phones.
+Rogue 14 heard 176 of 300 phones.
+Rogue 15 heard 188 of 300 phones.
+Rogue 16 heard 154 of 300 phones.
+Rogue 17 heard 219 of 300 phones.
+Left-out heard 174 of 300 phones.
+Training rows 4902. Yes 2451. No 2451. Phones 219. Rogue towers 17.
+    Iteration    Epoch    TimeElapsed    LearnRate    TrainingLoss
+    _________    _____    ___________    _________    ____________
+            1        1       00:00:00        0.001           0.717
+          200        6       00:00:02        0.001         0.17104
+          400       11       00:00:03        0.001        0.081913
+          600       16       00:00:05        0.001        0.030129
+          800       22       00:00:06        0.001        0.081163
+         1000       27       00:00:08        0.001        0.048946
+         1200       32       00:00:10        0.001        0.044209
+         1400       37       00:00:12        0.001        0.043564
+         1600       43       00:00:13        0.001        0.009197
+         1800       48       00:00:14        0.001       0.0057056
+         2000       53       00:00:16        0.001        0.084062
+         2200       58       00:00:17        0.001        0.022768
+         2400       64       00:00:18        0.001          0.0828
+         2600       69       00:00:20        0.001       0.0035768
+         2800       74       00:00:21        0.001        0.022423
+         3000       79       00:00:23        0.001       0.0060717
+         3200       85       00:00:24        0.001        0.004684
+         3400       90       00:00:26        0.001        0.044802
+         3600       95       00:00:27        0.001       0.0016045
+         3800      100       00:00:28        0.001       0.0020505
+Training stopped: Max epochs completed
+Training legitimate rows: 2451 of 2451 at or above one half, median 1.000.
+Training rogue rows: 11 of 2451 at or above one half, median 0.000.
+Left-out check, legitimate phones 219, 219 at or above one half, median 1.000.
+Left-out tower reached 174 phones, 2 at or above one half, median 0.000.
+Saved the geometric tower network in Matlab\Geometric_bearing_data\geom_network_florence.mat.
+The enrollment file was not written. The autoencoder was left in place.
+Geometric tower network trained on Sionna scene florence, tower [0, 0], height 40 m. The path column is the chance the signal came from the expected tower, and it passes at or above one half.
+GEOM DONE florence 06-Dec-2026 14:20:47
+
+==== florence Trial 2 ====
+Signal: 3.500 GHz, cell 42, offset 150 Hz, 10 MHz at 30 kHz, Case C, period 20 ms.
+Using enrolled_sionna_florence.mat. Trained on Sionna scene florence. Pass line 0.14.
+Using the tower network in geom_network_florence.mat.
+Geometric tower network trained on Sionna scene florence, tower [0, 0], height 40 m. The path column is the chance the signal came from the expected tower, and it passes at or above one half.
+
+Legitimate tower, phone moves (current)
+Data: enrolled carrier.
+Channel: Sionna. The recording adds the direct path, wall bounces, and the bend around a corner.
+A link with no arrival is recorded, and the trial continues.
+Scene: Florence  x [-478.7, 521.3], y [-550, 550], z [0, 114.5] m.
+Sionna paths: direct on, specular on, diffuse on, refraction on, diffraction on, edge diffraction on, max depth 5.
+Legitimate site [0,0], height 40 m.
+  UE1 [160,388.222], height 1.5 m
+  UE2 [0,-400], height 1.5 m
+  UE3 [250,-350], height 1.5 m
+  UE4 [-100,-225], height 1.5 m
+UE1 [160, 388.2, 1.5] is inside the scene box.
+  From Legitimate [0, 0, 40]: direct path none. Wall bounces: none. Corner bend: 422.611 m, 422.611 m, 422.786 m, 422.786 m, 423.043 m, 423.224 m, 423.504 m, 423.888 m, 425.180 m, 428.076 m, 428.201 m, 429.265 m, 429.380 m, 430.112 m, 501.042 m. Refraction: 425.426 m.
+  Legitimate tower UE1 rep 1: Autoencoder 0.21, tower chance 0.23, geometric, Autoencoder and path failed
+  Legitimate tower UE1 rep 2: Autoencoder 0.202, tower chance 0.216, geometric, Autoencoder and path failed
+  Legitimate tower UE1 rep 3: Autoencoder 0.201, tower chance 0.217, geometric, Autoencoder and path failed
+UE2 [0, -400, 1.5] is inside the scene box.
+  From Legitimate [0, 0, 40]: direct path none. Wall bounces: none. Corner bend: none. Refraction: 401.849 m.
+  Legitimate tower UE2 rep 1: Autoencoder 0.081, tower chance 1, geometric, Accepted
+  Legitimate tower UE2 rep 2: Autoencoder 0.0861, tower chance 1, geometric, Accepted
+  Legitimate tower UE2 rep 3: Autoencoder 0.0774, tower chance 1, geometric, Accepted
+UE3 [250, -350, 1.5] is inside the scene box.
+  From Legitimate [0, 0, 40]: direct path none. Wall bounces: none. Corner bend: none. Refraction: 461.453 m.
+  Legitimate tower UE3 rep 1: Autoencoder 0.0813, tower chance 0.997, geometric, Accepted
+  Legitimate tower UE3 rep 2: Autoencoder 0.0693, tower chance 0.997, geometric, Accepted
+  Legitimate tower UE3 rep 3: Autoencoder 0.0796, tower chance 0.997, geometric, Accepted
+UE4 [-100, -225, 1.5] is inside the scene box.
+  From Legitimate [0, 0, 40]: direct path none. Wall bounces: 258.998 m, 259.461 m. Corner bend: 249.220 m, 249.757 m, 250.011 m, 259.018 m, 259.162 m, 259.550 m, 259.625 m, 259.830 m, 260.925 m, 272.921 m, 295.540 m, 299.010 m, 300.782 m, 310.797 m, 313.220 m, 316.235 m, 316.432 m, 316.459 m, 327.755 m, 332.463 m, 341.452 m, 380.602 m, 380.917 m, 422.953 m. Refraction: 249.238 m, 249.694 m, 250.656 m, 253.200 m, 253.674 m, 272.058 m, 280.765 m, 294.304 m, 297.594 m, 297.997 m, 298.552 m, 298.552 m, 298.953 m, 298.953 m, 299.230 m, 301.377 m, 320.515 m, 320.889 m, 327.771 m, 330.536 m, 349.036 m, 357.231 m, 358.301 m, 364.154 m, 366.241 m, 366.568 m, 480.068 m.
+  Legitimate tower UE4 rep 1: Autoencoder 0.0956, tower chance 1, geometric, Accepted
+  Legitimate tower UE4 rep 2: Autoencoder 0.104, tower chance 1, geometric, Accepted
+  Legitimate tower UE4 rep 3: Autoencoder 0.107, tower chance 1, geometric, Accepted
+Accepted on 9 of 12 rows.
+                Case                Autoencoder     Path                  Check            
+    ____________________________    ___________    _______    _____________________________
+
+    "Legitimate tower UE1 rep 1"      0.21033      0.22996    "Autoencoder and path failed"
+    "Legitimate tower UE1 rep 2"        0.202      0.21566    "Autoencoder and path failed"
+    "Legitimate tower UE1 rep 3"      0.20088      0.21715    "Autoencoder and path failed"
+    "Legitimate tower UE2 rep 1"     0.080978      0.99996    "Accepted"                   
+    "Legitimate tower UE2 rep 2"     0.086131      0.99997    "Accepted"                   
+    "Legitimate tower UE2 rep 3"     0.077439      0.99996    "Accepted"                   
+    "Legitimate tower UE3 rep 1"      0.08127      0.99681    "Accepted"                   
+    "Legitimate tower UE3 rep 2"      0.06935      0.99681    "Accepted"                   
+    "Legitimate tower UE3 rep 3"     0.079588       0.9969    "Accepted"                   
+    "Legitimate tower UE4 rep 1"     0.095613       0.9999    "Accepted"                   
+    "Legitimate tower UE4 rep 2"      0.10399       0.9999    "Accepted"                   
+    "Legitimate tower UE4 rep 3"      0.10699       0.9999    "Accepted"                   
+
+
+==== florence Trial 3 ====
+Signal: 3.500 GHz, cell 42, offset 150 Hz, 10 MHz at 30 kHz, Case C, period 20 ms.
+Using enrolled_sionna_florence.mat. Trained on Sionna scene florence. Pass line 0.14.
+Using the tower network in geom_network_florence.mat.
+Geometric tower network trained on Sionna scene florence, tower [0, 0], height 40 m. The path column is the chance the signal came from the expected tower, and it passes at or above one half.
+
+Copied waveform at another site
+Data: enrolled carrier.
+Channel: Sionna. The recording adds the direct path, wall bounces, and the bend around a corner.
+A link with no arrival is recorded, and the trial continues.
+Scene: Florence  x [-478.7, 521.3], y [-550, 550], z [0, 114.5] m.
+Sionna paths: direct on, specular on, diffuse on, refraction on, diffraction on, edge diffraction on, max depth 5.
+Legitimate site [0,0], height 40 m.
+Off-line rogue [350,200], height 20 m.
+On-line rogue [0,450], height 20 m.
+Off-line rogue stays at [350,200].
+  Loc1 (Original) [-200,-400], height 1.5 m
+  Loc2 [160,388.222], height 1.5 m
+  Loc3 [0,-400], height 1.5 m
+  Loc4 [250,-350], height 1.5 m
+  Loc5 [-100,-225], height 1.5 m
+On-line rogue stays at [0,450].
+  Loc1 (Original) [0,-400], height 1.5 m
+  Loc2 [160,388.222], height 1.5 m
+  Loc3 [250,-350], height 1.5 m
+  Loc4 [-100,-225], height 1.5 m
+Loc1 (Original) [-200, -400, 1.5] is inside the scene box.
+  From Rogue off the line [350, 200, 20]: no arrival. Sionna returned no path for scene florence. Missing: the direct path, the wall bounces, the refracted rays, the corner bend.
+  Copied waveform off the line Loc1 (Original): Not scored. Sionna returned no path for scene florence. Missing: the direct path, the wall bounces, the refracted rays, the corner bend.
+Loc1 (Original) [0, -400, 1.5] is inside the scene box.
+  From Rogue on the line [0, 450, 20]: no arrival. Sionna returned no path for scene florence. Missing: the direct path, the wall bounces, the refracted rays, the corner bend.
+  Copied waveform on the line of sight Loc1 (Original): Not scored. Sionna returned no path for scene florence. Missing: the direct path, the wall bounces, the refracted rays, the corner bend.
+Loc2 [160, 388.2, 1.5] is inside the scene box.
+  From Rogue off the line [350, 200, 20]: no arrival. Sionna returned no path for scene florence. Missing: the direct path, the wall bounces, the refracted rays, the corner bend.
+  Copied waveform off the line Loc2: Not scored. Sionna returned no path for scene florence. Missing: the direct path, the wall bounces, the refracted rays, the corner bend.
+Loc3 [0, -400, 1.5] is inside the scene box.
+  From Rogue off the line [350, 200, 20]: direct path none. Wall bounces: none. Corner bend: none. Refraction: 710.347 m, 711.655 m.
+  Copied waveform off the line Loc3: Autoencoder 0.0805, tower chance 2.82e-07, geometric, Path failed
+Loc4 [250, -350, 1.5] is inside the scene box.
+  From Rogue off the line [350, 200, 20]: no arrival. Sionna returned no path for scene florence. Missing: the direct path, the wall bounces, the refracted rays, the corner bend.
+  Copied waveform off the line Loc4: Not scored. Sionna returned no path for scene florence. Missing: the direct path, the wall bounces, the refracted rays, the corner bend.
+Loc5 [-100, -225, 1.5] is inside the scene box.
+  From Rogue off the line [350, 200, 20]: no arrival. Sionna returned no path for scene florence. Missing: the direct path, the wall bounces, the refracted rays, the corner bend.
+  Copied waveform off the line Loc5: Not scored. Sionna returned no path for scene florence. Missing: the direct path, the wall bounces, the refracted rays, the corner bend.
+Loc2 [160, 388.2, 1.5] is inside the scene box.
+  From Rogue on the line [0, 450, 20]: direct path none. Wall bounces: none. Corner bend: 195.554 m, 202.176 m, 209.967 m. Refraction: 285.960 m.
+  Copied waveform on the line of sight Loc2: Autoencoder 0.153, tower chance 7.23e-07, geometric, Early arrival, autoencoder, and path failed
+Loc3 [250, -350, 1.5] is inside the scene box.
+  From Rogue on the line [0, 450, 20]: no arrival. Sionna returned no path for scene florence. Missing: the direct path, the wall bounces, the refracted rays, the corner bend.
+  Copied waveform on the line of sight Loc3: Not scored. Sionna returned no path for scene florence. Missing: the direct path, the wall bounces, the refracted rays, the corner bend.
+Loc4 [-100, -225, 1.5] is inside the scene box.
+  From Rogue on the line [0, 450, 20]: no arrival. Sionna returned no path for scene florence. Missing: the direct path, the wall bounces, the refracted rays, the corner bend.
+  Copied waveform on the line of sight Loc4: Not scored. Sionna returned no path for scene florence. Missing: the direct path, the wall bounces, the refracted rays, the corner bend.
+Accepted on 0 of 9 rows.
+7 rows were not scored because that link had no arrival.
+                             Case                             Autoencoder       Path                           Check                    
+    ______________________________________________________    ___________    __________    _____________________________________________
+
+    "Copied waveform off the line Loc1 (Original)"                  NaN             NaN    "Not scored"                                 
+    "Copied waveform on the line of sight Loc1 (Original)"          NaN             NaN    "Not scored"                                 
+    "Copied waveform off the line Loc2"                             NaN             NaN    "Not scored"                                 
+    "Copied waveform off the line Loc3"                        0.080518      2.8207e-07    "Path failed"                                
+    "Copied waveform off the line Loc4"                             NaN             NaN    "Not scored"                                 
+    "Copied waveform off the line Loc5"                             NaN             NaN    "Not scored"                                 
+    "Copied waveform on the line of sight Loc2"                 0.15297       7.231e-07    "Early arrival, autoencoder, and path failed"
+    "Copied waveform on the line of sight Loc3"                     NaN             NaN    "Not scored"                                 
+    "Copied waveform on the line of sight Loc4"                     NaN             NaN    "Not scored"                                 
+
+
+==== florence Trial 4 ====
+Signal: 3.500 GHz, cell 42, offset 150 Hz, 10 MHz at 30 kHz, Case C, period 20 ms.
+Using enrolled_sionna_florence.mat. Trained on Sionna scene florence. Pass line 0.14.
+Using the tower network in geom_network_florence.mat.
+Geometric tower network trained on Sionna scene florence, tower [0, 0], height 40 m. The path column is the chance the signal came from the expected tower, and it passes at or above one half.
+
+Both transmitters
+Data: enrolled carrier.
+Channel: Sionna. The recording adds the direct path, wall bounces, and the bend around a corner.
+A link with no arrival is recorded, and the trial continues.
+Scene: Florence  x [-478.7, 521.3], y [-550, 550], z [0, 114.5] m.
+Sionna paths: direct on, specular on, diffuse on, refraction on, diffraction on, edge diffraction on, max depth 5.
+UE1 is near the legitimate tower. UE2 is near the rogue.
+Legitimate site [0,0], height 40 m.
+Rogue [350,200], height 20 m.
+  UE1 [0,-80], height 1.5 m
+  UE2 [700,220], height 1.5 m
+UE1 [0, -80, 1.5] is inside the scene box.
+  From Legitimate [0, 0, 40]: direct path 88.782 m. Wall bounces: 90.124 m. Corner bend: 88.796 m, 90.125 m, 98.221 m, 98.641 m, 99.436 m, 99.533 m, 99.850 m, 100.249 m, 100.249 m, 100.449 m, 100.989 m, 100.989 m, 101.439 m, 101.439 m, 101.637 m, 102.170 m, 102.563 m, 103.714 m, 104.344 m, 104.865 m, 105.488 m, 107.100 m, 107.693 m, 108.644 m, 109.223 m, 121.158 m, 121.158 m, 122.144 m, 122.144 m, 122.292 m, 123.269 m, 123.269 m, 134.781 m, 135.669 m, 137.178 m, 137.881 m, 138.050 m, 138.348 m, 138.393 m, 140.779 m, 172.997 m, 183.251 m, 183.736 m, 183.905 m, 231.459 m, 232.760 m, 243.063 m, 245.733 m, 246.799 m, 286.788 m, 352.165 m, 352.311 m, 352.506 m, 396.013 m, 567.730 m. Refraction: 96.261 m, 97.944 m, 97.947 m, 99.051 m, 106.154 m, 107.279 m, 109.549 m, 110.639 m, 111.607 m, 111.732 m, 116.344 m, 119.714 m, 119.720 m, 120.713 m, 121.336 m, 121.596 m, 128.885 m, 129.813 m, 141.446 m, 142.292 m, 142.850 m, 178.324 m, 191.399 m, 200.711 m, 222.656 m, 223.201 m, 223.790 m, 225.331 m, 228.020 m, 228.773 m, 230.070 m, 233.451 m, 233.533 m, 235.118 m, 236.129 m, 238.047 m, 238.647 m, 255.766 m, 327.697 m, 328.240 m, 329.187 m, 336.869 m, 368.100 m, 381.128 m, 435.138 m.
+UE1 [0, -80, 1.5] is inside the scene box.
+  From Rogue off the line [350, 200, 20]: direct path none. Wall bounces: none. Corner bend: none. Refraction: 575.483 m.
+  Both transmitters UE1: Autoencoder 0.118, tower chance 1, geometric, Accepted
+UE2 [700, 220, 1.5] is outside the scene box x [-478.7, 521.3], y [-550, 550], z [0, 114.5] m.
+  From Legitimate [0, 0, 40]: direct path 734.767 m. Wall bounces: 742.863 m. Corner bend: 734.805 m, 743.033 m, 743.081 m, 1094.152 m, 1095.254 m, 1098.037 m. Refraction: 735.225 m, 743.600 m, 743.600 m, 747.378 m, 749.253 m, 749.555 m, 751.690 m.
+UE2 [700, 220, 1.5] is outside the scene box x [-478.7, 521.3], y [-550, 550], z [0, 114.5] m.
+  From Rogue off the line [350, 200, 20]: direct path 351.059 m. Wall bounces: 365.652 m, 419.708 m. Corner bend: 351.739 m, 365.653 m, 365.744 m, 365.940 m, 366.260 m, 367.858 m, 369.294 m, 377.165 m, 378.420 m, 380.217 m, 381.034 m, 415.626 m, 419.465 m, 419.713 m, 419.724 m, 420.153 m, 423.926 m, 425.892 m, 427.035 m, 427.756 m, 427.954 m, 438.596 m, 446.796 m, 446.862 m, 447.989 m, 448.337 m, 451.594 m, 454.083 m, 464.916 m, 470.124 m, 538.280 m, 545.263 m, 584.528 m, 600.039 m, 613.053 m, 627.576 m, 1378.901 m. Refraction: 411.729 m, 413.616 m, 414.356 m, 415.544 m, 443.572 m, 445.382 m, 446.943 m, 450.742 m, 464.492 m, 464.497 m, 466.731 m, 469.805 m, 471.770 m, 478.497 m, 481.483 m, 482.180 m, 494.605 m, 496.578 m, 564.007 m, 571.265 m, 585.969 m, 595.517 m, 598.401 m, 942.820 m, 1396.974 m, 1411.456 m.
+  Both transmitters UE2: Autoencoder 1.19, tower chance 1.45e-07, geometric, Early arrival, autoencoder, and path failed
+Accepted on 1 of 2 rows.
+             Case              Autoencoder       Path                           Check                    
+    _______________________    ___________    __________    _____________________________________________
+
+    "Both transmitters UE1"      0.1177          0.99995    "Accepted"                                   
+    "Both transmitters UE2"      1.1938       1.4538e-07    "Early arrival, autoencoder, and path failed"
+
+
+==== florence Trial 4b ====
+Signal: 3.500 GHz, cell 42, offset 150 Hz, 10 MHz at 30 kHz, Case C, period 20 ms.
+Using enrolled_sionna_florence.mat. Trained on Sionna scene florence. Pass line 0.14.
+Using the tower network in geom_network_florence.mat.
+Geometric tower network trained on Sionna scene florence, tower [0, 0], height 40 m. The path column is the chance the signal came from the expected tower, and it passes at or above one half.
+
+Adversary turned down
+Data: enrolled carrier.
+Channel: Sionna. The recording adds the direct path, wall bounces, and the bend around a corner.
+A link with no arrival is recorded, and the trial continues.
+Scene: Florence  x [-478.7, 521.3], y [-550, 550], z [0, 114.5] m.
+Sionna paths: direct on, specular on, diffuse on, refraction on, diffraction on, edge diffraction on, max depth 5.
+Legitimate site [0,0], height 40 m.
+Rogue [350,200], height 20 m.
+Rogue stays at [350,200].
+  Loc1 (Original) [0,-80], height 1.5 m
+  Loc2 [160,388.222], height 1.5 m
+  Loc3 [0,-400], height 1.5 m
+  Loc4 [250,-350], height 1.5 m
+  Loc5 [-100,-225], height 1.5 m
+Loc1 (Original) [0, -80, 1.5] is inside the scene box.
+  From Legitimate [0, 0, 40]: direct path 88.782 m. Wall bounces: 90.124 m. Corner bend: 88.796 m, 90.125 m, 98.221 m, 98.641 m, 99.436 m, 99.533 m, 99.850 m, 100.249 m, 100.249 m, 100.449 m, 100.989 m, 100.989 m, 101.439 m, 101.439 m, 101.637 m, 102.170 m, 102.563 m, 103.714 m, 104.344 m, 104.865 m, 105.488 m, 107.100 m, 107.693 m, 108.644 m, 109.223 m, 121.158 m, 121.158 m, 122.144 m, 122.144 m, 122.292 m, 123.269 m, 123.269 m, 134.781 m, 135.669 m, 137.178 m, 137.881 m, 138.050 m, 138.348 m, 138.393 m, 140.779 m, 172.997 m, 183.251 m, 183.736 m, 183.905 m, 231.459 m, 232.760 m, 243.063 m, 245.733 m, 246.799 m, 286.788 m, 352.165 m, 352.311 m, 352.506 m, 396.013 m, 567.730 m. Refraction: 96.261 m, 97.944 m, 97.947 m, 99.051 m, 106.154 m, 107.279 m, 109.549 m, 110.639 m, 111.607 m, 111.732 m, 116.344 m, 119.714 m, 119.720 m, 120.713 m, 121.336 m, 121.596 m, 128.885 m, 129.813 m, 141.446 m, 142.292 m, 142.850 m, 178.324 m, 191.399 m, 200.711 m, 222.656 m, 223.201 m, 223.790 m, 225.331 m, 228.020 m, 228.773 m, 230.070 m, 233.451 m, 233.533 m, 235.118 m, 236.129 m, 238.047 m, 238.647 m, 255.766 m, 327.697 m, 328.240 m, 329.187 m, 336.869 m, 368.100 m, 381.128 m, 435.138 m.
+Loc1 (Original) [0, -80, 1.5] is inside the scene box.
+  From Rogue off the line [350, 200, 20]: direct path none. Wall bounces: none. Corner bend: none. Refraction: 575.483 m.
+  Adversary turned down Loc1 (Original), scale 1.00: Autoencoder 0.118, tower chance 1, geometric, Accepted
+  Adversary turned down Loc1 (Original), scale 0.70: Autoencoder 0.12, tower chance 1, geometric, Accepted
+  Adversary turned down Loc1 (Original), scale 0.50: Autoencoder 0.111, tower chance 1, geometric, Accepted
+  Adversary turned down Loc1 (Original), scale 0.30: Autoencoder 0.124, tower chance 1, geometric, Accepted
+  Adversary turned down Loc1 (Original), scale 0.20: Autoencoder 0.118, tower chance 1, geometric, Accepted
+  Adversary turned down Loc1 (Original), scale 0.10: Autoencoder 0.116, tower chance 1, geometric, Accepted
+  Adversary turned down Loc1 (Original), scale 0.05: Autoencoder 0.108, tower chance 1, geometric, Accepted
+  Adversary turned down Loc1 (Original), scale 0.03: Autoencoder 0.113, tower chance 1, geometric, Accepted
+Loc2 [160, 388.2, 1.5] is inside the scene box.
+  From Legitimate [0, 0, 40]: direct path none. Wall bounces: none. Corner bend: 422.611 m, 422.611 m, 422.786 m, 422.786 m, 423.043 m, 423.224 m, 423.504 m, 423.888 m, 425.180 m, 428.076 m, 428.201 m, 429.265 m, 429.380 m, 430.112 m, 501.042 m. Refraction: 425.426 m.
+Loc2 [160, 388.2, 1.5] is inside the scene box.
+  From Rogue off the line [350, 200, 20]: no arrival. Sionna returned no path for scene florence. Missing: the direct path, the wall bounces, the refracted rays, the corner bend.
+  Adversary turned down Loc2, scale 1.00: Not scored. Rogue: Sionna returned no path for scene florence. Missing: the direct path, the wall bounces, the refracted rays, the corner bend.
+  Adversary turned down Loc2, scale 0.70: Not scored. Rogue: Sionna returned no path for scene florence. Missing: the direct path, the wall bounces, the refracted rays, the corner bend.
+  Adversary turned down Loc2, scale 0.50: Not scored. Rogue: Sionna returned no path for scene florence. Missing: the direct path, the wall bounces, the refracted rays, the corner bend.
+  Adversary turned down Loc2, scale 0.30: Not scored. Rogue: Sionna returned no path for scene florence. Missing: the direct path, the wall bounces, the refracted rays, the corner bend.
+  Adversary turned down Loc2, scale 0.20: Not scored. Rogue: Sionna returned no path for scene florence. Missing: the direct path, the wall bounces, the refracted rays, the corner bend.
+  Adversary turned down Loc2, scale 0.10: Not scored. Rogue: Sionna returned no path for scene florence. Missing: the direct path, the wall bounces, the refracted rays, the corner bend.
+  Adversary turned down Loc2, scale 0.05: Not scored. Rogue: Sionna returned no path for scene florence. Missing: the direct path, the wall bounces, the refracted rays, the corner bend.
+  Adversary turned down Loc2, scale 0.03: Not scored. Rogue: Sionna returned no path for scene florence. Missing: the direct path, the wall bounces, the refracted rays, the corner bend.
+Loc3 [0, -400, 1.5] is inside the scene box.
+  From Legitimate [0, 0, 40]: direct path none. Wall bounces: none. Corner bend: none. Refraction: 401.849 m.
+Loc3 [0, -400, 1.5] is inside the scene box.
+  From Rogue off the line [350, 200, 20]: direct path none. Wall bounces: none. Corner bend: none. Refraction: 710.347 m, 711.655 m.
+  Adversary turned down Loc3, scale 1.00: Autoencoder 0.229, tower chance 1, geometric, Autoencoder failed
+  Adversary turned down Loc3, scale 0.70: Autoencoder 0.135, tower chance 1, geometric, Accepted
+  Adversary turned down Loc3, scale 0.50: Autoencoder 0.118, tower chance 1, geometric, Accepted
+  Adversary turned down Loc3, scale 0.30: Autoencoder 0.0958, tower chance 1, geometric, Accepted
+  Adversary turned down Loc3, scale 0.20: Autoencoder 0.0883, tower chance 1, geometric, Accepted
+  Adversary turned down Loc3, scale 0.10: Autoencoder 0.0888, tower chance 1, geometric, Accepted
+  Adversary turned down Loc3, scale 0.05: Autoencoder 0.0733, tower chance 2.81e-06, geometric, Path failed
+  Adversary turned down Loc3, scale 0.03: Autoencoder 0.0823, tower chance 1, geometric, Accepted
+Loc4 [250, -350, 1.5] is inside the scene box.
+  From Legitimate [0, 0, 40]: direct path none. Wall bounces: none. Corner bend: none. Refraction: 461.453 m.
+Loc4 [250, -350, 1.5] is inside the scene box.
+  From Rogue off the line [350, 200, 20]: no arrival. Sionna returned no path for scene florence. Missing: the direct path, the wall bounces, the refracted rays, the corner bend.
+  Adversary turned down Loc4, scale 1.00: Not scored. Rogue: Sionna returned no path for scene florence. Missing: the direct path, the wall bounces, the refracted rays, the corner bend.
+  Adversary turned down Loc4, scale 0.70: Not scored. Rogue: Sionna returned no path for scene florence. Missing: the direct path, the wall bounces, the refracted rays, the corner bend.
+  Adversary turned down Loc4, scale 0.50: Not scored. Rogue: Sionna returned no path for scene florence. Missing: the direct path, the wall bounces, the refracted rays, the corner bend.
+  Adversary turned down Loc4, scale 0.30: Not scored. Rogue: Sionna returned no path for scene florence. Missing: the direct path, the wall bounces, the refracted rays, the corner bend.
+  Adversary turned down Loc4, scale 0.20: Not scored. Rogue: Sionna returned no path for scene florence. Missing: the direct path, the wall bounces, the refracted rays, the corner bend.
+  Adversary turned down Loc4, scale 0.10: Not scored. Rogue: Sionna returned no path for scene florence. Missing: the direct path, the wall bounces, the refracted rays, the corner bend.
+  Adversary turned down Loc4, scale 0.05: Not scored. Rogue: Sionna returned no path for scene florence. Missing: the direct path, the wall bounces, the refracted rays, the corner bend.
+  Adversary turned down Loc4, scale 0.03: Not scored. Rogue: Sionna returned no path for scene florence. Missing: the direct path, the wall bounces, the refracted rays, the corner bend.
+Loc5 [-100, -225, 1.5] is inside the scene box.
+  From Legitimate [0, 0, 40]: direct path none. Wall bounces: 258.998 m, 259.461 m. Corner bend: 249.220 m, 249.757 m, 250.011 m, 259.018 m, 259.162 m, 259.550 m, 259.625 m, 259.830 m, 260.925 m, 272.921 m, 295.540 m, 299.010 m, 300.782 m, 310.797 m, 313.220 m, 316.235 m, 316.432 m, 316.459 m, 327.755 m, 332.463 m, 341.452 m, 380.602 m, 380.917 m, 422.953 m. Refraction: 249.238 m, 249.694 m, 250.656 m, 253.200 m, 253.674 m, 272.058 m, 280.765 m, 294.304 m, 297.594 m, 297.997 m, 298.552 m, 298.552 m, 298.953 m, 298.953 m, 299.230 m, 301.377 m, 320.515 m, 320.889 m, 327.771 m, 330.536 m, 349.036 m, 357.231 m, 358.301 m, 364.154 m, 366.241 m, 366.568 m, 480.068 m.
+Loc5 [-100, -225, 1.5] is inside the scene box.
+  From Rogue off the line [350, 200, 20]: no arrival. Sionna returned no path for scene florence. Missing: the direct path, the wall bounces, the refracted rays, the corner bend.
+  Adversary turned down Loc5, scale 1.00: Not scored. Rogue: Sionna returned no path for scene florence. Missing: the direct path, the wall bounces, the refracted rays, the corner bend.
+  Adversary turned down Loc5, scale 0.70: Not scored. Rogue: Sionna returned no path for scene florence. Missing: the direct path, the wall bounces, the refracted rays, the corner bend.
+  Adversary turned down Loc5, scale 0.50: Not scored. Rogue: Sionna returned no path for scene florence. Missing: the direct path, the wall bounces, the refracted rays, the corner bend.
+  Adversary turned down Loc5, scale 0.30: Not scored. Rogue: Sionna returned no path for scene florence. Missing: the direct path, the wall bounces, the refracted rays, the corner bend.
+  Adversary turned down Loc5, scale 0.20: Not scored. Rogue: Sionna returned no path for scene florence. Missing: the direct path, the wall bounces, the refracted rays, the corner bend.
+  Adversary turned down Loc5, scale 0.10: Not scored. Rogue: Sionna returned no path for scene florence. Missing: the direct path, the wall bounces, the refracted rays, the corner bend.
+  Adversary turned down Loc5, scale 0.05: Not scored. Rogue: Sionna returned no path for scene florence. Missing: the direct path, the wall bounces, the refracted rays, the corner bend.
+  Adversary turned down Loc5, scale 0.03: Not scored. Rogue: Sionna returned no path for scene florence. Missing: the direct path, the wall bounces, the refracted rays, the corner bend.
+Accepted on 14 of 40 rows.
+24 rows were not scored because that link had no arrival.
+                           Case                            Autoencoder       Path              Check        
+    ___________________________________________________    ___________    __________    ____________________
+
+    "Adversary turned down Loc1 (Original), scale 1.00"       0.1177         0.99995    "Accepted"          
+    "Adversary turned down Loc1 (Original), scale 0.70"       0.1201         0.99995    "Accepted"          
+    "Adversary turned down Loc1 (Original), scale 0.50"      0.11103         0.99995    "Accepted"          
+    "Adversary turned down Loc1 (Original), scale 0.30"      0.12381         0.99995    "Accepted"          
+    "Adversary turned down Loc1 (Original), scale 0.20"      0.11847         0.99995    "Accepted"          
+    "Adversary turned down Loc1 (Original), scale 0.10"       0.1159         0.99995    "Accepted"          
+    "Adversary turned down Loc1 (Original), scale 0.05"      0.10756         0.99995    "Accepted"          
+    "Adversary turned down Loc1 (Original), scale 0.03"      0.11322         0.99995    "Accepted"          
+    "Adversary turned down Loc2, scale 1.00"                     NaN             NaN    "Not scored"        
+    "Adversary turned down Loc2, scale 0.70"                     NaN             NaN    "Not scored"        
+    "Adversary turned down Loc2, scale 0.50"                     NaN             NaN    "Not scored"        
+    "Adversary turned down Loc2, scale 0.30"                     NaN             NaN    "Not scored"        
+    "Adversary turned down Loc2, scale 0.20"                     NaN             NaN    "Not scored"        
+    "Adversary turned down Loc2, scale 0.10"                     NaN             NaN    "Not scored"        
+    "Adversary turned down Loc2, scale 0.05"                     NaN             NaN    "Not scored"        
+    "Adversary turned down Loc2, scale 0.03"                     NaN             NaN    "Not scored"        
+    "Adversary turned down Loc3, scale 1.00"                 0.22909         0.99993    "Autoencoder failed"
+    "Adversary turned down Loc3, scale 0.70"                 0.13532         0.99996    "Accepted"          
+    "Adversary turned down Loc3, scale 0.50"                 0.11813         0.99996    "Accepted"          
+    "Adversary turned down Loc3, scale 0.30"                0.095784         0.99996    "Accepted"          
+    "Adversary turned down Loc3, scale 0.20"                0.088288         0.99996    "Accepted"          
+    "Adversary turned down Loc3, scale 0.10"                0.088846         0.99996    "Accepted"          
+    "Adversary turned down Loc3, scale 0.05"                0.073309      2.8145e-06    "Path failed"       
+    "Adversary turned down Loc3, scale 0.03"                0.082291         0.99996    "Accepted"          
+    "Adversary turned down Loc4, scale 1.00"                     NaN             NaN    "Not scored"        
+    "Adversary turned down Loc4, scale 0.70"                     NaN             NaN    "Not scored"        
+    "Adversary turned down Loc4, scale 0.50"                     NaN             NaN    "Not scored"        
+    "Adversary turned down Loc4, scale 0.30"                     NaN             NaN    "Not scored"        
+    "Adversary turned down Loc4, scale 0.20"                     NaN             NaN    "Not scored"        
+    "Adversary turned down Loc4, scale 0.10"                     NaN             NaN    "Not scored"        
+    "Adversary turned down Loc4, scale 0.05"                     NaN             NaN    "Not scored"        
+    "Adversary turned down Loc4, scale 0.03"                     NaN             NaN    "Not scored"        
+    "Adversary turned down Loc5, scale 1.00"                     NaN             NaN    "Not scored"        
+    "Adversary turned down Loc5, scale 0.70"                     NaN             NaN    "Not scored"        
+    "Adversary turned down Loc5, scale 0.50"                     NaN             NaN    "Not scored"        
+    "Adversary turned down Loc5, scale 0.30"                     NaN             NaN    "Not scored"        
+    "Adversary turned down Loc5, scale 0.20"                     NaN             NaN    "Not scored"        
+    "Adversary turned down Loc5, scale 0.10"                     NaN             NaN    "Not scored"        
+    "Adversary turned down Loc5, scale 0.05"                     NaN             NaN    "Not scored"        
+    "Adversary turned down Loc5, scale 0.03"                     NaN             NaN    "Not scored"        
+
+
+==== florence Trial 5 ====
+Signal: 3.500 GHz, cell 42, offset 150 Hz, 10 MHz at 30 kHz, Case C, period 20 ms.
+Using enrolled_sionna_florence.mat. Trained on Sionna scene florence. Pass line 0.14.
+Using the tower network in geom_network_florence.mat.
+Geometric tower network trained on Sionna scene florence, tower [0, 0], height 40 m. The path column is the chance the signal came from the expected tower, and it passes at or above one half.
+
+Other radio at the legitimate site (current)
+Data: enrolled carrier.
+Channel: Sionna. The recording adds the direct path, wall bounces, and the bend around a corner.
+A link with no arrival is recorded, and the trial continues.
+Scene: Florence  x [-478.7, 521.3], y [-550, 550], z [0, 114.5] m.
+Sionna paths: direct on, specular on, diffuse on, refraction on, diffraction on, edge diffraction on, max depth 5.
+Legitimate site [0,0], height 40 m.
+Other radio stays at [0,0].
+  UE1 [160,388.222], height 1.5 m
+  UE2 [0,-400], height 1.5 m
+  UE3 [250,-350], height 1.5 m
+  UE4 [-100,-225], height 1.5 m
+UE1 [160, 388.2, 1.5] is inside the scene box.
+  From Other radio [0, 0, 40]: direct path none. Wall bounces: none. Corner bend: 422.611 m, 422.611 m, 422.786 m, 422.786 m, 423.043 m, 423.224 m, 423.504 m, 423.888 m, 425.180 m, 428.076 m, 428.201 m, 429.265 m, 429.380 m, 430.112 m, 501.042 m. Refraction: 425.426 m.
+  Other radio UE1 rep 1: Autoencoder 0.554, tower chance 0.216, geometric, Autoencoder and path failed
+  Other radio UE1 rep 2: Autoencoder 0.548, tower chance 0.208, geometric, Autoencoder and path failed
+  Other radio UE1 rep 3: Autoencoder 0.535, tower chance 0.209, geometric, Autoencoder and path failed
+UE2 [0, -400, 1.5] is inside the scene box.
+  From Other radio [0, 0, 40]: direct path none. Wall bounces: none. Corner bend: none. Refraction: 401.849 m.
+  Other radio UE2 rep 1: Autoencoder 0.374, tower chance 1, geometric, Autoencoder failed
+  Other radio UE2 rep 2: Autoencoder 0.411, tower chance 1, geometric, Autoencoder failed
+  Other radio UE2 rep 3: Autoencoder 0.354, tower chance 1, geometric, Autoencoder failed
+UE3 [250, -350, 1.5] is inside the scene box.
+  From Other radio [0, 0, 40]: direct path none. Wall bounces: none. Corner bend: none. Refraction: 461.453 m.
+  Other radio UE3 rep 1: Autoencoder 0.358, tower chance 0.997, geometric, Autoencoder failed
+  Other radio UE3 rep 2: Autoencoder 0.378, tower chance 0.997, geometric, Autoencoder failed
+  Other radio UE3 rep 3: Autoencoder 0.381, tower chance 0.997, geometric, Autoencoder failed
+UE4 [-100, -225, 1.5] is inside the scene box.
+  From Other radio [0, 0, 40]: direct path none. Wall bounces: 258.998 m, 259.461 m. Corner bend: 249.220 m, 249.757 m, 250.011 m, 259.018 m, 259.162 m, 259.550 m, 259.625 m, 259.830 m, 260.925 m, 272.921 m, 295.540 m, 299.010 m, 300.782 m, 310.797 m, 313.220 m, 316.235 m, 316.432 m, 316.459 m, 327.755 m, 332.463 m, 341.452 m, 380.602 m, 380.917 m, 422.953 m. Refraction: 249.238 m, 249.694 m, 250.656 m, 253.200 m, 253.674 m, 272.058 m, 280.765 m, 294.304 m, 297.594 m, 297.997 m, 298.552 m, 298.552 m, 298.953 m, 298.953 m, 299.230 m, 301.377 m, 320.515 m, 320.889 m, 327.771 m, 330.536 m, 349.036 m, 357.231 m, 358.301 m, 364.154 m, 366.241 m, 366.568 m, 480.068 m.
+  Other radio UE4 rep 1: Autoencoder 0.442, tower chance 1, geometric, Autoencoder failed
+  Other radio UE4 rep 2: Autoencoder 0.441, tower chance 1, geometric, Autoencoder failed
+  Other radio UE4 rep 3: Autoencoder 0.404, tower chance 1, geometric, Autoencoder failed
+Accepted on 0 of 12 rows.
+             Case              Autoencoder     Path                  Check            
+    _______________________    ___________    _______    _____________________________
+
+    "Other radio UE1 rep 1"      0.55369      0.21553    "Autoencoder and path failed"
+    "Other radio UE1 rep 2"       0.5478      0.20773    "Autoencoder and path failed"
+    "Other radio UE1 rep 3"      0.53478      0.20891    "Autoencoder and path failed"
+    "Other radio UE2 rep 1"      0.37352      0.99996    "Autoencoder failed"         
+    "Other radio UE2 rep 2"      0.41096      0.99995    "Autoencoder failed"         
+    "Other radio UE2 rep 3"      0.35393      0.99995    "Autoencoder failed"         
+    "Other radio UE3 rep 1"      0.35786      0.99695    "Autoencoder failed"         
+    "Other radio UE3 rep 2"       0.3777      0.99697    "Autoencoder failed"         
+    "Other radio UE3 rep 3"      0.38127      0.99703    "Autoencoder failed"         
+    "Other radio UE4 rep 1"      0.44216      0.99988    "Autoencoder failed"         
+    "Other radio UE4 rep 2"      0.44059      0.99988    "Autoencoder failed"         
+    "Other radio UE4 rep 3"      0.40395      0.99988    "Autoencoder failed"         
+
+
+==== florence 1000 UE seed 1701 ====
+Open-air phones 1000 in florence, 1.5 m above the street. Tried 2000, dropped 851 on a roof, 0 with no street, 0 overhead, 88 boxed in by walls.
+1000 UE test. 1000 open-air phones in florence, seed 1701. Height is the ground plus 1.5 m.
+Legitimate tower [0, 0], height 40 m.
+Rogue off the line [350, 200], height 20 m. Both scores use the legitimate tower.
+Signal: 3.500 GHz, cell 42, offset 150 Hz, 10 MHz at 30 kHz, Case C, period 20 ms.
+Using enrolled_sionna_florence.mat. Trained on Sionna scene florence. Pass line 0.14.
+Using the tower network in geom_network_florence.mat.
+Geometric tower network trained on Sionna scene florence, tower [0, 0], height 40 m. The path column is the chance the signal came from the expected tower, and it passes at or above one half.
+Data: enrolled carrier.
+Channel: Sionna. The recording adds the direct path, wall bounces, and the bend around a corner.
+A link with no arrival is recorded, and the trial continues.
+Scene: Florence  x [-478.7, 521.3], y [-550, 550], z [0, 114.5] m.
+Sionna paths: direct on, specular on, diffuse on, refraction on, diffraction on, edge diffraction on, max depth 5.
+Scoring 1000 phones from Legitimate [0, 0].
+Reached 717. Autoencoder 469. Bearing 485. Both 325.
+Scoring 1000 phones from Rogue [350, 200].
+Reached 358. Autoencoder 193. Bearing 18. Both 16.
+    Transmitter     Reached    Autoencoder    Bearing    Both
+    ____________    _______    ___________    _______    ____
+
+    "Legitimate"      717          469          485      325 
+    "Rogue"           358          193           18       16 
+
+Phone rows written to Matlab\Results_1000_UE\florence_seed1701.csv
+Maps written to Matlab\Results_1000_UE\maps\florence_seed1701_legitimate.png and Matlab\Results_1000_UE\maps\florence_seed1701_rogue.png
+TRIALS DONE florence 06-Dec-2026 14:29:14
+
+######## munich ########
+
+==== munich geometric enrollment ====
+Tower network training on Sionna scene munich.
+Sionna paths: direct on, specular on, diffuse on, refraction on, diffraction on, edge diffraction on, max depth 5.
+Tower [-20, -60], height 80 m. UE count 300, phone 1.5 m above the street, phone seed 22.
+Rogue towers 16 on the street, plus one neighbor in the fit, plus one left out, rogue seed 97. Every rogue antenna is at the legitimate tower height.
+Street under the legitimate tower 60 m. Every rogue antenna is at 80 m. Tried 2000, dropped 625 on a roof.
+Same-height neighbor [-363.9, 39.35], antenna 80 m, 357.9 m from the tower. It stays in the fit.
+Rogue 1 [-518.6, -378], height 80 m.
+Rogue 2 [383.8, -498.5], height 80 m.
+Rogue 3 [-256.6, -564], height 80 m.
+Rogue 4 [436.8, -321.7], height 80 m.
+Rogue 5 [369.3, -552.6], height 80 m.
+Rogue 6 [17.58, 227.9], height 80 m.
+Rogue 7 [-744.2, -439.6], height 80 m.
+Rogue 8 [-262.4, 388.1], height 80 m.
+Rogue 9 [-701.1, -34.2], height 80 m.
+Rogue 10 [-159.5, -305.6], height 80 m.
+Rogue 11 [186.9, 222.9], height 80 m.
+Rogue 12 [-354.7, 465.3], height 80 m.
+Rogue 13 [-433.3, -76.49], height 80 m.
+Rogue 14 [467.5, -67.4], height 80 m.
+Rogue 15 [-709.2, 238.7], height 80 m.
+Rogue 16 [-644.3, 262.3], height 80 m.
+Rogue 17 [-363.9, 39.35], height 80 m.
+Left-out tower [-710.7, -124], height 80 m.
+Open-air phones 300 in munich, 1.5 m above the street. Tried 2000, dropped 608 on a roof, 0 with no street, 0 overhead, 48 boxed in by walls.
+Legitimate heard 290 of 300 phones.
+Rogue 1 heard 261 of 300 phones.
+Rogue 2 heard 251 of 300 phones.
+Rogue 3 heard 250 of 300 phones.
+Rogue 4 heard 260 of 300 phones.
+Rogue 5 heard 236 of 300 phones.
+Rogue 6 heard 287 of 300 phones.
+Rogue 7 heard 246 of 300 phones.
+Rogue 8 heard 261 of 300 phones.
+Rogue 9 heard 257 of 300 phones.
+Rogue 10 heard 272 of 300 phones.
+Rogue 11 heard 272 of 300 phones.
+Rogue 12 heard 243 of 300 phones.
+Rogue 13 heard 279 of 300 phones.
+Rogue 14 heard 270 of 300 phones.
+Rogue 15 heard 258 of 300 phones.
+Rogue 16 heard 263 of 300 phones.
+Rogue 17 heard 280 of 300 phones.
+Left-out heard 263 of 300 phones.
+Training rows 8668. Yes 4334. No 4334. Phones 290. Rogue towers 17.
+    Iteration    Epoch    TimeElapsed    LearnRate    TrainingLoss
+    _________    _____    ___________    _________    ____________
+            1        1       00:00:00        0.001         0.77882
+          200        3       00:00:01        0.001         0.12234
+          400        6       00:00:03        0.001        0.069814
+          600        9       00:00:04        0.001        0.083785
+          800       12       00:00:06        0.001        0.063362
+         1000       15       00:00:07        0.001        0.017665
+         1200       18       00:00:09        0.001        0.025173
+         1400       21       00:00:11        0.001        0.015471
+         1600       24       00:00:12        0.001        0.029222
+         1800       27       00:00:13        0.001        0.003725
+         2000       30       00:00:15        0.001       0.0041621
+         2200       33       00:00:16        0.001       0.0027898
+         2400       36       00:00:18        0.001        0.033876
+         2600       39       00:00:19        0.001       0.0092356
+         2800       42       00:00:20        0.001       0.0040535
+         3000       45       00:00:22        0.001       0.0079812
+         3200       48       00:00:23        0.001       0.0029512
+         3400       51       00:00:25        0.001       0.0045315
+         3600       54       00:00:26        0.001        0.013354
+         3800       57       00:00:28        0.001       0.0026027
+         4000       60       00:00:29        0.001       0.0020778
+         4200       63       00:00:30        0.001        0.030975
+         4400       66       00:00:32        0.001      0.00096946
+         4600       69       00:00:33        0.001       0.0068033
+         4800       72       00:00:35        0.001       0.0015052
+         5000       75       00:00:36        0.001        0.001822
+         5200       78       00:00:37        0.001        0.004437
+         5400       81       00:00:39        0.001       0.0023177
+         5600       84       00:00:40        0.001        0.002349
+         5800       87       00:00:42        0.001      0.00057717
+         6000       90       00:00:43        0.001       0.0040048
+         6200       93       00:00:45        0.001       0.0028095
+         6400       96       00:00:46        0.001      0.00087173
+         6600       99       00:00:47        0.001      0.00080065
+         6700      100       00:00:48        0.001        0.013226
+Training stopped: Max epochs completed
+Training legitimate rows: 4334 of 4334 at or above one half, median 1.000.
+Training rogue rows: 31 of 4334 at or above one half, median 0.000.
+Left-out check, legitimate phones 290, 290 at or above one half, median 1.000.
+Left-out tower reached 263 phones, 1 at or above one half, median 0.000.
+Saved the geometric tower network in Matlab\Geometric_bearing_data\geom_network_munich.mat.
+The enrollment file was not written. The autoencoder was left in place.
+Geometric tower network trained on Sionna scene munich, tower [-20, -60], height 80 m. The path column is the chance the signal came from the expected tower, and it passes at or above one half.
+GEOM DONE munich 06-Dec-2026 14:45:48
+
+==== munich Trial 2 ====
+Signal: 3.500 GHz, cell 42, offset 150 Hz, 10 MHz at 30 kHz, Case C, period 20 ms.
+Using enrolled_sionna_munich.mat. Trained on Sionna scene munich. Pass line 0.847.
+Using the tower network in geom_network_munich.mat.
+Geometric tower network trained on Sionna scene munich, tower [-20, -60], height 80 m. The path column is the chance the signal came from the expected tower, and it passes at or above one half.
+
+Legitimate tower, phone moves (current)
+Data: enrolled carrier.
+Channel: Sionna. The recording adds the direct path, wall bounces, and the bend around a corner.
+A link with no arrival is recorded, and the trial continues.
+Scene: Munich  x [-805.6, 669.9], y [-688.6, 517], z [0, 98.57] m.
+Sionna paths: direct on, specular on, diffuse on, refraction on, diffraction on, edge diffraction on, max depth 5.
+Legitimate site [-20,-60], height 80 m.
+  UE1 [200,400], height 1.5 m
+  UE2 [15,-393.416], height 1.5 m
+  UE3 [128,-245], height 1.5 m
+  UE4 [-225,-500], height 1.5 m
+UE1 [200, 400, 1.5] is inside the scene box.
+  From Legitimate [-20, -60, 80]: direct path none. Wall bounces: none. Corner bend: 575.716 m. Refraction: 573.845 m, 608.686 m, 733.375 m.
+  Legitimate tower UE1 rep 1: Autoencoder 18.1, tower chance 0.326, geometric, Autoencoder and path failed
+  Legitimate tower UE1 rep 2: Autoencoder 18.8, tower chance 0.279, geometric, Autoencoder and path failed
+  Legitimate tower UE1 rep 3: Autoencoder 17.7, tower chance 0.345, geometric, Autoencoder and path failed
+UE2 [15, -393.4, 1.5] is inside the scene box.
+  From Legitimate [-20, -60, 80]: direct path none. Wall bounces: none. Corner bend: 363.613 m, 363.613 m, 384.095 m, 384.719 m, 389.397 m, 390.008 m, 400.417 m, 401.016 m, 405.776 m, 408.724 m, 408.724 m, 409.311 m, 414.108 m, 414.682 m, 435.326 m, 435.326 m, 435.877 m, 435.877 m, 448.185 m, 462.532 m, 463.051 m. Refraction: 344.316 m, 345.012 m, 348.307 m, 408.397 m, 738.535 m.
+  Legitimate tower UE2 rep 1: Autoencoder 0.816, tower chance 1, geometric, Accepted
+  Legitimate tower UE2 rep 2: Autoencoder 0.817, tower chance 1, geometric, Accepted
+  Legitimate tower UE2 rep 3: Autoencoder 0.912, tower chance 1, geometric, Autoencoder failed
+UE3 [128, -245, 1.5] is inside the scene box.
+  From Legitimate [-20, -60, 80]: direct path 249.582 m. Wall bounces: 255.416 m. Corner bend: 254.810 m, 254.917 m, 254.955 m, 255.250 m, 255.326 m, 255.426 m, 255.426 m, 255.747 m, 255.842 m, 256.336 m, 256.364 m, 256.369 m, 256.398 m, 263.482 m, 265.546 m, 286.754 m, 295.673 m, 342.453 m. Refraction: 252.342 m, 255.471 m, 269.034 m, 269.924 m, 276.264 m, 322.469 m, 334.788 m.
+  Legitimate tower UE3 rep 1: Autoencoder 1.79, tower chance 0.974, geometric, Autoencoder failed
+  Legitimate tower UE3 rep 2: Autoencoder 1.59, tower chance 0.973, geometric, Autoencoder failed
+  Legitimate tower UE3 rep 3: Autoencoder 1.54, tower chance 0.972, geometric, Autoencoder failed
+UE4 [-225, -500, 1.5] is inside the scene box.
+  From Legitimate [-20, -60, 80]: direct path none. Wall bounces: none. Corner bend: 571.646 m, 572.687 m. Refraction: 491.719 m, 570.471 m, 847.446 m, 877.307 m.
+  Legitimate tower UE4 rep 1: Autoencoder 1.03, tower chance 0.999, geometric, Autoencoder failed
+  Legitimate tower UE4 rep 2: Autoencoder 0.664, tower chance 0.999, geometric, Accepted
+  Legitimate tower UE4 rep 3: Autoencoder 0.789, tower chance 0.999, geometric, Accepted
+Accepted on 4 of 12 rows.
+                Case                Autoencoder     Path                  Check            
+    ____________________________    ___________    _______    _____________________________
+
+    "Legitimate tower UE1 rep 1"        18.11      0.32554    "Autoencoder and path failed"
+    "Legitimate tower UE1 rep 2"       18.768      0.27922    "Autoencoder and path failed"
+    "Legitimate tower UE1 rep 3"       17.715      0.34515    "Autoencoder and path failed"
+    "Legitimate tower UE2 rep 1"      0.81619      0.99983    "Accepted"                   
+    "Legitimate tower UE2 rep 2"      0.81722      0.99983    "Accepted"                   
+    "Legitimate tower UE2 rep 3"      0.91151      0.99983    "Autoencoder failed"         
+    "Legitimate tower UE3 rep 1"       1.7898       0.9743    "Autoencoder failed"         
+    "Legitimate tower UE3 rep 2"       1.5906      0.97346    "Autoencoder failed"         
+    "Legitimate tower UE3 rep 3"        1.541       0.9725    "Autoencoder failed"         
+    "Legitimate tower UE4 rep 1"       1.0275      0.99911    "Autoencoder failed"         
+    "Legitimate tower UE4 rep 2"      0.66404      0.99914    "Accepted"                   
+    "Legitimate tower UE4 rep 3"       0.7892      0.99914    "Accepted"                   
+
+
+==== munich Trial 3 ====
+Signal: 3.500 GHz, cell 42, offset 150 Hz, 10 MHz at 30 kHz, Case C, period 20 ms.
+Using enrolled_sionna_munich.mat. Trained on Sionna scene munich. Pass line 0.847.
+Using the tower network in geom_network_munich.mat.
+Geometric tower network trained on Sionna scene munich, tower [-20, -60], height 80 m. The path column is the chance the signal came from the expected tower, and it passes at or above one half.
+
+Copied waveform at another site
+Data: enrolled carrier.
+Channel: Sionna. The recording adds the direct path, wall bounces, and the bend around a corner.
+A link with no arrival is recorded, and the trial continues.
+Scene: Munich  x [-805.6, 669.9], y [-688.6, 517], z [0, 98.57] m.
+Sionna paths: direct on, specular on, diffuse on, refraction on, diffraction on, edge diffraction on, max depth 5.
+Legitimate site [-20,-60], height 80 m.
+Off-line rogue [580,243.027], height 45 m.
+On-line rogue [0,500], height 20 m.
+Off-line rogue stays at [580,243.027].
+  Loc1 (Original) [-200,-400], height 1.5 m
+  Loc2 [200,400], height 1.5 m
+  Loc3 [15,-393.416], height 1.5 m
+  Loc4 [128,-245], height 1.5 m
+  Loc5 [-225,-500], height 1.5 m
+On-line rogue stays at [0,500].
+  Loc1 (Original) [15,-393.416], height 1.5 m
+  Loc2 [200,400], height 1.5 m
+  Loc3 [128,-245], height 1.5 m
+  Loc4 [-225,-500], height 1.5 m
+Loc1 (Original) [-200, -400, 1.5] is inside the scene box.
+  From Rogue off the line [580, 243.027, 45]: no arrival. Sionna returned no path for scene munich. Missing: the direct path, the wall bounces, the refracted rays, the corner bend.
+  Copied waveform off the line Loc1 (Original): Not scored. Sionna returned no path for scene munich. Missing: the direct path, the wall bounces, the refracted rays, the corner bend.
+Loc1 (Original) [15, -393.4, 1.5] is inside the scene box.
+  From Rogue on the line [0, 500, 20]: no arrival. Sionna returned no path for scene munich. Missing: the direct path, the wall bounces, the refracted rays, the corner bend.
+  Copied waveform on the line of sight Loc1 (Original): Not scored. Sionna returned no path for scene munich. Missing: the direct path, the wall bounces, the refracted rays, the corner bend.
+Loc2 [200, 400, 1.5] is inside the scene box.
+  From Rogue off the line [580, 243.027, 45]: direct path none. Wall bounces: none. Corner bend: 483.419 m. Refraction: 415.080 m, 416.261 m, 481.174 m, 486.737 m, 527.329 m.
+  Copied waveform off the line Loc2: Autoencoder 7.06, tower chance 0.00405, geometric, Autoencoder and path failed
+Loc3 [15, -393.4, 1.5] is inside the scene box.
+  From Rogue off the line [580, 243.027, 45]: direct path none. Wall bounces: none. Corner bend: 876.462 m.
+  Copied waveform off the line Loc3: Autoencoder 0.755, tower chance 1.23e-07, geometric, Path failed
+Loc4 [128, -245, 1.5] is inside the scene box.
+  From Rogue off the line [580, 243.027, 45]: no arrival. Sionna returned no path for scene munich. Missing: the direct path, the wall bounces, the refracted rays, the corner bend.
+  Copied waveform off the line Loc4: Not scored. Sionna returned no path for scene munich. Missing: the direct path, the wall bounces, the refracted rays, the corner bend.
+Loc5 [-225, -500, 1.5] is inside the scene box.
+  From Rogue off the line [580, 243.027, 45]: no arrival. Sionna returned no path for scene munich. Missing: the direct path, the wall bounces, the refracted rays, the corner bend.
+  Copied waveform off the line Loc5: Not scored. Sionna returned no path for scene munich. Missing: the direct path, the wall bounces, the refracted rays, the corner bend.
+Loc2 [200, 400, 1.5] is inside the scene box.
+  From Rogue on the line [0, 500, 20]: direct path none. Wall bounces: none. Corner bend: none. Refraction: 224.371 m, 224.638 m, 225.409 m, 226.200 m, 228.137 m, 229.184 m, 229.976 m, 230.300 m, 231.593 m, 231.916 m, 266.741 m, 266.966 m, 270.163 m, 270.385 m, 270.554 m, 271.178 m, 271.399 m, 271.471 m, 271.596 m, 271.692 m, 271.729 m, 272.062 m, 272.374 m, 273.255 m, 273.475 m, 274.398 m, 276.641 m, 293.448 m, 293.515 m, 293.642 m, 293.709 m, 293.720 m, 294.206 m, 294.466 m, 302.994 m, 309.999 m, 312.888 m, 328.026 m, 331.972 m, 332.347 m, 337.806 m, 341.505 m, 342.736 m, 345.614 m, 347.847 m, 350.828 m, 350.837 m, 350.999 m, 361.719 m, 383.929 m, 405.151 m, 411.193 m, 1814.175 m, 1859.299 m.
+  Copied waveform on the line of sight Loc2: Autoencoder 106, tower chance 1.95e-07, geometric, Early arrival, autoencoder, and path failed
+Loc3 [128, -245, 1.5] is inside the scene box.
+  From Rogue on the line [0, 500, 20]: no arrival. Sionna returned no path for scene munich. Missing: the direct path, the wall bounces, the refracted rays, the corner bend.
+  Copied waveform on the line of sight Loc3: Not scored. Sionna returned no path for scene munich. Missing: the direct path, the wall bounces, the refracted rays, the corner bend.
+Loc4 [-225, -500, 1.5] is inside the scene box.
+  From Rogue on the line [0, 500, 20]: no arrival. Sionna returned no path for scene munich. Missing: the direct path, the wall bounces, the refracted rays, the corner bend.
+  Copied waveform on the line of sight Loc4: Not scored. Sionna returned no path for scene munich. Missing: the direct path, the wall bounces, the refracted rays, the corner bend.
+Accepted on 0 of 9 rows.
+6 rows were not scored because that link had no arrival.
+                             Case                             Autoencoder       Path                           Check                    
+    ______________________________________________________    ___________    __________    _____________________________________________
+
+    "Copied waveform off the line Loc1 (Original)"                  NaN             NaN    "Not scored"                                 
+    "Copied waveform on the line of sight Loc1 (Original)"          NaN             NaN    "Not scored"                                 
+    "Copied waveform off the line Loc2"                          7.0636       0.0040452    "Autoencoder and path failed"                
+    "Copied waveform off the line Loc3"                         0.75477      1.2258e-07    "Path failed"                                
+    "Copied waveform off the line Loc4"                             NaN             NaN    "Not scored"                                 
+    "Copied waveform off the line Loc5"                             NaN             NaN    "Not scored"                                 
+    "Copied waveform on the line of sight Loc2"                  105.61      1.9485e-07    "Early arrival, autoencoder, and path failed"
+    "Copied waveform on the line of sight Loc3"                     NaN             NaN    "Not scored"                                 
+    "Copied waveform on the line of sight Loc4"                     NaN             NaN    "Not scored"                                 
+
+
+==== munich Trial 4 ====
+Signal: 3.500 GHz, cell 42, offset 150 Hz, 10 MHz at 30 kHz, Case C, period 20 ms.
+Using enrolled_sionna_munich.mat. Trained on Sionna scene munich. Pass line 0.847.
+Using the tower network in geom_network_munich.mat.
+Geometric tower network trained on Sionna scene munich, tower [-20, -60], height 80 m. The path column is the chance the signal came from the expected tower, and it passes at or above one half.
+
+Both transmitters
+Data: enrolled carrier.
+Channel: Sionna. The recording adds the direct path, wall bounces, and the bend around a corner.
+A link with no arrival is recorded, and the trial continues.
+Scene: Munich  x [-805.6, 669.9], y [-688.6, 517], z [0, 98.57] m.
+Sionna paths: direct on, specular on, diffuse on, refraction on, diffraction on, edge diffraction on, max depth 5.
+UE1 is near the legitimate tower. UE2 is near the rogue.
+Legitimate site [-20,-60], height 80 m.
+Rogue [580,243.027], height 45 m.
+  UE1 [0,-80], height 1.5 m
+  UE2 [700,220], height 1.5 m
+UE1 [0, -80, 1.5] is inside the scene box.
+  From Legitimate [-20, -60, 80]: direct path none. Wall bounces: none. Corner bend: 83.968 m, 84.071 m, 94.717 m, 96.918 m, 105.093 m, 115.803 m, 118.700 m, 148.672 m, 152.094 m, 203.939 m. Refraction: 104.380 m, 107.391 m, 118.895 m, 119.877 m, 123.604 m, 129.681 m, 131.021 m, 142.472 m, 149.874 m, 149.874 m, 150.551 m, 161.672 m, 166.331 m, 167.089 m, 167.107 m, 167.155 m, 169.137 m, 170.924 m, 180.052 m, 180.722 m, 192.404 m.
+UE1 [0, -80, 1.5] is inside the scene box.
+  From Rogue off the line [580, 243.027, 45]: no arrival. Sionna returned no path for scene munich. Missing: the direct path, the wall bounces, the refracted rays, the corner bend.
+  Both transmitters UE1: Not scored. Rogue: Sionna returned no path for scene munich. Missing: the direct path, the wall bounces, the refracted rays, the corner bend.
+UE2 [700, 220, 1.5] is outside the scene box x [-805.6, 669.9], y [-688.6, 517], z [0, 98.57] m.
+  From Legitimate [-20, -60, 80]: direct path none. Wall bounces: none. Corner bend: none. Refraction: 776.506 m.
+UE2 [700, 220, 1.5] is outside the scene box x [-805.6, 669.9], y [-688.6, 517], z [0, 98.57] m.
+  From Rogue off the line [580, 243.027, 45]: direct path 129.702 m. Wall bounces: none. Corner bend: 132.686 m, 149.651 m, 252.699 m, 587.112 m, 1845.222 m. Refraction: 211.461 m, 218.470 m, 218.577 m, 223.223 m, 232.890 m.
+  Both transmitters UE2: Autoencoder 0.997, tower chance 1.42e-07, geometric, Early arrival, autoencoder, and path failed
+Accepted on 0 of 2 rows.
+1 rows were not scored because that link had no arrival.
+             Case              Autoencoder       Path                           Check                    
+    _______________________    ___________    __________    _____________________________________________
+
+    "Both transmitters UE1"          NaN             NaN    "Not scored"                                 
+    "Both transmitters UE2"      0.99748      1.4179e-07    "Early arrival, autoencoder, and path failed"
+
+
+==== munich Trial 4b ====
+Signal: 3.500 GHz, cell 42, offset 150 Hz, 10 MHz at 30 kHz, Case C, period 20 ms.
+Using enrolled_sionna_munich.mat. Trained on Sionna scene munich. Pass line 0.847.
+Using the tower network in geom_network_munich.mat.
+Geometric tower network trained on Sionna scene munich, tower [-20, -60], height 80 m. The path column is the chance the signal came from the expected tower, and it passes at or above one half.
+
+Adversary turned down
+Data: enrolled carrier.
+Channel: Sionna. The recording adds the direct path, wall bounces, and the bend around a corner.
+A link with no arrival is recorded, and the trial continues.
+Scene: Munich  x [-805.6, 669.9], y [-688.6, 517], z [0, 98.57] m.
+Sionna paths: direct on, specular on, diffuse on, refraction on, diffraction on, edge diffraction on, max depth 5.
+Legitimate site [-20,-60], height 80 m.
+Rogue [580,243.027], height 45 m.
+Rogue stays at [580,243.027].
+  Loc1 (Original) [0,-80], height 1.5 m
+  Loc2 [200,400], height 1.5 m
+  Loc3 [15,-393.416], height 1.5 m
+  Loc4 [128,-245], height 1.5 m
+  Loc5 [-225,-500], height 1.5 m
+Loc1 (Original) [0, -80, 1.5] is inside the scene box.
+  From Legitimate [-20, -60, 80]: direct path none. Wall bounces: none. Corner bend: 83.968 m, 84.071 m, 94.717 m, 96.918 m, 105.093 m, 115.803 m, 118.700 m, 148.672 m, 152.094 m, 203.939 m. Refraction: 104.380 m, 107.391 m, 118.895 m, 119.877 m, 123.604 m, 129.681 m, 131.021 m, 142.472 m, 149.874 m, 149.874 m, 150.551 m, 161.672 m, 166.331 m, 167.089 m, 167.107 m, 167.155 m, 169.137 m, 170.924 m, 180.052 m, 180.722 m, 192.404 m.
+Loc1 (Original) [0, -80, 1.5] is inside the scene box.
+  From Rogue off the line [580, 243.027, 45]: no arrival. Sionna returned no path for scene munich. Missing: the direct path, the wall bounces, the refracted rays, the corner bend.
+  Adversary turned down Loc1 (Original), scale 1.00: Not scored. Rogue: Sionna returned no path for scene munich. Missing: the direct path, the wall bounces, the refracted rays, the corner bend.
+  Adversary turned down Loc1 (Original), scale 0.70: Not scored. Rogue: Sionna returned no path for scene munich. Missing: the direct path, the wall bounces, the refracted rays, the corner bend.
+  Adversary turned down Loc1 (Original), scale 0.50: Not scored. Rogue: Sionna returned no path for scene munich. Missing: the direct path, the wall bounces, the refracted rays, the corner bend.
+  Adversary turned down Loc1 (Original), scale 0.30: Not scored. Rogue: Sionna returned no path for scene munich. Missing: the direct path, the wall bounces, the refracted rays, the corner bend.
+  Adversary turned down Loc1 (Original), scale 0.20: Not scored. Rogue: Sionna returned no path for scene munich. Missing: the direct path, the wall bounces, the refracted rays, the corner bend.
+  Adversary turned down Loc1 (Original), scale 0.10: Not scored. Rogue: Sionna returned no path for scene munich. Missing: the direct path, the wall bounces, the refracted rays, the corner bend.
+  Adversary turned down Loc1 (Original), scale 0.05: Not scored. Rogue: Sionna returned no path for scene munich. Missing: the direct path, the wall bounces, the refracted rays, the corner bend.
+  Adversary turned down Loc1 (Original), scale 0.03: Not scored. Rogue: Sionna returned no path for scene munich. Missing: the direct path, the wall bounces, the refracted rays, the corner bend.
+Loc2 [200, 400, 1.5] is inside the scene box.
+  From Legitimate [-20, -60, 80]: direct path none. Wall bounces: none. Corner bend: 575.716 m. Refraction: 573.845 m, 608.686 m, 733.375 m.
+Loc2 [200, 400, 1.5] is inside the scene box.
+  From Rogue off the line [580, 243.027, 45]: direct path none. Wall bounces: none. Corner bend: 483.419 m. Refraction: 415.080 m, 416.261 m, 481.174 m, 486.737 m, 527.329 m.
+  Adversary turned down Loc2, scale 1.00: Autoencoder 21.6, tower chance 0.000747, geometric, Autoencoder and path failed
+  Adversary turned down Loc2, scale 0.70: Autoencoder 23, tower chance 0.00108, geometric, Autoencoder and path failed
+  Adversary turned down Loc2, scale 0.50: Autoencoder 23.4, tower chance 4.45e-06, geometric, Autoencoder and path failed
+  Adversary turned down Loc2, scale 0.30: Autoencoder 23.5, tower chance 0.00464, geometric, Autoencoder and path failed
+  Adversary turned down Loc2, scale 0.20: Autoencoder 21.6, tower chance 0.0052, geometric, Autoencoder and path failed
+  Adversary turned down Loc2, scale 0.10: Autoencoder 19.6, tower chance 0.255, geometric, Autoencoder and path failed
+  Adversary turned down Loc2, scale 0.05: Autoencoder 18.5, tower chance 0.274, geometric, Autoencoder and path failed
+  Adversary turned down Loc2, scale 0.03: Autoencoder 18.9, tower chance 0.262, geometric, Autoencoder and path failed
+Loc3 [15, -393.4, 1.5] is inside the scene box.
+  From Legitimate [-20, -60, 80]: direct path none. Wall bounces: none. Corner bend: 363.613 m, 363.613 m, 384.095 m, 384.719 m, 389.397 m, 390.008 m, 400.417 m, 401.016 m, 405.776 m, 408.724 m, 408.724 m, 409.311 m, 414.108 m, 414.682 m, 435.326 m, 435.326 m, 435.877 m, 435.877 m, 448.185 m, 462.532 m, 463.051 m. Refraction: 344.316 m, 345.012 m, 348.307 m, 408.397 m, 738.535 m.
+Loc3 [15, -393.4, 1.5] is inside the scene box.
+  From Rogue off the line [580, 243.027, 45]: direct path none. Wall bounces: none. Corner bend: 876.462 m.
+  Adversary turned down Loc3, scale 1.00: Autoencoder 0.761, tower chance 1, geometric, Accepted
+  Adversary turned down Loc3, scale 0.70: Autoencoder 0.814, tower chance 1, geometric, Accepted
+  Adversary turned down Loc3, scale 0.50: Autoencoder 0.8, tower chance 1, geometric, Accepted
+  Adversary turned down Loc3, scale 0.30: Autoencoder 0.769, tower chance 1, geometric, Accepted
+  Adversary turned down Loc3, scale 0.20: Autoencoder 0.785, tower chance 1, geometric, Accepted
+  Adversary turned down Loc3, scale 0.10: Autoencoder 0.769, tower chance 1, geometric, Accepted
+  Adversary turned down Loc3, scale 0.05: Autoencoder 0.773, tower chance 1, geometric, Accepted
+  Adversary turned down Loc3, scale 0.03: Autoencoder 0.834, tower chance 1, geometric, Accepted
+Loc4 [128, -245, 1.5] is inside the scene box.
+  From Legitimate [-20, -60, 80]: direct path 249.582 m. Wall bounces: 255.416 m. Corner bend: 254.810 m, 254.917 m, 254.955 m, 255.250 m, 255.326 m, 255.426 m, 255.426 m, 255.747 m, 255.842 m, 256.336 m, 256.364 m, 256.369 m, 256.398 m, 263.482 m, 265.546 m, 286.754 m, 295.673 m, 342.453 m. Refraction: 252.342 m, 255.471 m, 269.034 m, 269.924 m, 276.264 m, 322.469 m, 334.788 m.
+Loc4 [128, -245, 1.5] is inside the scene box.
+  From Rogue off the line [580, 243.027, 45]: no arrival. Sionna returned no path for scene munich. Missing: the direct path, the wall bounces, the refracted rays, the corner bend.
+  Adversary turned down Loc4, scale 1.00: Not scored. Rogue: Sionna returned no path for scene munich. Missing: the direct path, the wall bounces, the refracted rays, the corner bend.
+  Adversary turned down Loc4, scale 0.70: Not scored. Rogue: Sionna returned no path for scene munich. Missing: the direct path, the wall bounces, the refracted rays, the corner bend.
+  Adversary turned down Loc4, scale 0.50: Not scored. Rogue: Sionna returned no path for scene munich. Missing: the direct path, the wall bounces, the refracted rays, the corner bend.
+  Adversary turned down Loc4, scale 0.30: Not scored. Rogue: Sionna returned no path for scene munich. Missing: the direct path, the wall bounces, the refracted rays, the corner bend.
+  Adversary turned down Loc4, scale 0.20: Not scored. Rogue: Sionna returned no path for scene munich. Missing: the direct path, the wall bounces, the refracted rays, the corner bend.
+  Adversary turned down Loc4, scale 0.10: Not scored. Rogue: Sionna returned no path for scene munich. Missing: the direct path, the wall bounces, the refracted rays, the corner bend.
+  Adversary turned down Loc4, scale 0.05: Not scored. Rogue: Sionna returned no path for scene munich. Missing: the direct path, the wall bounces, the refracted rays, the corner bend.
+  Adversary turned down Loc4, scale 0.03: Not scored. Rogue: Sionna returned no path for scene munich. Missing: the direct path, the wall bounces, the refracted rays, the corner bend.
+Loc5 [-225, -500, 1.5] is inside the scene box.
+  From Legitimate [-20, -60, 80]: direct path none. Wall bounces: none. Corner bend: 571.646 m, 572.687 m. Refraction: 491.719 m, 570.471 m, 847.446 m, 877.307 m.
+Loc5 [-225, -500, 1.5] is inside the scene box.
+  From Rogue off the line [580, 243.027, 45]: no arrival. Sionna returned no path for scene munich. Missing: the direct path, the wall bounces, the refracted rays, the corner bend.
+  Adversary turned down Loc5, scale 1.00: Not scored. Rogue: Sionna returned no path for scene munich. Missing: the direct path, the wall bounces, the refracted rays, the corner bend.
+  Adversary turned down Loc5, scale 0.70: Not scored. Rogue: Sionna returned no path for scene munich. Missing: the direct path, the wall bounces, the refracted rays, the corner bend.
+  Adversary turned down Loc5, scale 0.50: Not scored. Rogue: Sionna returned no path for scene munich. Missing: the direct path, the wall bounces, the refracted rays, the corner bend.
+  Adversary turned down Loc5, scale 0.30: Not scored. Rogue: Sionna returned no path for scene munich. Missing: the direct path, the wall bounces, the refracted rays, the corner bend.
+  Adversary turned down Loc5, scale 0.20: Not scored. Rogue: Sionna returned no path for scene munich. Missing: the direct path, the wall bounces, the refracted rays, the corner bend.
+  Adversary turned down Loc5, scale 0.10: Not scored. Rogue: Sionna returned no path for scene munich. Missing: the direct path, the wall bounces, the refracted rays, the corner bend.
+  Adversary turned down Loc5, scale 0.05: Not scored. Rogue: Sionna returned no path for scene munich. Missing: the direct path, the wall bounces, the refracted rays, the corner bend.
+  Adversary turned down Loc5, scale 0.03: Not scored. Rogue: Sionna returned no path for scene munich. Missing: the direct path, the wall bounces, the refracted rays, the corner bend.
+Accepted on 8 of 40 rows.
+24 rows were not scored because that link had no arrival.
+                           Case                            Autoencoder       Path                   Check            
+    ___________________________________________________    ___________    __________    _____________________________
+
+    "Adversary turned down Loc1 (Original), scale 1.00"          NaN             NaN    "Not scored"                 
+    "Adversary turned down Loc1 (Original), scale 0.70"          NaN             NaN    "Not scored"                 
+    "Adversary turned down Loc1 (Original), scale 0.50"          NaN             NaN    "Not scored"                 
+    "Adversary turned down Loc1 (Original), scale 0.30"          NaN             NaN    "Not scored"                 
+    "Adversary turned down Loc1 (Original), scale 0.20"          NaN             NaN    "Not scored"                 
+    "Adversary turned down Loc1 (Original), scale 0.10"          NaN             NaN    "Not scored"                 
+    "Adversary turned down Loc1 (Original), scale 0.05"          NaN             NaN    "Not scored"                 
+    "Adversary turned down Loc1 (Original), scale 0.03"          NaN             NaN    "Not scored"                 
+    "Adversary turned down Loc2, scale 1.00"                  21.584      0.00074689    "Autoencoder and path failed"
+    "Adversary turned down Loc2, scale 0.70"                  23.036       0.0010806    "Autoencoder and path failed"
+    "Adversary turned down Loc2, scale 0.50"                   23.37      4.4506e-06    "Autoencoder and path failed"
+    "Adversary turned down Loc2, scale 0.30"                  23.501       0.0046444    "Autoencoder and path failed"
+    "Adversary turned down Loc2, scale 0.20"                  21.622       0.0051965    "Autoencoder and path failed"
+    "Adversary turned down Loc2, scale 0.10"                  19.554         0.25459    "Autoencoder and path failed"
+    "Adversary turned down Loc2, scale 0.05"                  18.452         0.27401    "Autoencoder and path failed"
+    "Adversary turned down Loc2, scale 0.03"                  18.866         0.26214    "Autoencoder and path failed"
+    "Adversary turned down Loc3, scale 1.00"                 0.76058         0.99983    "Accepted"                   
+    "Adversary turned down Loc3, scale 0.70"                 0.81419         0.99983    "Accepted"                   
+    "Adversary turned down Loc3, scale 0.50"                 0.80017         0.99983    "Accepted"                   
+    "Adversary turned down Loc3, scale 0.30"                 0.76878         0.99983    "Accepted"                   
+    "Adversary turned down Loc3, scale 0.20"                 0.78476         0.99983    "Accepted"                   
+    "Adversary turned down Loc3, scale 0.10"                 0.76859         0.99983    "Accepted"                   
+    "Adversary turned down Loc3, scale 0.05"                 0.77264         0.99983    "Accepted"                   
+    "Adversary turned down Loc3, scale 0.03"                 0.83378         0.99983    "Accepted"                   
+    "Adversary turned down Loc4, scale 1.00"                     NaN             NaN    "Not scored"                 
+    "Adversary turned down Loc4, scale 0.70"                     NaN             NaN    "Not scored"                 
+    "Adversary turned down Loc4, scale 0.50"                     NaN             NaN    "Not scored"                 
+    "Adversary turned down Loc4, scale 0.30"                     NaN             NaN    "Not scored"                 
+    "Adversary turned down Loc4, scale 0.20"                     NaN             NaN    "Not scored"                 
+    "Adversary turned down Loc4, scale 0.10"                     NaN             NaN    "Not scored"                 
+    "Adversary turned down Loc4, scale 0.05"                     NaN             NaN    "Not scored"                 
+    "Adversary turned down Loc4, scale 0.03"                     NaN             NaN    "Not scored"                 
+    "Adversary turned down Loc5, scale 1.00"                     NaN             NaN    "Not scored"                 
+    "Adversary turned down Loc5, scale 0.70"                     NaN             NaN    "Not scored"                 
+    "Adversary turned down Loc5, scale 0.50"                     NaN             NaN    "Not scored"                 
+    "Adversary turned down Loc5, scale 0.30"                     NaN             NaN    "Not scored"                 
+    "Adversary turned down Loc5, scale 0.20"                     NaN             NaN    "Not scored"                 
+    "Adversary turned down Loc5, scale 0.10"                     NaN             NaN    "Not scored"                 
+    "Adversary turned down Loc5, scale 0.05"                     NaN             NaN    "Not scored"                 
+    "Adversary turned down Loc5, scale 0.03"                     NaN             NaN    "Not scored"                 
+
+
+==== munich Trial 5 ====
+Signal: 3.500 GHz, cell 42, offset 150 Hz, 10 MHz at 30 kHz, Case C, period 20 ms.
+Using enrolled_sionna_munich.mat. Trained on Sionna scene munich. Pass line 0.847.
+Using the tower network in geom_network_munich.mat.
+Geometric tower network trained on Sionna scene munich, tower [-20, -60], height 80 m. The path column is the chance the signal came from the expected tower, and it passes at or above one half.
+
+Other radio at the legitimate site (current)
+Data: enrolled carrier.
+Channel: Sionna. The recording adds the direct path, wall bounces, and the bend around a corner.
+A link with no arrival is recorded, and the trial continues.
+Scene: Munich  x [-805.6, 669.9], y [-688.6, 517], z [0, 98.57] m.
+Sionna paths: direct on, specular on, diffuse on, refraction on, diffraction on, edge diffraction on, max depth 5.
+Legitimate site [-20,-60], height 80 m.
+Other radio stays at [-20,-60].
+  UE1 [200,400], height 1.5 m
+  UE2 [15,-393.416], height 1.5 m
+  UE3 [128,-245], height 1.5 m
+  UE4 [-225,-500], height 1.5 m
+UE1 [200, 400, 1.5] is inside the scene box.
+  From Other radio [-20, -60, 80]: direct path none. Wall bounces: none. Corner bend: 575.716 m. Refraction: 573.845 m, 608.686 m, 733.375 m.
+  Other radio UE1 rep 1: Autoencoder 22.2, tower chance 0.263, geometric, Autoencoder and path failed
+  Other radio UE1 rep 2: Autoencoder 23.4, tower chance 0.195, geometric, Autoencoder and path failed
+  Other radio UE1 rep 3: Autoencoder 22.6, tower chance 0.245, geometric, Autoencoder and path failed
+UE2 [15, -393.4, 1.5] is inside the scene box.
+  From Other radio [-20, -60, 80]: direct path none. Wall bounces: none. Corner bend: 363.613 m, 363.613 m, 384.095 m, 384.719 m, 389.397 m, 390.008 m, 400.417 m, 401.016 m, 405.776 m, 408.724 m, 408.724 m, 409.311 m, 414.108 m, 414.682 m, 435.326 m, 435.326 m, 435.877 m, 435.877 m, 448.185 m, 462.532 m, 463.051 m. Refraction: 344.316 m, 345.012 m, 348.307 m, 408.397 m, 738.535 m.
+  Other radio UE2 rep 1: Autoencoder 4.26, tower chance 1, geometric, Autoencoder failed
+  Other radio UE2 rep 2: Autoencoder 4.42, tower chance 1, geometric, Autoencoder failed
+  Other radio UE2 rep 3: Autoencoder 4.14, tower chance 1, geometric, Autoencoder failed
+UE3 [128, -245, 1.5] is inside the scene box.
+  From Other radio [-20, -60, 80]: direct path 249.582 m. Wall bounces: 255.416 m. Corner bend: 254.810 m, 254.917 m, 254.955 m, 255.250 m, 255.326 m, 255.426 m, 255.426 m, 255.747 m, 255.842 m, 256.336 m, 256.364 m, 256.369 m, 256.398 m, 263.482 m, 265.546 m, 286.754 m, 295.673 m, 342.453 m. Refraction: 252.342 m, 255.471 m, 269.034 m, 269.924 m, 276.264 m, 322.469 m, 334.788 m.
+  Other radio UE3 rep 1: Autoencoder 4.91, tower chance 0.982, geometric, Autoencoder failed
+  Other radio UE3 rep 2: Autoencoder 5.06, tower chance 0.982, geometric, Autoencoder failed
+  Other radio UE3 rep 3: Autoencoder 4.66, tower chance 0.98, geometric, Autoencoder failed
+UE4 [-225, -500, 1.5] is inside the scene box.
+  From Other radio [-20, -60, 80]: direct path none. Wall bounces: none. Corner bend: 571.646 m, 572.687 m. Refraction: 491.719 m, 570.471 m, 847.446 m, 877.307 m.
+  Other radio UE4 rep 1: Autoencoder 4.36, tower chance 0.999, geometric, Autoencoder failed
+  Other radio UE4 rep 2: Autoencoder 3.86, tower chance 0.999, geometric, Autoencoder failed
+  Other radio UE4 rep 3: Autoencoder 4.07, tower chance 0.999, geometric, Autoencoder failed
+Accepted on 0 of 12 rows.
+             Case              Autoencoder     Path                  Check            
+    _______________________    ___________    _______    _____________________________
+
+    "Other radio UE1 rep 1"      22.179       0.26346    "Autoencoder and path failed"
+    "Other radio UE1 rep 2"      23.436       0.19509    "Autoencoder and path failed"
+    "Other radio UE1 rep 3"      22.606       0.24461    "Autoencoder and path failed"
+    "Other radio UE2 rep 1"      4.2551       0.99982    "Autoencoder failed"         
+    "Other radio UE2 rep 2"      4.4151       0.99982    "Autoencoder failed"         
+    "Other radio UE2 rep 3"      4.1389       0.99982    "Autoencoder failed"         
+    "Other radio UE3 rep 1"      4.9101       0.98193    "Autoencoder failed"         
+    "Other radio UE3 rep 2"      5.0638       0.98158    "Autoencoder failed"         
+    "Other radio UE3 rep 3"      4.6608        0.9805    "Autoencoder failed"         
+    "Other radio UE4 rep 1"       4.363       0.99899    "Autoencoder failed"         
+    "Other radio UE4 rep 2"      3.8604       0.99901    "Autoencoder failed"         
+    "Other radio UE4 rep 3"       4.071       0.99903    "Autoencoder failed"         
+
+
+==== munich 1000 UE seed 1601 ====
+Open-air phones 1000 in munich, 1.5 m above the street. Tried 2000, dropped 620 on a roof, 0 with no street, 0 overhead, 54 boxed in by walls.
+1000 UE test. 1000 open-air phones in munich, seed 1601. Height is the ground plus 1.5 m.
+Legitimate tower [-20, -60], height 80 m.
+Rogue off the line [580, 243], height 45 m. Both scores use the legitimate tower.
+Signal: 3.500 GHz, cell 42, offset 150 Hz, 10 MHz at 30 kHz, Case C, period 20 ms.
+Using enrolled_sionna_munich.mat. Trained on Sionna scene munich. Pass line 0.847.
+Using the tower network in geom_network_munich.mat.
+Geometric tower network trained on Sionna scene munich, tower [-20, -60], height 80 m. The path column is the chance the signal came from the expected tower, and it passes at or above one half.
+Data: enrolled carrier.
+Channel: Sionna. The recording adds the direct path, wall bounces, and the bend around a corner.
+A link with no arrival is recorded, and the trial continues.
+Scene: Munich  x [-805.6, 669.9], y [-688.6, 517], z [0, 98.57] m.
+Sionna paths: direct on, specular on, diffuse on, refraction on, diffraction on, edge diffraction on, max depth 5.
+Scoring 1000 phones from Legitimate [-20, -60].
+Reached 974. Autoencoder 514. Bearing 752. Both 449.
+Scoring 1000 phones from Rogue [580, 243].
+Reached 603. Autoencoder 355. Bearing 8. Both 4.
+    Transmitter     Reached    Autoencoder    Bearing    Both
+    ____________    _______    ___________    _______    ____
+
+    "Legitimate"      974          514          752      449 
+    "Rogue"           603          355            8        4 
+
+Phone rows written to Matlab\Results_1000_UE\munich_seed1601.csv
+Maps written to Matlab\Results_1000_UE\maps\munich_seed1601_legitimate.png and Matlab\Results_1000_UE\maps\munich_seed1601_rogue.png
+TRIALS DONE munich 06-Dec-2026 14:52:56
+
+######## san_francisco ########
+
+==== san_francisco geometric enrollment ====
+Tower network training on Sionna scene san_francisco.
+Sionna paths: direct on, specular on, diffuse on, refraction on, diffraction on, edge diffraction on, max depth 5.
+Tower [0, 0], height 40 m. UE count 300, phone 1.5 m above the street, phone seed 22.
+Rogue towers 16 on the street, plus one neighbor in the fit, plus one left out, rogue seed 97. Every rogue antenna is at the legitimate tower height.
+Street under the legitimate tower 15.53 m. Every rogue antenna is at 40 m. Tried 2000, dropped 827 on a roof.
+Same-height neighbor [-343.9, 99.35], antenna 40 m, 357.9 m from the tower. It stays in the fit.
+Rogue 1 [476.6, -321.7], height 40 m.
+Rogue 2 [520.6, -185.7], height 40 m.
+Rogue 3 [487.6, 324.1], height 40 m.
+Rogue 4 [-58.42, 360.5], height 40 m.
+Rogue 5 [26.81, -173.4], height 40 m.
+Rogue 6 [313.7, 233.3], height 40 m.
+Rogue 7 [-134.9, 419.9], height 40 m.
+Rogue 8 [-428.3, 245.5], height 40 m.
+Rogue 9 [406, 316.4], height 40 m.
+Rogue 10 [141.6, 277.5], height 40 m.
+Rogue 11 [686.4, 176], height 40 m.
+Rogue 12 [204, -89.83], height 40 m.
+Rogue 13 [-210.2, -19.79], height 40 m.
+Rogue 14 [-336.2, 287.1], height 40 m.
+Rogue 15 [683.8, -363.4], height 40 m.
+Rogue 16 [68.39, 454.3], height 40 m.
+Rogue 17 [-343.9, 99.35], height 40 m.
+Left-out tower [403, -314.5], height 40 m.
+Open-air phones 300 in san_francisco, 1.5 m above the street. Tried 2000, dropped 829 on a roof, 0 with no street, 0 overhead, 47 boxed in by walls.
+Legitimate heard 230 of 300 phones.
+Rogue 1 heard 115 of 300 phones.
+Rogue 2 heard 67 of 300 phones.
+Rogue 3 heard 81 of 300 phones.
+Rogue 4 heard 229 of 300 phones.
+Rogue 5 heard 131 of 300 phones.
+Rogue 6 heard 173 of 300 phones.
+Rogue 7 heard 229 of 300 phones.
+Rogue 8 heard 168 of 300 phones.
+Rogue 9 heard 130 of 300 phones.
+Rogue 10 heard 219 of 300 phones.
+Rogue 11 heard 91 of 300 phones.
+Rogue 12 heard 215 of 300 phones.
+Rogue 13 heard 208 of 300 phones.
+Rogue 14 heard 216 of 300 phones.
+Rogue 15 heard 65 of 300 phones.
+Rogue 16 heard 230 of 300 phones.
+Rogue 17 heard 184 of 300 phones.
+Left-out heard 142 of 300 phones.
+Training rows 4778. Yes 2389. No 2389. Phones 230. Rogue towers 17.
+    Iteration    Epoch    TimeElapsed    LearnRate    TrainingLoss
+    _________    _____    ___________    _________    ____________
+            1        1       00:00:00        0.001         0.70341
+          200        6       00:00:01        0.001         0.12762
+          400       11       00:00:03        0.001         0.06485
+          600       17       00:00:04        0.001        0.083387
+          800       22       00:00:06        0.001        0.060703
+         1000       28       00:00:07        0.001        0.032911
+         1200       33       00:00:09        0.001        0.013482
+         1400       38       00:00:10        0.001        0.030467
+         1600       44       00:00:11        0.001        0.023882
+         1800       49       00:00:13        0.001        0.034165
+         2000       55       00:00:14        0.001          0.0393
+         2200       60       00:00:16        0.001       0.0043296
+         2400       65       00:00:17        0.001       0.0048409
+         2600       71       00:00:19        0.001        0.028747
+         2800       76       00:00:20        0.001       0.0054077
+         3000       82       00:00:22        0.001       0.0010919
+         3200       87       00:00:23        0.001        0.010678
+         3400       92       00:00:24        0.001        0.045731
+         3600       98       00:00:26        0.001        0.019975
+         3700      100       00:00:27        0.001       0.0021405
+Training stopped: Max epochs completed
+Training legitimate rows: 2389 of 2389 at or above one half, median 1.000.
+Training rogue rows: 11 of 2389 at or above one half, median 0.000.
+Left-out check, legitimate phones 230, 230 at or above one half, median 1.000.
+Left-out tower reached 142 phones, 12 at or above one half, median 0.000.
+Saved the geometric tower network in Matlab\Geometric_bearing_data\geom_network_san_francisco.mat.
+The enrollment file was not written. The autoencoder was left in place.
+Geometric tower network trained on Sionna scene san_francisco, tower [0, 0], height 40 m. The path column is the chance the signal came from the expected tower, and it passes at or above one half.
+GEOM DONE san_francisco 06-Dec-2026 15:12:07
+
+==== san_francisco Trial 2 ====
+Signal: 3.500 GHz, cell 42, offset 150 Hz, 10 MHz at 30 kHz, Case C, period 20 ms.
+Using enrolled_sionna_san_francisco.mat. Trained on Sionna scene san_francisco. Pass line 0.196.
+Using the tower network in geom_network_san_francisco.mat.
+Geometric tower network trained on Sionna scene san_francisco, tower [0, 0], height 40 m. The path column is the chance the signal came from the expected tower, and it passes at or above one half.
+
+Legitimate tower, phone moves (current)
+Data: enrolled carrier.
+Channel: Sionna. The recording adds the direct path, wall bounces, and the bend around a corner.
+A link with no arrival is recorded, and the trial continues.
+Scene: San Francisco  x [-508.2, 713.5], y [-468, 459.7], z [0, 170.6] m.
+Sionna paths: direct on, specular on, diffuse on, refraction on, diffraction on, edge diffraction on, max depth 5.
+Legitimate site [0,0], height 40 m.
+  UE1 [200,380], height 7.412 m
+  UE2 [35,-250], height 45 m
+  UE3 [195,-300], height 31.77 m
+  UE4 [-90,-350], height 85 m
+UE1 [200, 380, 7.412] is inside the scene box.
+  From Legitimate [0, 0, 40]: direct path none. Wall bounces: none. Corner bend: 445.296 m, 448.713 m, 449.834 m, 456.907 m, 564.591 m, 570.886 m, 1262.605 m. Refraction: 430.653 m, 430.674 m, 438.826 m, 439.692 m, 461.884 m, 475.392 m, 483.044 m.
+  Legitimate tower UE1 rep 1: Autoencoder 0.368, tower chance 0.912, geometric, Autoencoder failed
+  Legitimate tower UE1 rep 2: Autoencoder 0.354, tower chance 0.903, geometric, Autoencoder failed
+  Legitimate tower UE1 rep 3: Autoencoder 0.324, tower chance 0.909, geometric, Autoencoder failed
+UE2 [35, -250, 45] is inside the scene box.
+  From Legitimate [0, 0, 40]: direct path 252.488 m. Wall bounces: 252.662 m, 253.293 m, 253.456 m, 253.670 m. Corner bend: 252.662 m, 252.944 m, 253.686 m, 253.697 m, 254.048 m, 254.200 m, 255.869 m, 258.511 m, 317.669 m, 591.708 m, 646.568 m. Refraction: 257.224 m, 268.046 m, 269.682 m, 687.406 m, 742.300 m, 859.618 m.
+  Legitimate tower UE2 rep 1: Autoencoder 0.137, tower chance 1, geometric, Accepted
+  Legitimate tower UE2 rep 2: Autoencoder 0.159, tower chance 1, geometric, Accepted
+  Legitimate tower UE2 rep 3: Autoencoder 0.134, tower chance 1, geometric, Accepted
+UE3 [195, -300, 31.77] is inside the scene box.
+  From Legitimate [0, 0, 40]: direct path none. Wall bounces: none. Corner bend: 379.077 m, 382.586 m, 386.704 m, 638.700 m. Refraction: 390.640 m.
+  Legitimate tower UE3 rep 1: Autoencoder 0.447, tower chance 1, geometric, Autoencoder failed
+  Legitimate tower UE3 rep 2: Autoencoder 0.484, tower chance 1, geometric, Autoencoder failed
+  Legitimate tower UE3 rep 3: Autoencoder 0.494, tower chance 1, geometric, Autoencoder failed
+UE4 [-90, -350, 85] is inside the scene box.
+  From Legitimate [0, 0, 40]: direct path none. Wall bounces: none. Corner bend: 375.461 m, 376.285 m, 506.114 m, 508.173 m. Refraction: 372.851 m, 373.048 m, 385.580 m, 444.161 m.
+  Legitimate tower UE4 rep 1: Autoencoder 0.644, tower chance 0.948, geometric, Autoencoder failed
+  Legitimate tower UE4 rep 2: Autoencoder 0.646, tower chance 0.949, geometric, Autoencoder failed
+  Legitimate tower UE4 rep 3: Autoencoder 0.624, tower chance 0.952, geometric, Autoencoder failed
+Accepted on 3 of 12 rows.
+                Case                Autoencoder     Path             Check        
+    ____________________________    ___________    _______    ____________________
+
+    "Legitimate tower UE1 rep 1"      0.36843      0.91232    "Autoencoder failed"
+    "Legitimate tower UE1 rep 2"       0.3545      0.90322    "Autoencoder failed"
+    "Legitimate tower UE1 rep 3"      0.32406      0.90888    "Autoencoder failed"
+    "Legitimate tower UE2 rep 1"      0.13733      0.99993    "Accepted"          
+    "Legitimate tower UE2 rep 2"      0.15916      0.99993    "Accepted"          
+    "Legitimate tower UE2 rep 3"      0.13445      0.99993    "Accepted"          
+    "Legitimate tower UE3 rep 1"      0.44684      0.99999    "Autoencoder failed"
+    "Legitimate tower UE3 rep 2"      0.48408      0.99999    "Autoencoder failed"
+    "Legitimate tower UE3 rep 3"      0.49389      0.99999    "Autoencoder failed"
+    "Legitimate tower UE4 rep 1"      0.64421      0.94812    "Autoencoder failed"
+    "Legitimate tower UE4 rep 2"      0.64566      0.94928    "Autoencoder failed"
+    "Legitimate tower UE4 rep 3"      0.62439      0.95246    "Autoencoder failed"
+
+
+==== san_francisco Trial 3 ====
+Signal: 3.500 GHz, cell 42, offset 150 Hz, 10 MHz at 30 kHz, Case C, period 20 ms.
+Using enrolled_sionna_san_francisco.mat. Trained on Sionna scene san_francisco. Pass line 0.196.
+Using the tower network in geom_network_san_francisco.mat.
+Geometric tower network trained on Sionna scene san_francisco, tower [0, 0], height 40 m. The path column is the chance the signal came from the expected tower, and it passes at or above one half.
+
+Copied waveform at another site
+Data: enrolled carrier.
+Channel: Sionna. The recording adds the direct path, wall bounces, and the bend around a corner.
+A link with no arrival is recorded, and the trial continues.
+Scene: San Francisco  x [-508.2, 713.5], y [-468, 459.7], z [0, 170.6] m.
+Sionna paths: direct on, specular on, diffuse on, refraction on, diffraction on, edge diffraction on, max depth 5.
+Legitimate site [0,0], height 40 m.
+Off-line rogue [400,200], height 70 m.
+On-line rogue [0,350], height 55 m.
+Off-line rogue stays at [400,200].
+  Loc1 (Original) [-200,-400], height 1.5 m
+  Loc2 [200,380], height 1.5 m
+  Loc3 [35,-250], height 1.5 m
+  Loc4 [195,-300], height 1.5 m
+  Loc5 [-90,-350], height 1.5 m
+On-line rogue stays at [0,350].
+  Loc1 (Original) [35,-250], height 1.5 m
+  Loc2 [200,380], height 1.5 m
+  Loc3 [195,-300], height 1.5 m
+  Loc4 [-90,-350], height 1.5 m
+Loc1 (Original) [-200, -400, 1.5] is inside the scene box.
+  From Rogue off the line [400, 200, 70]: direct path none. Wall bounces: none. Corner bend: none. Refraction: 851.289 m, 866.965 m, 1131.604 m.
+  Copied waveform off the line Loc1 (Original): Autoencoder 0.157, tower chance 8.37e-05, geometric, Path failed
+Loc1 (Original) [35, -250, 1.5] is inside the scene box.
+  From Rogue on the line [0, 350, 55]: direct path none. Wall bounces: none. Corner bend: none. Refraction: 603.672 m, 606.380 m, 713.052 m.
+  Copied waveform on the line of sight Loc1 (Original): Autoencoder 0.628, tower chance 5.46e-07, geometric, Autoencoder and path failed
+Loc2 [200, 380, 1.5] is inside the scene box.
+  From Rogue off the line [400, 200, 70]: direct path none. Wall bounces: none. Corner bend: none. Refraction: 362.241 m, 503.561 m.
+  Copied waveform off the line Loc2: Autoencoder 0.129, tower chance 4.01e-06, geometric, Early arrival and path failed
+Loc3 [35, -250, 1.5] is inside the scene box.
+  From Rogue off the line [400, 200, 70]: direct path none. Wall bounces: none. Corner bend: none. Refraction: 583.453 m, 620.125 m.
+  Copied waveform off the line Loc3: Autoencoder 0.126, tower chance 7.77e-07, geometric, Path failed
+Loc4 [195, -300, 1.5] is inside the scene box.
+  From Rogue off the line [400, 200, 70]: direct path none. Wall bounces: none. Corner bend: none. Refraction: 544.718 m, 545.355 m, 613.505 m, 615.788 m, 616.637 m, 625.665 m, 661.116 m, 864.035 m.
+  Copied waveform off the line Loc4: Autoencoder 0.134, tower chance 0.000131, geometric, Path failed
+Loc5 [-90, -350, 1.5] is inside the scene box.
+  From Rogue off the line [400, 200, 70]: direct path none. Wall bounces: none. Corner bend: none. Refraction: 813.254 m, 843.547 m.
+  Copied waveform off the line Loc5: Autoencoder 0.944, tower chance 1.24e-06, geometric, Autoencoder and path failed
+Loc2 [200, 380, 1.5] is inside the scene box.
+  From Rogue on the line [0, 350, 55]: direct path none. Wall bounces: none. Corner bend: none. Refraction: 209.194 m, 211.589 m, 254.773 m.
+  Copied waveform on the line of sight Loc2: Autoencoder 0.126, tower chance 5.85e-07, geometric, Early arrival and path failed
+Loc3 [195, -300, 1.5] is inside the scene box.
+  From Rogue on the line [0, 350, 55]: direct path none. Wall bounces: none. Corner bend: none. Refraction: 680.725 m, 680.895 m, 681.460 m, 685.560 m, 687.144 m, 688.285 m, 695.244 m, 710.627 m, 759.700 m.
+  Copied waveform on the line of sight Loc3: Autoencoder 0.141, tower chance 8.49e-07, geometric, Path failed
+Loc4 [-90, -350, 1.5] is inside the scene box.
+  From Rogue on the line [0, 350, 55]: direct path none. Wall bounces: none. Corner bend: none. Refraction: 710.399 m, 739.123 m.
+  Copied waveform on the line of sight Loc4: Autoencoder 0.157, tower chance 2.28e-06, geometric, Path failed
+Accepted on 0 of 9 rows.
+                             Case                             Autoencoder       Path                    Check             
+    ______________________________________________________    ___________    __________    _______________________________
+
+    "Copied waveform off the line Loc1 (Original)"              0.15657      8.3727e-05    "Path failed"                  
+    "Copied waveform on the line of sight Loc1 (Original)"      0.62772      5.4626e-07    "Autoencoder and path failed"  
+    "Copied waveform off the line Loc2"                         0.12863      4.0102e-06    "Early arrival and path failed"
+    "Copied waveform off the line Loc3"                         0.12634      7.7676e-07    "Path failed"                  
+    "Copied waveform off the line Loc4"                         0.13382      0.00013126    "Path failed"                  
+    "Copied waveform off the line Loc5"                         0.94441      1.2417e-06    "Autoencoder and path failed"  
+    "Copied waveform on the line of sight Loc2"                 0.12606      5.8482e-07    "Early arrival and path failed"
+    "Copied waveform on the line of sight Loc3"                 0.14099      8.4935e-07    "Path failed"                  
+    "Copied waveform on the line of sight Loc4"                 0.15714      2.2791e-06    "Path failed"                  
+
+
+==== san_francisco Trial 4 ====
+Signal: 3.500 GHz, cell 42, offset 150 Hz, 10 MHz at 30 kHz, Case C, period 20 ms.
+Using enrolled_sionna_san_francisco.mat. Trained on Sionna scene san_francisco. Pass line 0.196.
+Using the tower network in geom_network_san_francisco.mat.
+Geometric tower network trained on Sionna scene san_francisco, tower [0, 0], height 40 m. The path column is the chance the signal came from the expected tower, and it passes at or above one half.
+
+Both transmitters
+Data: enrolled carrier.
+Channel: Sionna. The recording adds the direct path, wall bounces, and the bend around a corner.
+A link with no arrival is recorded, and the trial continues.
+Scene: San Francisco  x [-508.2, 713.5], y [-468, 459.7], z [0, 170.6] m.
+Sionna paths: direct on, specular on, diffuse on, refraction on, diffraction on, edge diffraction on, max depth 5.
+UE1 is near the legitimate tower. UE2 is near the rogue.
+Legitimate site [0,0], height 40 m.
+Rogue [400,200], height 70 m.
+  UE1 [0,-80], height 1.5 m
+  UE2 [700,220], height 1.5 m
+UE1 [0, -80, 1.5] is inside the scene box.
+  From Legitimate [0, 0, 40]: direct path none. Wall bounces: none. Corner bend: none. Refraction: 88.782 m, 94.057 m, 94.120 m, 94.129 m, 94.176 m, 94.325 m, 94.437 m, 94.610 m, 95.154 m, 95.286 m, 95.743 m, 96.263 m, 99.418 m, 109.997 m, 111.555 m, 112.508 m, 113.677 m, 113.961 m, 118.488 m, 119.217 m, 120.014 m, 122.594 m, 124.564 m, 126.348 m, 130.811 m, 131.676 m, 136.435 m, 139.686 m, 179.236 m, 185.649 m, 188.919 m, 194.091 m, 205.925 m, 217.671 m, 258.008 m, 258.009 m, 258.499 m, 263.007 m, 278.676 m, 300.133 m, 313.488 m, 322.998 m, 438.403 m.
+UE1 [0, -80, 1.5] is inside the scene box.
+  From Rogue off the line [400, 200, 70]: direct path none. Wall bounces: none. Corner bend: none. Refraction: 542.234 m, 674.214 m.
+  Both transmitters UE1: Autoencoder 0.244, tower chance 0.988, geometric, Autoencoder failed
+UE2 [700, 220, 1.5] is inside the scene box.
+  From Legitimate [0, 0, 40]: direct path none. Wall bounces: none. Corner bend: none. Refraction: 734.870 m, 757.747 m.
+UE2 [700, 220, 1.5] is inside the scene box.
+  From Rogue off the line [400, 200, 70]: direct path none. Wall bounces: none. Corner bend: none. Refraction: 308.370 m, 308.590 m, 326.123 m, 328.364 m, 331.667 m, 332.986 m, 336.737 m, 337.159 m, 343.398 m, 352.696 m, 361.369 m, 375.331 m, 401.411 m, 408.911 m, 423.765 m.
+  Both transmitters UE2: Autoencoder 2.91, tower chance 5.67e-07, geometric, Early arrival, autoencoder, and path failed
+Accepted on 0 of 2 rows.
+             Case              Autoencoder       Path                           Check                    
+    _______________________    ___________    __________    _____________________________________________
+
+    "Both transmitters UE1"      0.24423         0.98826    "Autoencoder failed"                         
+    "Both transmitters UE2"       2.9094      5.6702e-07    "Early arrival, autoencoder, and path failed"
+
+
+==== san_francisco Trial 4b ====
+Signal: 3.500 GHz, cell 42, offset 150 Hz, 10 MHz at 30 kHz, Case C, period 20 ms.
+Using enrolled_sionna_san_francisco.mat. Trained on Sionna scene san_francisco. Pass line 0.196.
+Using the tower network in geom_network_san_francisco.mat.
+Geometric tower network trained on Sionna scene san_francisco, tower [0, 0], height 40 m. The path column is the chance the signal came from the expected tower, and it passes at or above one half.
+
+Adversary turned down
+Data: enrolled carrier.
+Channel: Sionna. The recording adds the direct path, wall bounces, and the bend around a corner.
+A link with no arrival is recorded, and the trial continues.
+Scene: San Francisco  x [-508.2, 713.5], y [-468, 459.7], z [0, 170.6] m.
+Sionna paths: direct on, specular on, diffuse on, refraction on, diffraction on, edge diffraction on, max depth 5.
+Legitimate site [0,0], height 40 m.
+Rogue [400,200], height 70 m.
+Rogue stays at [400,200].
+  Loc1 (Original) [0,-80], height 1.5 m
+  Loc2 [200,380], height 7.412 m
+  Loc3 [35,-250], height 45 m
+  Loc4 [195,-300], height 31.77 m
+  Loc5 [-90,-350], height 85 m
+Loc1 (Original) [0, -80, 1.5] is inside the scene box.
+  From Legitimate [0, 0, 40]: direct path none. Wall bounces: none. Corner bend: none. Refraction: 88.782 m, 94.057 m, 94.120 m, 94.129 m, 94.176 m, 94.325 m, 94.437 m, 94.610 m, 95.154 m, 95.286 m, 95.743 m, 96.263 m, 99.418 m, 109.997 m, 111.555 m, 112.508 m, 113.677 m, 113.961 m, 118.488 m, 119.217 m, 120.014 m, 122.594 m, 124.564 m, 126.348 m, 130.811 m, 131.676 m, 136.435 m, 139.686 m, 179.236 m, 185.649 m, 188.919 m, 194.091 m, 205.925 m, 217.671 m, 258.008 m, 258.009 m, 258.499 m, 263.007 m, 278.676 m, 300.133 m, 313.488 m, 322.998 m, 438.403 m.
+Loc1 (Original) [0, -80, 1.5] is inside the scene box.
+  From Rogue off the line [400, 200, 70]: direct path none. Wall bounces: none. Corner bend: none. Refraction: 542.234 m, 674.214 m.
+  Adversary turned down Loc1 (Original), scale 1.00: Autoencoder 0.244, tower chance 0.988, geometric, Autoencoder failed
+  Adversary turned down Loc1 (Original), scale 0.70: Autoencoder 0.253, tower chance 0.988, geometric, Autoencoder failed
+  Adversary turned down Loc1 (Original), scale 0.50: Autoencoder 0.252, tower chance 0.988, geometric, Autoencoder failed
+  Adversary turned down Loc1 (Original), scale 0.30: Autoencoder 0.225, tower chance 0.988, geometric, Autoencoder failed
+  Adversary turned down Loc1 (Original), scale 0.20: Autoencoder 0.26, tower chance 0.988, geometric, Autoencoder failed
+  Adversary turned down Loc1 (Original), scale 0.10: Autoencoder 0.267, tower chance 0.988, geometric, Autoencoder failed
+  Adversary turned down Loc1 (Original), scale 0.05: Autoencoder 0.248, tower chance 0.988, geometric, Autoencoder failed
+  Adversary turned down Loc1 (Original), scale 0.03: Autoencoder 0.246, tower chance 0.988, geometric, Autoencoder failed
+Loc2 [200, 380, 7.412] is inside the scene box.
+  From Legitimate [0, 0, 40]: direct path none. Wall bounces: none. Corner bend: 445.296 m, 448.713 m, 449.834 m, 456.907 m, 564.591 m, 570.886 m, 1262.605 m. Refraction: 430.653 m, 430.674 m, 438.826 m, 439.692 m, 461.884 m, 475.392 m, 483.044 m.
+Loc2 [200, 380, 7.412] is inside the scene box.
+  From Rogue off the line [400, 200, 70]: direct path none. Wall bounces: 348.731 m. Corner bend: 284.993 m, 291.489 m, 303.582 m, 317.960 m, 321.688 m, 323.810 m, 334.813 m, 338.421 m, 338.543 m, 345.246 m, 346.811 m, 356.569 m, 361.170 m, 1356.321 m, 1496.337 m, 1540.735 m. Refraction: 343.575 m, 356.746 m, 1759.957 m.
+  Adversary turned down Loc2, scale 1.00: Autoencoder 2.01, tower chance 2.38e-06, geometric, Early arrival, autoencoder, and path failed
+  Adversary turned down Loc2, scale 0.70: Autoencoder 4.47, tower chance 1.49e-06, geometric, Early arrival, autoencoder, and path failed
+  Adversary turned down Loc2, scale 0.50: Autoencoder 8.95, tower chance 7.86e-07, geometric, Early arrival, autoencoder, and path failed
+  Adversary turned down Loc2, scale 0.30: Autoencoder 15.5, tower chance 7.45e-07, geometric, Early arrival, autoencoder, and path failed
+  Adversary turned down Loc2, scale 0.20: Autoencoder 8.94, tower chance 8.01e-07, geometric, Early arrival, autoencoder, and path failed
+  Adversary turned down Loc2, scale 0.10: Autoencoder 2.55, tower chance 1.87e-06, geometric, Autoencoder and path failed
+  Adversary turned down Loc2, scale 0.05: Autoencoder 0.825, tower chance 0.965, geometric, Autoencoder failed
+  Adversary turned down Loc2, scale 0.03: Autoencoder 0.47, tower chance 0.929, geometric, Autoencoder failed
+Loc3 [35, -250, 45] is inside the scene box.
+  From Legitimate [0, 0, 40]: direct path 252.488 m. Wall bounces: 252.662 m, 253.293 m, 253.456 m, 253.670 m. Corner bend: 252.662 m, 252.944 m, 253.686 m, 253.697 m, 254.048 m, 254.200 m, 255.869 m, 258.511 m, 317.669 m, 591.708 m, 646.568 m. Refraction: 257.224 m, 268.046 m, 269.682 m, 687.406 m, 742.300 m, 859.618 m.
+Loc3 [35, -250, 45] is inside the scene box.
+  From Rogue off the line [400, 200, 70]: direct path none. Wall bounces: none. Corner bend: 592.715 m, 598.297 m. Refraction: 586.628 m, 588.223 m.
+  Adversary turned down Loc3, scale 1.00: Autoencoder 0.135, tower chance 1, geometric, Accepted
+  Adversary turned down Loc3, scale 0.70: Autoencoder 0.145, tower chance 1, geometric, Accepted
+  Adversary turned down Loc3, scale 0.50: Autoencoder 0.143, tower chance 1, geometric, Accepted
+  Adversary turned down Loc3, scale 0.30: Autoencoder 0.15, tower chance 1, geometric, Accepted
+  Adversary turned down Loc3, scale 0.20: Autoencoder 0.139, tower chance 1, geometric, Accepted
+  Adversary turned down Loc3, scale 0.10: Autoencoder 0.145, tower chance 1, geometric, Accepted
+  Adversary turned down Loc3, scale 0.05: Autoencoder 0.132, tower chance 1, geometric, Accepted
+  Adversary turned down Loc3, scale 0.03: Autoencoder 0.14, tower chance 1, geometric, Accepted
+Loc4 [195, -300, 31.77] is inside the scene box.
+  From Legitimate [0, 0, 40]: direct path none. Wall bounces: none. Corner bend: 379.077 m, 382.586 m, 386.704 m, 638.700 m. Refraction: 390.640 m.
+Loc4 [195, -300, 31.77] is inside the scene box.
+  From Rogue off the line [400, 200, 70]: direct path none. Wall bounces: none. Corner bend: 576.557 m. Refraction: 541.744 m.
+  Adversary turned down Loc4, scale 1.00: Autoencoder 0.187, tower chance 0.000619, geometric, Path failed
+  Adversary turned down Loc4, scale 0.70: Autoencoder 0.212, tower chance 0.000686, geometric, Autoencoder and path failed
+  Adversary turned down Loc4, scale 0.50: Autoencoder 0.305, tower chance 0.00116, geometric, Autoencoder and path failed
+  Adversary turned down Loc4, scale 0.30: Autoencoder 0.651, tower chance 0.00742, geometric, Autoencoder and path failed
+  Adversary turned down Loc4, scale 0.20: Autoencoder 1.35, tower chance 0.227, geometric, Autoencoder and path failed
+  Adversary turned down Loc4, scale 0.10: Autoencoder 5.08, tower chance 0.0733, geometric, Autoencoder and path failed
+  Adversary turned down Loc4, scale 0.05: Autoencoder 21.3, tower chance 0.986, geometric, Autoencoder failed
+  Adversary turned down Loc4, scale 0.03: Autoencoder 12.4, tower chance 1, geometric, Autoencoder failed
+Loc5 [-90, -350, 85] is inside the scene box.
+  From Legitimate [0, 0, 40]: direct path none. Wall bounces: none. Corner bend: 375.461 m, 376.285 m, 506.114 m, 508.173 m. Refraction: 372.851 m, 373.048 m, 385.580 m, 444.161 m.
+Loc5 [-90, -350, 85] is inside the scene box.
+  From Rogue off the line [400, 200, 70]: direct path none. Wall bounces: none. Corner bend: 753.630 m, 754.580 m, 756.485 m, 757.179 m. Refraction: 736.767 m, 736.920 m, 737.110 m, 739.535 m, 740.161 m, 740.207 m, 775.006 m, 778.098 m, 779.949 m, 850.108 m, 886.360 m, 917.422 m, 1019.700 m.
+  Adversary turned down Loc5, scale 1.00: Autoencoder 0.719, tower chance 1.15e-06, geometric, Autoencoder and path failed
+  Adversary turned down Loc5, scale 0.70: Autoencoder 1.23, tower chance 1.01e-06, geometric, Autoencoder and path failed
+  Adversary turned down Loc5, scale 0.50: Autoencoder 2.15, tower chance 0.000161, geometric, Autoencoder and path failed
+  Adversary turned down Loc5, scale 0.30: Autoencoder 5.27, tower chance 0.00344, geometric, Autoencoder and path failed
+  Adversary turned down Loc5, scale 0.20: Autoencoder 11.6, tower chance 0.00108, geometric, Autoencoder and path failed
+  Adversary turned down Loc5, scale 0.10: Autoencoder 7.71, tower chance 2.99e-05, geometric, Autoencoder and path failed
+  Adversary turned down Loc5, scale 0.05: Autoencoder 2.06, tower chance 0.00548, geometric, Autoencoder and path failed
+  Adversary turned down Loc5, scale 0.03: Autoencoder 1.07, tower chance 0.45, geometric, Autoencoder and path failed
+Accepted on 8 of 40 rows.
+                           Case                            Autoencoder       Path                           Check                    
+    ___________________________________________________    ___________    __________    _____________________________________________
+
+    "Adversary turned down Loc1 (Original), scale 1.00"      0.24423         0.98826    "Autoencoder failed"                         
+    "Adversary turned down Loc1 (Original), scale 0.70"      0.25323         0.98829    "Autoencoder failed"                         
+    "Adversary turned down Loc1 (Original), scale 0.50"      0.25238         0.98834    "Autoencoder failed"                         
+    "Adversary turned down Loc1 (Original), scale 0.30"      0.22519         0.98819    "Autoencoder failed"                         
+    "Adversary turned down Loc1 (Original), scale 0.20"      0.25988          0.9883    "Autoencoder failed"                         
+    "Adversary turned down Loc1 (Original), scale 0.10"      0.26707         0.98848    "Autoencoder failed"                         
+    "Adversary turned down Loc1 (Original), scale 0.05"       0.2478         0.98824    "Autoencoder failed"                         
+    "Adversary turned down Loc1 (Original), scale 0.03"      0.24565         0.98835    "Autoencoder failed"                         
+    "Adversary turned down Loc2, scale 1.00"                  2.0069      2.3774e-06    "Early arrival, autoencoder, and path failed"
+    "Adversary turned down Loc2, scale 0.70"                  4.4724      1.4897e-06    "Early arrival, autoencoder, and path failed"
+    "Adversary turned down Loc2, scale 0.50"                  8.9526      7.8577e-07    "Early arrival, autoencoder, and path failed"
+    "Adversary turned down Loc2, scale 0.30"                  15.489      7.4482e-07    "Early arrival, autoencoder, and path failed"
+    "Adversary turned down Loc2, scale 0.20"                  8.9418      8.0095e-07    "Early arrival, autoencoder, and path failed"
+    "Adversary turned down Loc2, scale 0.10"                  2.5499      1.8699e-06    "Autoencoder and path failed"                
+    "Adversary turned down Loc2, scale 0.05"                 0.82531         0.96458    "Autoencoder failed"                         
+    "Adversary turned down Loc2, scale 0.03"                  0.4704         0.92895    "Autoencoder failed"                         
+    "Adversary turned down Loc3, scale 1.00"                 0.13501         0.99994    "Accepted"                                   
+    "Adversary turned down Loc3, scale 0.70"                 0.14452         0.99993    "Accepted"                                   
+    "Adversary turned down Loc3, scale 0.50"                 0.14252         0.99993    "Accepted"                                   
+    "Adversary turned down Loc3, scale 0.30"                 0.14996         0.99994    "Accepted"                                   
+    "Adversary turned down Loc3, scale 0.20"                 0.13866         0.99993    "Accepted"                                   
+    "Adversary turned down Loc3, scale 0.10"                 0.14462         0.99994    "Accepted"                                   
+    "Adversary turned down Loc3, scale 0.05"                 0.13229         0.99993    "Accepted"                                   
+    "Adversary turned down Loc3, scale 0.03"                 0.14011         0.99994    "Accepted"                                   
+    "Adversary turned down Loc4, scale 1.00"                 0.18738      0.00061896    "Path failed"                                
+    "Adversary turned down Loc4, scale 0.70"                 0.21223      0.00068644    "Autoencoder and path failed"                
+    "Adversary turned down Loc4, scale 0.50"                 0.30501       0.0011628    "Autoencoder and path failed"                
+    "Adversary turned down Loc4, scale 0.30"                 0.65082       0.0074172    "Autoencoder and path failed"                
+    "Adversary turned down Loc4, scale 0.20"                   1.352         0.22746    "Autoencoder and path failed"                
+    "Adversary turned down Loc4, scale 0.10"                  5.0775        0.073252    "Autoencoder and path failed"                
+    "Adversary turned down Loc4, scale 0.05"                  21.275         0.98569    "Autoencoder failed"                         
+    "Adversary turned down Loc4, scale 0.03"                  12.383         0.99986    "Autoencoder failed"                         
+    "Adversary turned down Loc5, scale 1.00"                 0.71854       1.155e-06    "Autoencoder and path failed"                
+    "Adversary turned down Loc5, scale 0.70"                  1.2254      1.0095e-06    "Autoencoder and path failed"                
+    "Adversary turned down Loc5, scale 0.50"                  2.1488      0.00016069    "Autoencoder and path failed"                
+    "Adversary turned down Loc5, scale 0.30"                  5.2698       0.0034429    "Autoencoder and path failed"                
+    "Adversary turned down Loc5, scale 0.20"                  11.615       0.0010809    "Autoencoder and path failed"                
+    "Adversary turned down Loc5, scale 0.10"                  7.7078      2.9884e-05    "Autoencoder and path failed"                
+    "Adversary turned down Loc5, scale 0.05"                  2.0565       0.0054834    "Autoencoder and path failed"                
+    "Adversary turned down Loc5, scale 0.03"                  1.0746         0.45038    "Autoencoder and path failed"                
+
+
+==== san_francisco Trial 5 ====
+Signal: 3.500 GHz, cell 42, offset 150 Hz, 10 MHz at 30 kHz, Case C, period 20 ms.
+Using enrolled_sionna_san_francisco.mat. Trained on Sionna scene san_francisco. Pass line 0.196.
+Using the tower network in geom_network_san_francisco.mat.
+Geometric tower network trained on Sionna scene san_francisco, tower [0, 0], height 40 m. The path column is the chance the signal came from the expected tower, and it passes at or above one half.
+
+Other radio at the legitimate site (current)
+Data: enrolled carrier.
+Channel: Sionna. The recording adds the direct path, wall bounces, and the bend around a corner.
+A link with no arrival is recorded, and the trial continues.
+Scene: San Francisco  x [-508.2, 713.5], y [-468, 459.7], z [0, 170.6] m.
+Sionna paths: direct on, specular on, diffuse on, refraction on, diffraction on, edge diffraction on, max depth 5.
+Legitimate site [0,0], height 40 m.
+Other radio stays at [0,0].
+  UE1 [200,380], height 7.412 m
+  UE2 [35,-250], height 45 m
+  UE3 [195,-300], height 31.77 m
+  UE4 [-90,-350], height 85 m
+UE1 [200, 380, 7.412] is inside the scene box.
+  From Other radio [0, 0, 40]: direct path none. Wall bounces: none. Corner bend: 445.296 m, 448.713 m, 449.834 m, 456.907 m, 564.591 m, 570.886 m, 1262.605 m. Refraction: 430.653 m, 430.674 m, 438.826 m, 439.692 m, 461.884 m, 475.392 m, 483.044 m.
+  Other radio UE1 rep 1: Autoencoder 1.03, tower chance 0.935, geometric, Autoencoder failed
+  Other radio UE1 rep 2: Autoencoder 1.01, tower chance 0.925, geometric, Autoencoder failed
+  Other radio UE1 rep 3: Autoencoder 0.949, tower chance 0.933, geometric, Autoencoder failed
+UE2 [35, -250, 45] is inside the scene box.
+  From Other radio [0, 0, 40]: direct path 252.488 m. Wall bounces: 252.662 m, 253.293 m, 253.456 m, 253.670 m. Corner bend: 252.662 m, 252.944 m, 253.686 m, 253.697 m, 254.048 m, 254.200 m, 255.869 m, 258.511 m, 317.669 m, 591.708 m, 646.568 m. Refraction: 257.224 m, 268.046 m, 269.682 m, 687.406 m, 742.300 m, 859.618 m.
+  Other radio UE2 rep 1: Autoencoder 0.788, tower chance 1, geometric, Autoencoder failed
+  Other radio UE2 rep 2: Autoencoder 0.832, tower chance 1, geometric, Autoencoder failed
+  Other radio UE2 rep 3: Autoencoder 0.769, tower chance 1, geometric, Autoencoder failed
+UE3 [195, -300, 31.77] is inside the scene box.
+  From Other radio [0, 0, 40]: direct path none. Wall bounces: none. Corner bend: 379.077 m, 382.586 m, 386.704 m, 638.700 m. Refraction: 390.640 m.
+  Other radio UE3 rep 1: Autoencoder 1.11, tower chance 1, geometric, Autoencoder failed
+  Other radio UE3 rep 2: Autoencoder 1.18, tower chance 1, geometric, Autoencoder failed
+  Other radio UE3 rep 3: Autoencoder 1.18, tower chance 1, geometric, Autoencoder failed
+UE4 [-90, -350, 85] is inside the scene box.
+  From Other radio [0, 0, 40]: direct path none. Wall bounces: none. Corner bend: 375.461 m, 376.285 m, 506.114 m, 508.173 m. Refraction: 372.851 m, 373.048 m, 385.580 m, 444.161 m.
+  Other radio UE4 rep 1: Autoencoder 1.29, tower chance 0.902, geometric, Autoencoder failed
+  Other radio UE4 rep 2: Autoencoder 1.31, tower chance 0.909, geometric, Autoencoder failed
+  Other radio UE4 rep 3: Autoencoder 1.37, tower chance 0.902, geometric, Autoencoder failed
+Accepted on 0 of 12 rows.
+             Case              Autoencoder     Path             Check        
+    _______________________    ___________    _______    ____________________
+
+    "Other radio UE1 rep 1"        1.026      0.93514    "Autoencoder failed"
+    "Other radio UE1 rep 2"       1.0073       0.9254    "Autoencoder failed"
+    "Other radio UE1 rep 3"      0.94868      0.93333    "Autoencoder failed"
+    "Other radio UE2 rep 1"      0.78818      0.99993    "Autoencoder failed"
+    "Other radio UE2 rep 2"      0.83196      0.99994    "Autoencoder failed"
+    "Other radio UE2 rep 3"      0.76864      0.99993    "Autoencoder failed"
+    "Other radio UE3 rep 1"       1.1129      0.99999    "Autoencoder failed"
+    "Other radio UE3 rep 2"       1.1845      0.99998    "Autoencoder failed"
+    "Other radio UE3 rep 3"       1.1848      0.99998    "Autoencoder failed"
+    "Other radio UE4 rep 1"        1.291      0.90163    "Autoencoder failed"
+    "Other radio UE4 rep 2"       1.3121       0.9094    "Autoencoder failed"
+    "Other radio UE4 rep 3"       1.3691      0.90179    "Autoencoder failed"
+
+
+==== san_francisco 1000 UE seed 1801 ====
+Open-air phones 1000 in san_francisco, 1.5 m above the street. Tried 2000, dropped 831 on a roof, 0 with no street, 0 overhead, 51 boxed in by walls.
+1000 UE test. 1000 open-air phones in san_francisco, seed 1801. Height is the ground plus 1.5 m.
+Legitimate tower [0, 0], height 40 m.
+Rogue off the line [400, 200], height 70 m. Both scores use the legitimate tower.
+Signal: 3.500 GHz, cell 42, offset 150 Hz, 10 MHz at 30 kHz, Case C, period 20 ms.
+Using enrolled_sionna_san_francisco.mat. Trained on Sionna scene san_francisco. Pass line 0.196.
+Using the tower network in geom_network_san_francisco.mat.
+Geometric tower network trained on Sionna scene san_francisco, tower [0, 0], height 40 m. The path column is the chance the signal came from the expected tower, and it passes at or above one half.
+Data: enrolled carrier.
+Channel: Sionna. The recording adds the direct path, wall bounces, and the bend around a corner.
+A link with no arrival is recorded, and the trial continues.
+Scene: San Francisco  x [-508.2, 713.5], y [-468, 459.7], z [0, 170.6] m.
+Sionna paths: direct on, specular on, diffuse on, refraction on, diffraction on, edge diffraction on, max depth 5.
+Scoring 1000 phones from Legitimate [0, 0].
+Reached 759. Autoencoder 270. Bearing 464. Both 188.
+Scoring 1000 phones from Rogue [400, 200].
+Reached 863. Autoencoder 349. Bearing 55. Both 23.
+    Transmitter     Reached    Autoencoder    Bearing    Both
+    ____________    _______    ___________    _______    ____
+
+    "Legitimate"      759          270          464      188 
+    "Rogue"           863          349           55       23 
+
+Phone rows written to Matlab\Results_1000_UE\san_francisco_seed1801.csv
+Maps written to Matlab\Results_1000_UE\maps\san_francisco_seed1801_legitimate.png and Matlab\Results_1000_UE\maps\san_francisco_seed1801_rogue.png
+TRIALS DONE san_francisco 06-Dec-2026 15:23:21
+ALL CITY GEOM AND TRIALS DONE 06-Dec-2026 15:23:21
