@@ -20,7 +20,7 @@ The autoencoder files are in `Autoencoder_Data`. The geometric tower networks ar
 
 ## One session
 
-Settings you set with `signalOptions`, `pathOptions`, and `networkChoice` stay for the rest of this MATLAB session. A new session starts from the built-in signal and the built-in path search. Enrollment and a trial print the signal, the file they loaded, and the pass line.
+Settings you set with `signalOptions`, `pathOptions`, and `networkChoice` stay for the rest of this MATLAB session. A new session starts from the built-in signal and the built-in path search. A trial with no session signal uses the carrier stored in the autoencoder file it loads, and keeps that carrier for the rest of the session. Enrollment and a trial print the signal, the file they loaded, and the pass line.
 
 Paste this first when you want the carrier and the ray search last saved from the trial window (`Settings/signal_settings.json` is 3.5 GHz, cell 42, 10 MHz at 30 kHz, Case C; `Settings/path_settings.json` is every path type on, max depth 5):
 
@@ -30,7 +30,7 @@ towercheck.pathOptions(towercheck.loadPathSettings());
 towercheck.networkChoice("reset");
 ```
 
-Leave those three lines out and the session keeps the built-in signal (3.5 GHz, cell 42, 10 MHz at 15 kHz, 52 resource blocks, Case A, legitimate offset 150 Hz) and the built-in search (direct path, specular reflection, and diffraction on, max depth 2). `networkChoice("reset")` scores with `Geometric_bearing_data/geom_network_<scene>.mat` for the scene in the trial call.
+Leave those three lines out and enrollment uses the built-in signal (3.5 GHz, cell 42, 10 MHz at 15 kHz, 52 resource blocks, Case A, legitimate offset 150 Hz). A trial then uses the carrier stored in the file it loads. The shipped MATLAB file is 10 MHz at 30 kHz, Case C. The built-in search stays on: direct path, specular reflection, and diffraction, max depth 2. `networkChoice("reset")` scores with `Geometric_bearing_data/geom_network_<scene>.mat` for the scene in the trial call.
 
 To put the session back to those built-in values later:
 
@@ -523,7 +523,7 @@ With no geometric network the line uses the older path score, which passes at or
 | `enrollGeom(...)` | `Geometric_bearing_data/geom_network_<scene>.mat` |
 | `trial1000(...)` | `Results_1000_UE/<scene>_seed<seed>.csv` and two maps in `Results_1000_UE/maps` |
 
-`signalOptions` and `pathOptions` change this session only. They do not write `signal_settings.json` or `path_settings.json`. A trial reads those files only after you pass them in with `loadSignalSettings` and `loadPathSettings`.
+`signalOptions` and `pathOptions` change this session only. They do not write `signal_settings.json` or `path_settings.json`. A trial reads those files only after you pass them in with `loadSignalSettings` and `loadPathSettings`. With no session signal, the trial uses the carrier already stored in the autoencoder file.
 
 ## The long script
 

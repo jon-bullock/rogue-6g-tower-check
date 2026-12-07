@@ -51,9 +51,12 @@ end
 
 function S = adoptSignal(S)
 % Use the window settings for this trial. Warn when they differ from the trained signal.
+% With no session signal, keep the carrier stored in the enrollment file.
+% The phone search reads the session signal, so that carrier has to match the waveform.
 active = towercheck.signalOptions();
 trained = towercheck.trainedSignal(S);
 if isempty(active)
+    towercheck.signalOptions(trained);
     fprintf("%s\n", towercheck.signalSentence(trained));
     return
 end
